@@ -1,0 +1,14 @@
+"var","raw_sd","twfe_resid_sd","border_resid_sd","pct_twfe_retained"
+"climate_irt",0.9627,0.2815,0.1788,40.3
+"RPS_binding",6.5548,3.2414,1.8692,33.3
+"EERS_target",0.5595,0.3442,0.1764,26.3
+"Ideology_lag1",0.5796,0.2478,0.173,48.7
+"UnifiedRep_lag1",0.4925,0.3111,0.2161,48.3
+"UnifiedDem_lag1",0.4963,0.3033,0.2142,49.9
+"Polarization_lag1",0.4646,0.0952,0.0725,58
+"UtilityDereg",0.4413,0.1445,0.103,50.8
+"GasTax",0.0605,0.0311,0.019,37.1
+"Elec_CO2_pc",15.2614,1.3839,1.0954,62.6
+"Elec_CarbonIntensity_t_per_MWh",0.2474,0.0441,0.0308,48.7
+"Gen_Wind_Share",5.1402,3.3036,2.0339,37.9
+"Price_Elec_Res",8.9314,2.453,1.1425,21.7

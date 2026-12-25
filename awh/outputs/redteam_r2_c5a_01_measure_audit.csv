@@ -1,0 +1,5 @@
+pol_var,n_full,n_states_full,n_disc,n_holdA,n_holdA_states,n_holdB,max_abs_dpol
+Polarization_lag1,1146,50,756,230,10,200,0.6934999999999998
+Polarization_BothOnly_lag1,1106,49,724,228,10,192,0.5099999999999998
+h_diffs_lag1,1121,49,735,230,10,196,0.6149999999999998
+s_diffs_lag1,1131,50,745,228,10,196,0.9989999999999997
