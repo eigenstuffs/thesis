@@ -1,4 +1,5 @@
 awh/data_cache/
+awh/logs/*.log
 .DS_Store
 *.RData
 *.Rhistory
