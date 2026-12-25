@@ -1,10 +1,10 @@
 # AWH (APSR Win Hunt) Memo 02: Two Clean Energy Transitions, the 2017-2020 Solar Grid-Parity Shift, and Costless-Transition Equivalence Bounds
 
-**Rank:** #2 Surviving Candidate
-**Verdict:** `SURVIVED` (`C2a-1` Wind Geography / Zero RPS Lift, `C2b` Pre-Registered 2017-2020 Solar Grid-Parity Regime Shift) and `PARTIALLY SURVIVED` (`C2c` Properly Bounded TOST Economic Nulls)
-**Substantive Punch:** High | **Fragility Risk:** Low to Medium
-**Reproducible Scripts:** [00_build_master_panel.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/00_build_master_panel.R), [hunt3_heterogeneity.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/hunt3_heterogeneity.R), [hunt6_pass3_verify.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/hunt6_pass3_verify.R), [kill_c2_two_transitions.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/kill_c2_two_transitions.R), [02_make_publication_figures.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/02_make_publication_figures.R)
-**Verified Data Outputs:** [kill_c2_r2_horse_race.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_r2_horse_race.csv), [kill_c2_event_study_1998_2020.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_event_study_1998_2020.csv), [kill_c2_grid_parity_2017_2020.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_grid_parity_2017_2020.csv), [kill_c2_economic_null_tost.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_economic_null_tost.csv), [kill_c2_mfg_pretrend_audit.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_mfg_pretrend_audit.csv), [kill_c2_sensemakr_sensitivity.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_sensemakr_sensitivity.csv)
+**Ranks:** #4 (`C2c` Costless-Transition Border-Pair TOST Bounds — Upgraded to **Low Fragility** by Red-Team R1), #5 (`C2a-1` Wind Geography / Zero RPS Lift — **Low Fragility**), and #7 (`C2b` Reframed Utility-Scale vs. Rooftop Solar 2017-2020 Bifurcation — **Medium Fragility**)
+**Verdict:** `SURVIVED` (`C2c`, `C2a-1` — both **Low Fragility**); `PARTIALLY SURVIVED` (`C2b` Reframed — **Medium Fragility**)
+**Substantive Punch:** High (`C2c`, `C2a-1`), Medium-High (`C2b`) | **Fragility Risk:** Low (`C2c`, `C2a-1`), Medium (`C2b`)
+**Reproducible Scripts:** [00_build_master_panel.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/00_build_master_panel.R), [hunt3_heterogeneity.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/hunt3_heterogeneity.R), [hunt6_pass3_verify.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/hunt6_pass3_verify.R), [kill_c2_two_transitions.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/kill_c2_two_transitions.R), [redteam_r1_c4_c2b_c2c.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/redteam_r1_c4_c2b_c2c.R), [02_make_publication_figures.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/02_make_publication_figures.R), [05_make_wave2_figures.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/05_make_wave2_figures.R)
+**Verified Data Outputs:** [kill_c2_r2_horse_race.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_r2_horse_race.csv), [kill_c2_event_study_1998_2020.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_event_study_1998_2020.csv), [kill_c2_grid_parity_2017_2020.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_grid_parity_2017_2020.csv), [kill_c2_economic_null_tost.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/kill_c2_economic_null_tost.csv), [redteam_r1_c2c_1_sectoral_prices.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/redteam_r1_c2c_1_sectoral_prices.csv), [redteam_r1_c2c_2_macro_sainc6n_borderpairs_tost.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/redteam_r1_c2c_2_macro_sainc6n_borderpairs_tost.csv), [redteam_r1_f2_c2b_util_vs_res_diff.csv](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/outputs/redteam_r1_f2_c2b_util_vs_res_diff.csv)
 
 ---
 
@@ -36,6 +36,8 @@ Political scientists treat renewable energy as a single policy domain driven by 
 ![Solar Policy Gate Closed After 2016 at Grid Parity](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/figures/fig3_solar_grid_parity_shift.png)
 
 ![Tight Near-Zero Equivalence Bounds on GDP, Jobs, and Wages](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/figures/fig5_tost_economic_nulls.png)
+
+![Border-Pair Models Bound Macro and Household-Rate Impacts Near Zero](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/figures/fig10_borderpair_tost_bounds.png)
 
 ---
 
@@ -71,7 +73,18 @@ Political scientists treat renewable energy as a single policy domain driven by 
 
 ---
 
-## 5. Every Hostile Reviewer 2 Failure and Caveat (Logged Transparently)
+## 5. Wave-2 Fresh Red-Team R1 Upgrades (`C2c` -> Low Fragility; `C2b` -> Cleanly Reframed)
+
+A fresh Red-Team branch ([redteam_r1_c4_c2b_c2c.R](file:///Users/bohrnsen/Documents/GitHub/thesis/awh/scripts/redteam_r1_c4_c2b_c2c.R)) attacked both `C2c` and `C2b` using untouched EIA sectoral prices (`ESRCD, ESICD`), BEA `SAINC6N` employee compensation, EIA rooftop vs. utility solar (`SORCB` vs. `SOEGB`), and 107 contiguous state-border pairs:
+
+1. **`C2c` Upgraded to LOW Fragility (Hidden Household Electricity-Bill Attack Failed):**
+   - Under 107 contiguous border pairs (`BP107_PlusP98Yr`), **Residential Electricity Price (`log_P_Res`)** shows no hidden household bill spike: **`-0.19%` (`TOST < ±1.22%, p_2% = 0.0024`)** per `+1 SD` of `RPS_binding_lag1` and **`+0.97%` (`TOST < ±2.72%, p_3% = 0.029`; bare `NoND` border pairs `-0.75%, TOST < ±2.60%, p_3% = 0.023`)** per `+1 SD` of `climate_irt_lag1`.
+   - Across 47 non-Bakken contiguous border pairs (`NoND47_BorderPairs`), macro equivalence bounds tighten to **`±0.46%` to `±2.13%`**: `JobsPC` (`±0.46%` RPS / `±0.97%` IRT, both `p_2% < 0.0002`), `WagesPW` (`±0.70%` / `±1.11%`, `p_2% <= 0.0013`), BEA `SAINC6N` `Comp_PerJob` (`±0.75%` / `±1.23%`, `p_2% <= 0.0023`), and `RGDPpc` (`±1.98%` / `±2.13%`).
+   - Negative border-pair slopes on `log(CompMfg)` and `log(P_Ind)` are **100% pre-trends (`lead1 > lag1`)**; adding `State[Year]` trends inside the 107 border pairs sends `RPS -> log_CompMfg` to **`-0.25%` (`TOST < ±0.87%, p_2% < 0.0001`)**.
+2. **`C2b` Reframed Around the 2017-2020 Utility-Scale vs. Rooftop Solar Bifurcation (Medium Fragility):**
+   - Red-Team R1 killed the original pooled `SolarCF x Base_Ideology` wave-break test (`p = 0.255`), but uncovered *why* by splitting untouched EIA solar into utility-scale (`SOEGB`) vs. residential rooftop (`SORCB`): in `2017-2020`, **utility-scale solar** broke out on pure physical sunlight (`HighSolar_Red > HighSolar_Blue`, `Base_Ideology = -0.004, p = 0.954`, `Util vs. Res ideology difference p = 0.048`), while **rooftop/distributed solar** deepened its blue/policy/retail-price divide (`Delta_Wave17:Base_Ideology = -0.061, p = 0.014`, permutation `p_reg = 0.010`, 107 Border-Pairs `p = 0.0035`).
+
+## 6. Every Hostile Reviewer 2 Failure and Caveat (Logged Transparently)
 
 1. **KILLED — Red-State Wind Interaction (`Post2008 x WindCF x Base_Ideology`):** Pure 6-state Great Plains (`TX, IA, OK, KS, ND, SD`) artifact. Dropping GP6 or adding `GP6 x Year` kills it (`p = 0.50-0.54`). It also fails `BEARegion x Year`, `CensusDivision x Year`, PPML (`-0.102, p = 0.259`), `B = 500` permutation (`p = 0.248`), and pre-2008 placebo breaks (`2003 p = 0.025`). Keep ONLY the rock-solid **main effect** (`Wind = physical geography`, `RV_qa = 41.9%`, `RPS` lift = `0`).
 2. **KILLED — Full-Sample Multiplicative Solar Gate (`Post2008 x SolarCF x Base_Ideology`) & `RPS > 15%` Threshold:** Fails in the full 1998-2020 sample (`log1p` `0/48` LOSO, perm `p = 0.605`, `RV_qa = 0`; linear fails Holdout A `+0.132` and dies dropping CA `p = 0.426` or CA+NV `p = 0.975`) — **precisely because** solar broke out of the blue-state gate in 2017-2020 (`C2b`)! Also note the additive `RPS_lag1 -> Solar` main effect fails a `Lead-2` placebo (`p = 0.0023`), reflecting anticipation and co-trending adoption; treat it as a strong policy-regime correlate (`RV_qa = 23.1%`), not a sharp one-year shock.
