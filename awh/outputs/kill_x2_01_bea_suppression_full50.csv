@@ -1,0 +1,172 @@
+LineCode,Description,n_obs,n_ok,n_D,n_L,n_NA_other,n_neg,n_zero,states_with_D,min_val,med_val,max_val,Source
+1,All industry total,1150,1150,0,0,0,0,0,"",14840.2,179795.45,3052645.2,SAGDP2N_MUSD
+3,"  Agriculture, forestry, fishing and hunting",1150,1150,0,0,0,0,0,"",100.6,1935.25,40765.9,SAGDP2N_MUSD
+4,   Farms,1150,1150,0,0,0,0,0,"",14.4,1526.5,30506.5,SAGDP2N_MUSD
+6,"  Mining, quarrying, and oil and gas extraction",1150,1150,0,0,0,0,0,"",0.1,1004.3,205168,SAGDP2N_MUSD
+7,   Oil and gas extraction,1150,1142,0,8,0,0,158,"",0,35.25,162827.9,SAGDP2N_MUSD
+8,   Mining (except oil and gas),1150,1150,0,0,0,0,0,"",0.1,554.8,7618,SAGDP2N_MUSD
+9,   Support activities for mining,1150,1141,0,9,0,0,31,"",0,53.5,39569.1,SAGDP2N_MUSD
+10,  Utilities,1150,1150,0,0,0,0,0,"",354.1,3142.8,42758.3,SAGDP2N_MUSD
+11,  Construction,1150,1150,0,0,0,0,0,"",658.5,7689.3,122277.6,SAGDP2N_MUSD
+12,  Manufacturing,1150,1150,0,0,0,0,0,"",724.1,24725.4,356504.9,SAGDP2N_MUSD
+13,   Durable goods manufacturing,1150,1150,0,0,0,0,0,"",108.2,13885.45,216069.4,SAGDP2N_MUSD
+14,    Wood product manufacturing,1150,1150,0,0,0,0,0,"",8.4,438.5,2828.3,SAGDP2N_MUSD
+15,    Nonmetallic mineral product manufacturing,1150,1150,0,0,0,0,0,"",25.8,679.4,6642,SAGDP2N_MUSD
+16,    Primary metal manufacturing,1150,1150,0,0,0,0,0,"",0.5,544.7,10252.1,SAGDP2N_MUSD
+17,    Fabricated metal product manufacturing,1150,1150,0,0,0,0,0,"",20.7,1591.1,15341.3,SAGDP2N_MUSD
+18,    Machinery manufacturing,1150,1150,0,0,0,0,0,"",2.3,1492.3,21849.1,SAGDP2N_MUSD
+19,    Computer and electronic product manufacturing,1150,1150,0,0,0,0,0,"",1.1,1606.45,130433.9,SAGDP2N_MUSD
+20,"    Electrical equipment, appliance, and component manufacturing",1150,1150,0,0,0,0,0,"",0.5,596.95,5570,SAGDP2N_MUSD
+21,"    Motor vehicles, bodies and trailers, and parts manufacturing",1150,1150,0,0,0,0,0,"",0.4,588.75,44890.3,SAGDP2N_MUSD
+22,    Other transportation equipment manufacturing,1150,1150,0,0,0,0,0,"",2.7,798.35,40705.8,SAGDP2N_MUSD
+25,   Nondurable goods manufacturing,1150,1150,0,0,0,0,0,"",400.2,9278.8,147051.5,SAGDP2N_MUSD
+26,    Food and beverage and tobacco product manufacturing,1150,1150,0,0,0,0,0,"",49.7,2360.6,29472.1,SAGDP2N_MUSD
+29,    Paper manufacturing,1150,1146,0,4,0,0,5,"",0,878.95,5919.9,SAGDP2N_MUSD
+31,    Petroleum and coal products manufacturing,1150,1150,0,0,0,0,0,"",0.3,443.15,55258.8,SAGDP2N_MUSD
+32,    Chemical manufacturing,1150,1150,0,0,0,0,0,"",6.7,2160.15,74928.1,SAGDP2N_MUSD
+33,    Plastics and rubber products manufacturing,1150,1150,0,0,0,0,0,"",3.7,841.55,6381.1,SAGDP2N_MUSD
+34,  Wholesale trade,1150,1150,0,0,0,0,0,"",630.9,10490.9,169713.6,SAGDP2N_MUSD
+35,  Retail trade,1150,1150,0,0,0,0,0,"",1179.3,11575.65,158148.3,SAGDP2N_MUSD
+36,  Transportation and warehousing,1150,1150,0,0,0,0,0,"",358.9,5677.25,89727,SAGDP2N_MUSD
+37,   Air transportation,1150,1150,0,0,0,0,0,"",5.6,668,19844.4,SAGDP2N_MUSD
+38,   Rail transportation,1150,1150,0,0,0,0,46,"",0,479.55,4001.2,SAGDP2N_MUSD
+39,   Water transportation,1150,1134,0,16,0,0,1,"",0,62.6,3822.6,SAGDP2N_MUSD
+40,   Truck transportation,1150,1150,0,0,0,0,0,"",157,1744.1,19289.2,SAGDP2N_MUSD
+42,   Pipeline transportation,1150,1136,0,14,0,0,12,"",0,86.35,10347.2,SAGDP2N_MUSD
+44,   Warehousing and storage,1150,1150,0,0,0,0,0,"",4.2,513.65,11832.8,SAGDP2N_MUSD
+45,  Information,1150,1150,0,0,0,0,0,"",266.3,5158.4,317647.1,SAGDP2N_MUSD
+49,"   Data processing, hosting, and other information services",1150,1150,0,0,0,0,0,"",2.1,633.3,126789.7,SAGDP2N_MUSD
+51,   Finance and insurance,1150,1150,0,0,0,0,0,"",587.2,11352.65,373620.9,SAGDP2N_MUSD
+56,   Real estate and rental and leasing,1150,1150,0,0,0,0,0,"",1363,21351.85,405775.9,SAGDP2N_MUSD
+60,"   Professional, scientific, and technical services",1150,1150,0,0,0,0,0,"",414.9,8467.15,287587.5,SAGDP2N_MUSD
+61,    Legal services,1150,1150,0,0,0,0,0,"",85.9,1684.05,43926.8,SAGDP2N_MUSD
+62,    Computer systems design and related services,1150,1150,0,0,0,0,0,"",15.8,1302.95,81020.5,SAGDP2N_MUSD
+63,"    Miscellaneous professional, scientific, and technical services",1150,1150,0,0,0,0,0,"",281.2,5644.4,167405.3,SAGDP2N_MUSD
+64,   Management of companies and enterprises,1150,1150,0,0,0,0,0,"",17.8,2484.65,49214.9,SAGDP2N_MUSD
+65,   Administrative and support and waste management and remediation services,1150,1150,0,0,0,0,0,"",128,4859.5,92501,SAGDP2N_MUSD
+67,    Waste management and remediation services,1150,1150,0,0,0,0,0,"",16.2,467.4,7763.4,SAGDP2N_MUSD
+69,   Educational services,1150,1150,0,0,0,0,0,"",30.9,1563,37380,SAGDP2N_MUSD
+70,   Health care and social assistance,1150,1150,0,0,0,0,0,"",589.1,11907.5,195374.3,SAGDP2N_MUSD
+76,"   Arts, entertainment, and recreation",1150,1150,0,0,0,0,0,"",83.4,1430.35,45552.6,SAGDP2N_MUSD
+79,   Accommodation and food services,1150,1150,0,0,0,0,0,"",444.8,5268,95197.8,SAGDP2N_MUSD
+82,  Other services (except government and government enterprises),1150,1150,0,0,0,0,0,"",400.5,4149.9,58361.4,SAGDP2N_MUSD
+83, Government and government enterprises,1150,1150,0,0,0,0,0,"",2108.2,23044,350350.1,SAGDP2N_MUSD
+84,  Federal civilian,1150,1150,0,0,0,0,0,"",214.5,3785.65,49696.7,SAGDP2N_MUSD
+85,  Military,1150,1150,0,0,0,0,0,"",138.2,1928.6,29676.8,SAGDP2N_MUSD
+86,  State and local,1150,1150,0,0,0,0,0,"",1579.8,16995.05,273647.4,SAGDP2N_MUSD
+10,Total employment (number of jobs),1150,1150,0,0,0,0,0,"",310043,2383442.5,24227563,SAEMP25N_Jobs
+20, Wage and salary employment,1150,1150,0,0,0,0,0,"",240390,1945484,18605459,SAEMP25N_Jobs
+40, Proprietors employment,1150,1150,0,0,0,0,0,"",58547,501464,5790134,SAEMP25N_Jobs
+70, Farm employment,1150,1150,0,0,0,0,0,"",729,46596.5,360766,SAEMP25N_Jobs
+100,"   Forestry, fishing, and related activities",1150,1105,45,0,0,0,0,"AK,AL,CT,DE,IN,MA,ME,RI,SD,WI,WY",826,11890,257059,SAEMP25N_Jobs
+200,"   Mining, quarrying, and oil and gas extraction",1150,1102,42,0,6,0,0,"AK,CT,DE,IN,MA,ME,RI,SD,WI",185,9906.5,552397,SAEMP25N_Jobs
+201,    Oil and gas extraction,1150,909,186,0,55,0,0,"AZ,CT,DE,GA,HI,IA,ID,IN,MA,MD,ME,MN,NC,NH,NJ,OR,RI,SC,SD,WA,WI",95,4144,336487,SAEMP25N_Jobs
+202,    Mining (except oil and gas),1150,1054,89,0,7,0,0,"AK,CT,DE,GA,HI,IA,MA,ME,NH,RI,SD,VT",38,4468.5,24867,SAEMP25N_Jobs
+203,    Support activities for mining,1150,842,243,0,65,0,0,"AZ,CT,DE,GA,HI,IA,ID,IN,MA,MD,ME,MN,NC,NH,NJ,OR,RI,SC,SD,VT,WA,WI",2,1907,212421,SAEMP25N_Jobs
+300,   Utilities,1150,1144,6,0,0,0,0,"NC,RI,WY",1136,8230.5,64330,SAEMP25N_Jobs
+400,   Construction,1150,1146,4,0,0,0,0,"DE,RI,WY",21151,140939.5,1283262,SAEMP25N_Jobs
+500,   Manufacturing,1150,1147,3,0,0,0,0,"AK,WY",10441,201115,1941979,SAEMP25N_Jobs
+510,    Durable goods manufacturing,1150,1139,11,0,0,0,0,"AK,HI,RI,WY",2888,131284,1253231,SAEMP25N_Jobs
+511,     Wood product manufacturing,1150,1092,58,0,0,0,0,"AK,AR,CT,DE,GA,HI,KS,MA,MD,MS,NV,RI,UT,WV",342,8740.5,48457,SAEMP25N_Jobs
+512,     Nonmetallic mineral product manufacturing,1150,1149,1,0,0,0,0,AK,375,6650,49340,SAEMP25N_Jobs
+513,     Primary metal manufacturing,1150,1047,90,0,13,0,0,"AK,CT,DE,HI,ME,ND,RI,VT,WY",13,5674,86156,SAEMP25N_Jobs
+514,     Fabricated metal product manufacturing,1150,1147,3,0,0,0,0,"AK,HI",402,19671,180691,SAEMP25N_Jobs
+515,     Machinery manufacturing,1150,1136,8,0,6,0,0,HI,67,15133.5,127380,SAEMP25N_Jobs
+516,     Computer and electronic product manufacturing,1150,1126,20,0,4,0,0,"AK,HI,WY",98,12847.5,430579,SAEMP25N_Jobs
+517,"     Electrical equipment, appliance, and component manufacturing",1150,1100,35,0,15,0,0,"AK,HI,RI,WV",23,6337.5,47915,SAEMP25N_Jobs
+518,"     Motor vehicles, bodies and trailers, and parts manufacturing",1150,611,533,0,6,0,0,"AK,AR,AZ,CO,CT,DE,FL,GA,HI,IA,ID,KS,LA,MA,MD,ME,MN,MO,MS,MT,ND,NE,NH,NJ,NM,NV,NY,OK,OR,PA,RI,SC,SD,TN,UT,VA,VT,WA,WI,WV,WY",3,17177,330973,SAEMP25N_Jobs
+519,     Other transportation equipment manufacturing,1150,686,449,0,15,0,0,"AK,AR,AZ,CO,CT,DE,FL,GA,HI,IA,ID,KS,LA,MA,MD,MN,MO,MS,MT,ND,NE,NH,NJ,NM,NV,NY,OK,OR,PA,RI,SC,SD,TN,UT,VA,VT,WA,WI,WV,WY",86,8191,122204,SAEMP25N_Jobs
+530,    Nondurable goods manufacturing,1150,1140,10,0,0,0,0,"AK,HI,RI,WY",5004,75576,688748,SAEMP25N_Jobs
+531,     Food manufacturing,1150,1150,0,0,0,0,0,"",771,25144,174652,SAEMP25N_Jobs
+532,     Beverage and tobacco product manufacturing,1150,1118,21,0,11,0,0,"DE,MS",104,2559.5,69502,SAEMP25N_Jobs
+537,     Paper manufacturing,1150,1070,68,0,12,0,5,"AK,DE,MT,ND,RI,WY",0,7834,51366,SAEMP25N_Jobs
+539,     Petroleum and coal products manufacturing,1150,1036,99,0,15,0,0,"AK,CT,DE,HI,ID,MD,ND,NE,RI,SD,VT",18,1122,26015,SAEMP25N_Jobs
+541,     Chemical manufacturing,1150,1146,4,0,0,0,0,AK,87,9711,90433,SAEMP25N_Jobs
+542,     Plastics and rubber products manufacturing,1150,1113,25,0,12,0,0,"AK,RI",264,10242,93960,SAEMP25N_Jobs
+600,   Wholesale trade,1150,1150,0,0,0,0,0,"",6999,80181.5,855333,SAEMP25N_Jobs
+700,   Retail trade,1150,1150,0,0,0,0,0,"",37143,262911,2109945,SAEMP25N_Jobs
+800,   Transportation and warehousing,1150,1146,4,0,0,0,0,"RI,WY",8675,81079,1216229,SAEMP25N_Jobs
+801,    Air transportation,1150,1142,0,0,8,0,0,"",121,5483.5,79204,SAEMP25N_Jobs
+802,    Rail transportation,1150,747,400,0,3,0,9,"AL,AR,AZ,CA,CO,CT,DE,FL,GA,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,SD,TN,UT,VA,WA,WI,WV,WY",0,2834,18778,SAEMP25N_Jobs
+803,    Water transportation,1150,874,210,0,66,0,0,"AK,AL,AR,AZ,CO,DE,ID,IN,KS,ME,MN,ND,NH,NM,NV,OK,PA,RI,SD,UT,VT,WI,WY",2,800.5,16747,SAEMP25N_Jobs
+804,    Truck transportation,1150,1148,2,0,0,0,0,"AL,KS",2841,28771.5,272092,SAEMP25N_Jobs
+806,    Pipeline transportation,1150,923,195,0,32,0,10,"AK,DE,HI,ID,MA,MD,ME,NC,NE,NH,NV,OR,RI,SC,TN,VT,WA,WI",0,446,20241,SAEMP25N_Jobs
+811,    Warehousing and storage,1150,1122,19,0,9,0,0,"HI,MT,RI,WY",260,9741.5,206818,SAEMP25N_Jobs
+900,   Information,1150,1146,4,0,0,0,0,"NC,VT,WY",4012,38345.5,632674,SAEMP25N_Jobs
+906,"    Data processing, hosting, and related services",1150,1144,0,0,6,0,0,"",155,4881.5,92076,SAEMP25N_Jobs
+1000,   Finance and insurance,1150,1150,0,0,0,0,0,"",9542,108359.5,1103210,SAEMP25N_Jobs
+1100,   Real estate and rental and leasing,1150,1150,0,0,0,0,0,"",9082,96739.5,1208571,SAEMP25N_Jobs
+1200,"   Professional, scientific, and technical services",1150,1150,0,0,0,0,0,"",12019,131953.5,2097639,SAEMP25N_Jobs
+1300,   Management of companies and enterprises,1150,1150,0,0,0,0,0,"",307,24477,334545,SAEMP25N_Jobs
+1400,   Administrative and support and waste management and remediation services,1150,1150,0,0,0,0,0,"",9303,136110,1537822,SAEMP25N_Jobs
+1402,    Waste management and remediation services,1150,1150,0,0,0,0,0,"",487,5593,56384,SAEMP25N_Jobs
+1500,   Educational services,1150,1150,0,0,0,0,0,"",1784,43505.5,575320,SAEMP25N_Jobs
+1600,   Health care and social assistance,1150,1150,0,0,0,0,0,"",20269,233133,2798104,SAEMP25N_Jobs
+1700,"   Arts, entertainment, and recreation",1150,1150,0,0,0,0,0,"",5264,47831.5,677449,SAEMP25N_Jobs
+1800,   Accommodation and food services,1150,1149,1,0,0,0,0,AL,25931,177348,1861233,SAEMP25N_Jobs
+1900,   Other services (except government and government enterprises),1150,1146,4,0,0,0,0,"AK,VT,WY",15852,132048,1468233,SAEMP25N_Jobs
+2000,  Government and government enterprises,1150,1150,0,0,0,0,0,"",49311,370901,2828932,SAEMP25N_Jobs
+2001,   Federal civilian,1150,1150,0,0,0,0,0,"",5347,33648.5,269667,SAEMP25N_Jobs
+2002,   Military,1150,1150,0,0,0,0,0,"",3931,23890,235850,SAEMP25N_Jobs
+2010,   State and local,1150,1150,0,0,0,0,0,"",39340,287867,2385855,SAEMP25N_Jobs
+1,Compensation of employees (thousands of dollars) 1/,1150,1150,0,0,0,0,0,"",7337099,97284483.5,1667849597,SAINC6N_kUSD
+6, Supplements to wages and salaries,1150,1150,0,0,0,0,0,"",1296652,18685646.5,295447105,SAINC6N_kUSD
+81, Farm compensation,1150,1150,0,0,0,0,0,"",6051,279252,8414047,SAINC6N_kUSD
+100,"   Forestry, fishing, and related activities",1150,1105,45,0,0,0,0,"AK,AL,CT,DE,IN,MA,ME,RI,SD,WI,WY",7287,172353,11432932,SAINC6N_kUSD
+200,"   Mining, quarrying, and oil and gas extraction",1150,1102,42,0,6,0,0,"AK,CT,DE,IN,MA,ME,RI,SD,WI",362,396626,44601818,SAINC6N_kUSD
+201,    Oil and gas extraction,1150,909,186,0,55,0,138,"AZ,CT,DE,GA,HI,IA,ID,IN,MA,MD,ME,MN,NC,NH,NJ,OR,RI,SC,SD,WA,WI",0,38053,23360926,SAINC6N_kUSD
+202,    Mining (except oil and gas),1150,1054,89,0,7,0,0,"AK,CT,DE,GA,HI,IA,MA,ME,NH,RI,SD,VT",493,247060,2374700,SAINC6N_kUSD
+203,    Support activities for mining,1150,842,243,0,65,0,20,"AZ,CT,DE,GA,HI,IA,ID,IN,MA,MD,ME,MN,NC,NH,NJ,OR,RI,SC,SD,VT,WA,WI",0,95106,20341819,SAINC6N_kUSD
+300,   Utilities,1150,1144,6,0,0,0,0,"NC,RI,WY",90250,824819.5,12219769,SAINC6N_kUSD
+400,   Construction,1150,1146,4,0,0,0,0,"DE,RI,WY",480812,5179063,80539645,SAINC6N_kUSD
+500,   Manufacturing,1150,1147,3,0,0,0,0,"AK,WY",397379,12932556,170215601,SAINC6N_kUSD
+510,    Durable goods manufacturing,1150,1139,11,0,0,0,0,"AK,HI,RI,WY",83379,8410212,126919158,SAINC6N_kUSD
+511,     Wood product manufacturing,1150,1092,58,0,0,0,0,"AK,AR,CT,DE,GA,HI,KS,MA,MD,MS,NV,RI,UT,WV",8144,343773,1889574,SAINC6N_kUSD
+512,     Nonmetallic mineral product manufacturing,1150,1149,1,0,0,0,0,AK,17528,377355,2927641,SAINC6N_kUSD
+513,     Primary metal manufacturing,1150,1047,90,0,13,0,3,"AK,CT,DE,HI,ME,ND,RI,VT,WY",0,376968,4777121,SAINC6N_kUSD
+514,     Fabricated metal product manufacturing,1150,1147,3,0,0,0,0,"AK,HI",14365,1019576,10205482,SAINC6N_kUSD
+515,     Machinery manufacturing,1150,1136,8,0,6,0,0,HI,1835,1005114,10828095,SAINC6N_kUSD
+516,     Computer and electronic product manufacturing,1150,1126,20,0,4,0,0,"AK,HI,WY",4409,1108002,68755758,SAINC6N_kUSD
+517,"     Electrical equipment, appliance, and component manufacturing",1150,1100,35,0,15,0,0,"AK,HI,RI,WV",492,407722.5,3750620,SAINC6N_kUSD
+518,"     Motor vehicles, bodies and trailers, and parts manufacturing",1150,611,533,0,6,0,0,"AK,AR,AZ,CO,CT,DE,FL,GA,HI,IA,ID,KS,LA,MA,MD,ME,MN,MO,MS,MT,ND,NE,NH,NJ,NM,NV,NY,OK,OR,PA,RI,SC,SD,TN,UT,VA,VT,WA,WI,WV,WY",111,1049199,25168932,SAINC6N_kUSD
+519,     Other transportation equipment manufacturing,1150,686,449,0,15,0,0,"AK,AR,AZ,CO,CT,DE,FL,GA,HI,IA,ID,KS,LA,MA,MD,MN,MO,MS,MT,ND,NE,NH,NJ,NM,NV,NY,OK,OR,PA,RI,SC,SD,TN,UT,VA,VT,WA,WI,WV,WY",2811,633843,12312917,SAINC6N_kUSD
+530,    Nondurable goods manufacturing,1150,1140,10,0,0,0,0,"AK,HI,RI,WY",222488,4173198,43296443,SAINC6N_kUSD
+531,     Food manufacturing,1150,1150,0,0,0,0,0,"",19525,1107911.5,10941646,SAINC6N_kUSD
+532,     Beverage and tobacco product manufacturing,1150,1118,21,0,11,0,0,"DE,MS",3881,145591.5,5042699,SAINC6N_kUSD
+537,     Paper manufacturing,1150,1070,68,0,12,0,13,"AK,DE,MT,ND,RI,WY",0,589687.5,2869827,SAINC6N_kUSD
+539,     Petroleum and coal products manufacturing,1150,1036,99,0,15,0,0,"AK,CT,DE,HI,ID,MD,ND,NE,RI,SD,VT",233,116509,4863014,SAINC6N_kUSD
+541,     Chemical manufacturing,1150,1146,4,0,0,0,0,AK,3339,834317,13881246,SAINC6N_kUSD
+542,     Plastics and rubber products manufacturing,1150,1113,25,0,12,0,0,"AK,RI",7795,559516,4042497,SAINC6N_kUSD
+600,   Wholesale trade,1150,1150,0,0,0,0,0,"",239046,4934657,68207703,SAINC6N_kUSD
+700,   Retail trade,1150,1150,0,0,0,0,0,"",609421,6713869,80397097,SAINC6N_kUSD
+800,   Transportation and warehousing,1150,1146,4,0,0,0,0,"RI,WY",248839,3475329.5,54313269,SAINC6N_kUSD
+801,    Air transportation,1150,1142,0,0,8,0,0,"",4454,349085.5,8336464,SAINC6N_kUSD
+802,    Rail transportation,1150,747,400,0,3,0,43,"AL,AR,AZ,CA,CO,CT,DE,FL,GA,IA,ID,IL,IN,KS,KY,LA,MA,MD,ME,MI,MN,MO,MS,MT,NC,NE,NH,NJ,NM,NV,NY,OH,OK,OR,PA,RI,SC,SD,TN,UT,VA,WA,WI,WV,WY",0,276155,2380242,SAINC6N_kUSD
+803,    Water transportation,1150,874,210,0,66,0,124,"AK,AL,AR,AZ,CO,DE,ID,IN,KS,ME,MN,ND,NH,NM,NV,OK,PA,RI,SD,UT,VT,WI,WY",0,57650.5,1939854,SAINC6N_kUSD
+804,    Truck transportation,1150,1148,2,0,0,0,0,"AL,KS",99586,1103342.5,11785280,SAINC6N_kUSD
+806,    Pipeline transportation,1150,923,195,0,32,0,24,"AK,DE,HI,ID,MA,MD,ME,NC,NE,NH,NV,OR,RI,SC,TN,VT,WA,WI",0,46141,3852322,SAINC6N_kUSD
+811,    Warehousing and storage,1150,1122,19,0,9,0,0,"HI,MT,RI,WY",3878,407534,11400603,SAINC6N_kUSD
+900,   Information,1150,1146,4,0,0,0,0,"NC,VT,WY",106988,2077507.5,128134909,SAINC6N_kUSD
+906,"    Data processing, hosting, and related services",1150,1144,0,0,6,0,0,"",4282,293733.5,13570595,SAINC6N_kUSD
+1000,   Finance and insurance,1150,1150,0,0,0,0,0,"",241775,5467475,151116387,SAINC6N_kUSD
+1100,   Real estate and rental and leasing,1150,1150,0,0,0,0,0,"",58468,1107234.5,26502635,SAINC6N_kUSD
+1200,"   Professional, scientific, and technical services",1150,1150,0,0,0,0,0,"",233817,5675462.5,211098268,SAINC6N_kUSD
+1300,   Management of companies and enterprises,1150,1150,0,0,0,0,0,"",14048,2158515.5,43059570,SAINC6N_kUSD
+1400,   Administrative and support and waste management and remediation services,1150,1150,0,0,0,0,0,"",125160,3570380.5,68675592,SAINC6N_kUSD
+1402,    Waste management and remediation services,1150,1150,0,0,0,0,0,"",9866,262131.5,4604699,SAINC6N_kUSD
+1500,   Educational services,1150,1150,0,0,0,0,0,"",23198,1196199.5,29259893,SAINC6N_kUSD
+1600,   Health care and social assistance,1150,1150,0,0,0,0,0,"",457954,9750960,169865391,SAINC6N_kUSD
+1700,"   Arts, entertainment, and recreation",1150,1150,0,0,0,0,0,"",38703,806457.5,25310619,SAINC6N_kUSD
+1800,   Accommodation and food services,1150,1149,1,0,0,0,0,AL,300424,3320401,61414351,SAINC6N_kUSD
+1900,   Other services (except government and government enterprises),1150,1146,4,0,0,0,0,"AK,VT,WY",202608,2951387.5,41072666,SAINC6N_kUSD
+2000,  Government and government enterprises,1150,1150,0,0,0,0,0,"",1727074,18890886,299637359,SAINC6N_kUSD
+2001,   Federal civilian,1150,1150,0,0,0,0,0,"",288369,2888923.5,33050053,SAINC6N_kUSD
+2002,   Military,1150,1150,0,0,0,0,0,"",53315,995760,16264215,SAINC6N_kUSD
+2010,   State and local,1150,1150,0,0,0,0,0,"",1385390,14509212,251257036,SAINC6N_kUSD
+1,Real GDP (millions of chained 2012 dollars)  ,1150,1150,0,0,0,0,0,"",20678,191114.5,2739343.4,SAGDP1
+3,Current-dollar GDP (millions of current dollars),1150,1150,0,0,0,0,0,"",14840.2,179795.45,3052645.2,SAGDP1
+4,Compensation (millions of dollars),1150,1150,0,0,0,0,0,"",7345.3,97261.45,1658813.1,SAGDP1
+5,Gross operating surplus (millions of dollars),1150,1150,0,0,0,0,0,"",5199,68712.15,1245131.6,SAGDP1
+6,Taxes on production and imports (TOPI) less subsides (millions of dollars),1150,1150,0,0,0,0,0,"",489,11020.15,202237.8,SAGDP1
+7, Taxes on production and imports (TOPI) (millions of dollars),1150,1150,0,0,0,0,0,"",1463.1,11978.4,210270.1,SAGDP1
+8, Subsidies (millions of dollars),1150,1150,0,0,0,1150,0,"",-101284.9,-803.35,-39.3,SAGDP1

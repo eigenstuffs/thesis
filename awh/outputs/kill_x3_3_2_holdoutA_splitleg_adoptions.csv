@@ -1,0 +1,8 @@
+State,Year,item,prev,curr,ChamberMedian,MajorityMedian
+NY,2002,w_ghg_targets_21,0,1,-0.6075,-0.754
+NY,2008,w_ee_21,0,2,-0.7615,-0.72
+DE,2005,w4_environment_state_rps_21,0,2,-0.178,-0.238
+NY,2004,w4_environment_state_rps_21,0,2,-0.6325,-0.743
+WI,2007,w_gg_rr_21,0,2,-0.07399999999999995,-0.12549999999999994
+DE,2005,w_mgpo_21,0,2,-0.178,-0.238
+NY,2011,w_complete_streets_21,0,2,-0.6915,-0.7215
