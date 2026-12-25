@@ -1,0 +1,8 @@
+dv,b_econ_pol,p_econ_pol,b_cult_pol,p_cult_pol
+log_epc,-0.0323,0.0186,0.0333,0.0706
+log_elec_pc,-0.0332,0.0786,0.0125,0.6045
+log_nonelec_pc,-0.0271,0.1624,0.0197,0.275
+CarbonIntensity_kg_per_MMBtu,-0.0076,0.7741,-0.0117,0.6201
+Elec_CarbonIntensity_t_per_MWh,-0.0196,0.5303,0.0348,0.318
+Gen_Coal_Share,-0.0345,0.2224,0.0089,0.8047
+Gen_WindSolar_Share,-0.167,0.0497,-0.1876,0.0027

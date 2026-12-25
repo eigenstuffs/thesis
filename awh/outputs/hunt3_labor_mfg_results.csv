@@ -1,0 +1,81 @@
+"block","dv","spec","sample","term","est","se","t","p","n"
+"4A_Pol_x_Mfg","climate_irt","TWFE","All40","Polarization_lag1:z_Base_Mfg",-0.248528813110682,0.277627480537518,-0.89518808667464,0.376178510364701,716
+"4A_Pol_x_Mfg","climate_irt","RegYr+MfgYr","All40","Polarization_lag1:z_Base_Mfg",-0.889501431205002,0.346846407114384,-2.56453984518761,0.0142953206281584,716
+"4A_Pol_x_Mfg","climate_irt","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-1.02756994173433,0.286842348966527,-3.58235088171809,0.000932816936375062,716
+"4A_Pol_x_Union","climate_irt","TWFE","All40","Polarization_lag1:z_Base_Union",0.593543557624793,0.278932416372261,2.12791171906192,0.0397198247830857,716
+"4A_Pol_x_Union","climate_irt","RegYr+UnionYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Union",-0.363319491178835,0.400299210228765,-0.90761980512328,0.369653458084748,716
+"4A_Pol_x_Mfg","RPS_binding","TWFE","All40","Polarization_lag1:z_Base_Mfg",-6.75967916598563,2.36032359419257,-2.86387814900355,0.006703873040307,755
+"4A_Pol_x_Mfg","RPS_binding","RegYr+MfgYr","All40","Polarization_lag1:z_Base_Mfg",-8.56447546808494,1.99468537810895,-4.29364728998237,0.000112715234157894,755
+"4A_Pol_x_Mfg","RPS_binding","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-10.4185300948818,1.91566887575878,-5.43858608693797,3.11405565631177e-06,755
+"4A_Pol_x_Union","RPS_binding","TWFE","All40","Polarization_lag1:z_Base_Union",13.7458190379664,3.46928199255433,3.96215097748387,0.000306617498289222,755
+"4A_Pol_x_Union","RPS_binding","RegYr+UnionYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Union",5.15815703794852,3.83914646053023,1.34356870491368,0.186853533397325,755
+"4A_Pol_x_Mfg","Pol_CleanBinaryCount_Balanced","TWFE","All40","Polarization_lag1:z_Base_Mfg",-2.64404162244392,1.39625938990376,-1.89366076358216,0.0657054660387106,756
+"4A_Pol_x_Mfg","Pol_CleanBinaryCount_Balanced","RegYr+MfgYr","All40","Polarization_lag1:z_Base_Mfg",-5.72084839770348,1.65237017615737,-3.46220748852262,0.00131445414589535,756
+"4A_Pol_x_Mfg","Pol_CleanBinaryCount_Balanced","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-6.23849130060738,1.56123903237524,-3.99585916777666,0.000277268526411214,756
+"4A_Pol_x_Union","Pol_CleanBinaryCount_Balanced","TWFE","All40","Polarization_lag1:z_Base_Union",1.23753228704208,1.34207268608861,0.922105262904048,0.362143221481507,756
+"4A_Pol_x_Union","Pol_CleanBinaryCount_Balanced","RegYr+UnionYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Union",-3.05075413003128,2.30391327979531,-1.32416187570321,0.193157812122537,756
+"4A_Pol_x_Mfg","Pol_MandateCount","TWFE","All40","Polarization_lag1:z_Base_Mfg",-1.45781802430858,0.492119314600089,-2.9623263730123,0.0051788551712308,756
+"4A_Pol_x_Mfg","Pol_MandateCount","RegYr+MfgYr","All40","Polarization_lag1:z_Base_Mfg",-2.14256342351183,0.67823679922281,-3.15901971990754,0.0030544183642999,756
+"4A_Pol_x_Mfg","Pol_MandateCount","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-2.24184968220791,0.609492184808854,-3.67822547701902,0.000707152805265595,756
+"4A_Pol_x_Union","Pol_MandateCount","TWFE","All40","Polarization_lag1:z_Base_Union",2.09379758406851,0.685808495879497,3.05303535410913,0.00406767684138794,756
+"4A_Pol_x_Union","Pol_MandateCount","RegYr+UnionYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Union",0.439049401891809,0.956008837303181,0.459252451191068,0.648602524088245,756
+"4A_Pol_x_Mfg","EERS_target","TWFE","All40","Polarization_lag1:z_Base_Mfg",-0.324604449327247,0.311997900446875,-1.04040587729057,0.304558572956075,676
+"4A_Pol_x_Mfg","EERS_target","RegYr+MfgYr","All40","Polarization_lag1:z_Base_Mfg",-0.742507079143106,0.383706817504528,-1.93508961861055,0.0602550889658375,676
+"4A_Pol_x_Mfg","EERS_target","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-0.748399395132855,0.342658362625913,-2.18409785594493,0.0350327534951542,676
+"4A_Pol_x_Union","EERS_target","TWFE","All40","Polarization_lag1:z_Base_Union",1.10191491719452,0.327186131873873,3.36785337105699,0.00171494292655889,676
+"4A_Pol_x_Union","EERS_target","RegYr+UnionYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Union",-0.0425063198333805,0.330060859612394,-0.128783279190685,0.898190992106752,676
+"4A_Pol_x_Mfg","GasTax","TWFE","All40","Polarization_lag1:z_Base_Mfg",0.0230973693793477,0.0284133418339722,0.812905764985781,0.42120701968257,754
+"4A_Pol_x_Mfg","GasTax","RegYr+MfgYr","All40","Polarization_lag1:z_Base_Mfg",0.0165716404911998,0.0329106002731503,0.503535042012576,0.617420593967512,754
+"4A_Pol_x_Mfg","GasTax","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-0.0229394261235926,0.0415774575024569,-0.551727486516872,0.584282856309676,754
+"4A_Pol_x_Union","GasTax","TWFE","All40","Polarization_lag1:z_Base_Union",0.0197995532626655,0.0410367618511094,0.482483323964565,0.632159770064598,754
+"4A_Pol_x_Union","GasTax","RegYr+UnionYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Union",0.00584490314163036,0.0469363899237325,0.12452817848002,0.901536745692302,754
+"4B_6Way_HorseRace","climate_irt","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Mfg",-0.847389341495552,0.278877523200833,-3.03857167035045,0.00422835569990905,716
+"4B_6Way_HorseRace","climate_irt","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Ideo",-0.474522924228813,0.251796328969724,-1.88455060552479,0.0669590867182148,716
+"4B_6Way_HorseRace","climate_irt","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Coal",0.308639773561097,0.323026004807861,0.955464169965756,0.34522833242756,716
+"4B_6Way_HorseRace","climate_irt","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Union",-0.060515930423284,0.242009305653556,-0.250056212755366,0.803856418405361,716
+"4B_6Way_HorseRace","climate_irt","6Way_RegYr_Trends","All40","Polarization_lag1:z_PctUrban",0.0782618892686842,0.195755756917291,0.399793551419029,0.691489860279369,716
+"4B_6Way_HorseRace","climate_irt","6Way_RegYr_Trends","All40","Polarization_lag1:EverDeregulated",0.278731447816453,0.531774873220899,0.52415309908911,0.603138497661045,716
+"4B_6Way_HorseRace","RPS_binding","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Mfg",-8.04986809690855,2.35099573010113,-3.424024975393,0.00146435836650199,755
+"4B_6Way_HorseRace","RPS_binding","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Ideo",-4.39353930296965,2.59695245110793,-1.69180583229209,0.0986596562534397,755
+"4B_6Way_HorseRace","RPS_binding","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Coal",1.54723927919367,2.14768062193161,0.720423355034089,0.475560463197023,755
+"4B_6Way_HorseRace","RPS_binding","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Union",4.16418072400485,3.27613747431611,1.27106409808829,0.211235040131483,755
+"4B_6Way_HorseRace","RPS_binding","6Way_RegYr_Trends","All40","Polarization_lag1:z_PctUrban",0.290614827869252,2.14131856930815,0.135717698447433,0.892742564425059,755
+"4B_6Way_HorseRace","RPS_binding","6Way_RegYr_Trends","All40","Polarization_lag1:EverDeregulated",11.4308140441258,4.77454651085034,2.39411513075615,0.0215661367668687,755
+"4B_6Way_HorseRace","Pol_CleanBinaryCount_Balanced","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Mfg",-4.41573960735053,1.15193273034669,-3.83333114080502,0.000449194879643597,756
+"4B_6Way_HorseRace","Pol_CleanBinaryCount_Balanced","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Ideo",-3.13788533526781,1.34051657089891,-2.34080309291786,0.0244490194409685,756
+"4B_6Way_HorseRace","Pol_CleanBinaryCount_Balanced","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Coal",2.20390776639557,1.2190601145416,1.80787455852766,0.0783429101764555,756
+"4B_6Way_HorseRace","Pol_CleanBinaryCount_Balanced","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Union",-2.23327773035808,1.24298490795447,-1.79670542744827,0.0801306256239801,756
+"4B_6Way_HorseRace","Pol_CleanBinaryCount_Balanced","6Way_RegYr_Trends","All40","Polarization_lag1:z_PctUrban",1.4156515098276,0.935438677453681,1.51335575911943,0.13825184876701,756
+"4B_6Way_HorseRace","Pol_CleanBinaryCount_Balanced","6Way_RegYr_Trends","All40","Polarization_lag1:EverDeregulated",4.52478066614797,2.47923143557869,1.82507393267697,0.0756560077241613,756
+"4B_6Way_HorseRace","Pol_MandateCount","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Mfg",-0.865275433599747,0.484629591504421,-1.78543664845908,0.0819690594681761,756
+"4B_6Way_HorseRace","Pol_MandateCount","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Ideo",-0.794999316940273,0.442761369003455,-1.79554805951029,0.0803178259222444,756
+"4B_6Way_HorseRace","Pol_MandateCount","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Coal",1.67985551867337,0.434449956075978,3.86662605250577,0.000407148053761126,756
+"4B_6Way_HorseRace","Pol_MandateCount","6Way_RegYr_Trends","All40","Polarization_lag1:z_Base_Union",-0.499492896681737,0.505050986460038,-0.988994992728837,0.328762107193864,756
+"4B_6Way_HorseRace","Pol_MandateCount","6Way_RegYr_Trends","All40","Polarization_lag1:z_PctUrban",0.332626694484406,0.258068431253413,1.28890888695247,0.205022927951451,756
+"4B_6Way_HorseRace","Pol_MandateCount","6Way_RegYr_Trends","All40","Polarization_lag1:EverDeregulated",4.08860889881482,0.864242089583772,4.73086065593489,2.9167993963599e-05,756
+"4C_Mfg_Tertiles","climate_irt","State + Year","Low_Mfg","Polarization_lag1 (Low_Mfg)",0.715518204578425,0.659575831376668,1.08481568083687,0.297711792661179,251
+"4C_Mfg_Tertiles","climate_irt","State + Year","Mid_Mfg","Polarization_lag1 (Mid_Mfg)",-1.29292731761459,0.707406171350001,-1.82770149594142,0.0925508875323038,234
+"4C_Mfg_Tertiles","climate_irt","State + Year","High_Mfg","Polarization_lag1 (High_Mfg)",-0.801095299898094,0.560209222383836,-1.42999305953805,0.178236144454419,231
+"4C_Mfg_Tertiles","RPS_binding","State + Year","Low_Mfg","Polarization_lag1 (Low_Mfg)",10.5247054830948,4.76573892559442,2.20840999631176,0.0457845385752662,265
+"4C_Mfg_Tertiles","RPS_binding","State + Year","Mid_Mfg","Polarization_lag1 (Mid_Mfg)",5.13675096636874,10.6196918771648,0.483700565495137,0.637304858045031,246
+"4C_Mfg_Tertiles","RPS_binding","State + Year","High_Mfg","Polarization_lag1 (High_Mfg)",-5.64799307608852,2.68965598576661,-2.09989422661379,0.0575557478362693,244
+"4C_Mfg_Tertiles","EERS_target","State + Year","Low_Mfg","Polarization_lag1 (Low_Mfg)",0.459186262967219,0.710135643691123,0.64661768078627,0.529130921143093,237
+"4C_Mfg_Tertiles","EERS_target","State + Year","Mid_Mfg","Polarization_lag1 (Mid_Mfg)",-1.98797229028661,0.959571758620604,-2.0717286356409,0.0605026324473664,221
+"4C_Mfg_Tertiles","EERS_target","State + Year","High_Mfg","Polarization_lag1 (High_Mfg)",-1.2384071635723,0.332654824027237,-3.72279935273357,0.00291194797256684,218
+"4C_Mfg_Tertiles","Pol_MandateCount","State + Year","Low_Mfg","Polarization_lag1 (Low_Mfg)",1.32607217821743,1.24057946366468,1.06891353360001,0.304555511251524,265
+"4C_Mfg_Tertiles","Pol_MandateCount","State + Year","Mid_Mfg","Polarization_lag1 (Mid_Mfg)",-3.91333327317063,2.04698378485467,-1.91175587326329,0.0800773365314198,247
+"4C_Mfg_Tertiles","Pol_MandateCount","State + Year","High_Mfg","Polarization_lag1 (High_Mfg)",-1.67751830066067,0.898263777347684,-1.86751190793188,0.0864379807026243,244
+"4C_Mfg_Tertiles","Pol_CleanBinaryCount_Balanced","State + Year","Low_Mfg","Polarization_lag1 (Low_Mfg)",4.55750298416841,2.8950981835541,1.57421361736806,0.139451523508021,265
+"4C_Mfg_Tertiles","Pol_CleanBinaryCount_Balanced","State + Year","Mid_Mfg","Polarization_lag1 (Mid_Mfg)",-4.45037818308634,2.41153989344509,-1.84545078237482,0.0897785926449202,247
+"4C_Mfg_Tertiles","Pol_CleanBinaryCount_Balanced","State + Year","High_Mfg","Polarization_lag1 (High_Mfg)",-5.23528387158573,3.55215687527672,-1.47383239406562,0.166270146530657,244
+"4D_LeadLag","climate_irt","RegYr+Trends+Lead1","All40","Polarization_lag1:z_Base_Mfg",-0.775965876394814,0.248236479614318,-3.12591395753124,0.00334197332446296,673
+"4D_LeadLag","climate_irt","RegYr+Trends+Lead1","All40","z_Base_Mfg:Polarization_lead1",-0.369187035980395,0.336599739960969,-1.09681319427996,0.279449482246462,673
+"4D_LeadLag","RPS_binding","RegYr+Trends+Lead1","All40","Polarization_lag1:z_Base_Mfg",-7.3802450881674,2.69862692607916,-2.73481488561672,0.00934106396294059,711
+"4D_LeadLag","RPS_binding","RegYr+Trends+Lead1","All40","z_Base_Mfg:Polarization_lead1",-3.94760321351419,1.96269777821327,-2.01131486331424,0.0512396299076664,711
+"4E_Real_Outcomes","log_EPC","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",0.0272859639825583,0.0621950373881339,0.438716095824136,0.66328816421875,756
+"4E_Real_Outcomes","log_Elec_CO2_pc","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",0.104202971676128,0.0807858401698693,1.28986678181497,0.204693408986611,756
+"4E_Real_Outcomes","log_NonElec_CO2_pc","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-0.0084153116474125,0.0682821067590722,-0.123243292376804,0.90254740211954,756
+"4E_Real_Outcomes","EnergyIntensity_kBtu_per_2012USD","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",-2.17171050744763,0.639090536661196,-3.39812652960457,0.00157520278458238,756
+"4E_Real_Outcomes","Elec_CarbonIntensity_t_per_MWh","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",0.00859978380827121,0.0478146686444557,0.1798566015843,0.85819641265371,756
+"4E_Real_Outcomes","Gen_Coal_Share","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",5.82754695615859,6.11549170354284,0.952915519905384,0.346501894538173,756
+"4E_Real_Outcomes","Gen_WindSolar_Share","RegYr+MfgYr+IdeoIntYr","All40","Polarization_lag1:z_Base_Mfg",3.04189381203223,4.24760420762168,0.716143421878623,0.478169264653492,756

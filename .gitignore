@@ -1,0 +1,4 @@
+awh/data_cache/
+.DS_Store
+*.RData
+*.Rhistory

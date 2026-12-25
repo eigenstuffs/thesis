@@ -1,0 +1,4 @@
+dv,min_est,max_est,worst_state,max_pval,pct_p05
+z_clim,-0.133,-0.0902,CO,0.0482,100
+z_mand,-0.1521,-0.1006,CA,0.0247,100
+z_rps,-0.272,-0.184,CA,0.0204,100
