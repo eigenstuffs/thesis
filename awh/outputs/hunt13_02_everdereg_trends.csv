@@ -1,0 +1,10 @@
+outcome,b_twfe,p_twfe,b_regyr,p_regyr
+log_Util_GDP_pc,-0.00495,0.2289,-0.007,0.2087
+log_Util_Jobs_pc,-0.00447,0.1845,-0.00283,0.3509
+log_Util_Comp_per_Job,-0.00269,0.118,-0.00078,0.7016
+log_Util_GDP_per_Job,-0.00052,0.9115,-0.00414,0.4639
+Util_Labor_Share,-0.00079,0.4732,0.00056,0.6114
+log_Util_Rel_Comp_per_Job,-4e-05,0.9852,0.00102,0.7355
+log_Util_CapSurplus_pc,-0.00395,0.4307,-0.00775,0.239
+Util_GDP_Share,-7e-05,0.4301,-0.00012,0.3041
+Util_Jobs_Share,-2e-05,0.1056,-1e-05,0.3138

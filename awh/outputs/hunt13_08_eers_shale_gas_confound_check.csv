@@ -1,0 +1,27 @@
+outcome,spec,att,se,p
+log_Util_CapSurplus_pc,1. Baseline sunab (State + Year),-0.139,0.0419,0.002
+log_Util_CapSurplus_pc,2. + Gas & Coal Fuel Prices,-0.1187,0.0394,0.0048
+log_Util_CapSurplus_pc,3. + Base_GasGen_Share x Year,-0.1259,0.0408,0.0039
+log_Util_CapSurplus_pc,4. + Base_CoalGen_Share x Year,-0.1324,0.0423,0.0034
+log_Util_CapSurplus_pc,5. + Base_Price_Elec x Year,-0.108,0.0409,0.0121
+log_Util_CapSurplus_pc,6. + EverDereg x Year + Region x Year,-0.1434,0.0437,0.0023
+log_Util_CapSurplus_pc,7. + Retail Elec Price + Fuel Prices,-0.0745,0.0358,0.0448
+log_Util_CapSurplus_pc,8. + ALL (GasGen*Yr + BasePrice*Yr + Reg*Yr),-0.1285,0.0431,0.005
+log_Util_CapSurplus_pc,9. + State[Year] linear trends (TWFE sunab),-0.0405,0.0152,0.0115
+Util_Labor_Share,1. Baseline sunab (State + Year),0.0251,0.0089,0.0074
+Util_Labor_Share,2. + Gas & Coal Fuel Prices,0.0243,0.0084,0.0063
+Util_Labor_Share,3. + Base_GasGen_Share x Year,0.0213,0.0083,0.0146
+Util_Labor_Share,4. + Base_CoalGen_Share x Year,0.0214,0.008,0.0115
+Util_Labor_Share,5. + Base_Price_Elec x Year,0.0176,0.0074,0.0229
+Util_Labor_Share,6. + EverDereg x Year + Region x Year,0.0221,0.0092,0.0208
+Util_Labor_Share,7. + Retail Elec Price + Fuel Prices,0.0133,0.0075,0.0843
+Util_Labor_Share,8. + ALL (GasGen*Yr + BasePrice*Yr + Reg*Yr),0.0203,0.0079,0.014
+Util_Labor_Share,9. + State[Year] linear trends (TWFE sunab),0.0091,0.0032,0.0079
+log_Price_Elec_All,1. Baseline sunab (State + Year),-0.0976,0.0266,8e-04
+log_Price_Elec_All,2. + Gas & Coal Fuel Prices,-0.0883,0.0269,0.0024
+log_Price_Elec_All,3. + Base_GasGen_Share x Year,-0.0779,0.0267,0.006
+log_Price_Elec_All,4. + Base_CoalGen_Share x Year,-0.0834,0.024,0.0013
+log_Price_Elec_All,5. + Base_Price_Elec x Year,-0.0594,0.0292,0.0495
+log_Price_Elec_All,6. + EverDereg x Year + Region x Year,-0.0886,0.0194,1e-04
+log_Price_Elec_All,8. + ALL (GasGen*Yr + BasePrice*Yr + Reg*Yr),-0.081,0.0274,0.0054
+log_Price_Elec_All,9. + State[Year] linear trends (TWFE sunab),-0.0352,0.0112,0.0033

@@ -1,0 +1,11 @@
+State,Year,item,LegRegime,prev,curr,trans_type
+FL,2011,w_ghg_targets_21,UnifiedRep,1,0,Repeal_1_to_0
+RI,2014,w_ghg_targets_21,UnifiedDem,1,2,Upgrade_1_to_2_Escalate
+VT,2005,w_ghg_targets_21,UnifiedDem,1,2,Upgrade_1_to_2_Escalate
+IN,2015,w_ee_21,UnifiedRep,2,0,Repeal_2_to_0
+IL,2007,w4_environment_state_rps_21,UnifiedDem,1,2,Upgrade_1_to_2_Escalate
+KS,2015,w4_environment_state_rps_21,UnifiedRep,2,1,Downgrade_2_to_1_VolExec
+MN,2007,w4_environment_state_rps_21,UnifiedDem,1,2,Upgrade_1_to_2_Escalate
+MO,2008,w4_environment_state_rps_21,UnifiedRep,1,2,Upgrade_1_to_2_Escalate
+VT,2015,w4_environment_state_rps_21,UnifiedDem,1,2,Upgrade_1_to_2_Escalate
+WV,2015,w4_environment_state_rps_21,UnifiedRep,2,0,Repeal_2_to_0

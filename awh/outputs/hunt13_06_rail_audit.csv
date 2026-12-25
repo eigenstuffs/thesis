@@ -1,0 +1,13 @@
+outcome,pred,b_twfe,p_twfe,b_rg_ctrl,p_rg_ctrl,b_trend,p_trend,b_noCoalRail4,p_noCoalRail4
+Polarization,RailSh_lag1_z,0.0184,0.0994,0.0182,0.2271,0.0045,0.48,0.0117,0.3343
+Polarization,RailGDP_lag1_z,0.011,0.3694,0.0159,0.3233,-8e-04,0.9004,0.0091,0.4756
+Polarization_BothChambersOnly,RailSh_lag1_z,0.0162,0.1588,0.0159,0.2891,0.0031,0.6328,0.0116,0.3394
+Polarization_BothChambersOnly,RailGDP_lag1_z,0.0089,0.4735,0.015,0.3429,-0.0021,0.7314,0.0092,0.4708
+Reps,RailSh_lag1_z,0.0095,0.1532,0.0095,0.3055,0.0045,0.3924,0.0062,0.407
+Reps,RailGDP_lag1_z,0.0047,0.4972,0.0073,0.4649,7e-04,0.8918,0.0045,0.5324
+Dems,RailSh_lag1_z,-0.0089,0.2808,-0.0088,0.349,1e-04,0.9909,-0.0055,0.5542
+Dems,RailGDP_lag1_z,-0.0063,0.4657,-0.0085,0.3842,0.0015,0.7861,-0.0045,0.6186
+Ideology,RailSh_lag1_z,6e-04,0.9847,0.0092,0.7399,-0.0317,0.1834,-0.0027,0.9407
+Ideology,RailGDP_lag1_z,-0.0036,0.899,-5e-04,0.9861,-0.0311,0.1647,-0.0034,0.9161
+mass_econ_con_est,RailSh_lag1_z,-0.0087,0.5316,2e-04,0.9868,-0.0163,0.0554,-0.0066,0.6598
+mass_econ_con_est,RailGDP_lag1_z,-0.0041,0.7654,0.0048,0.7332,-0.0149,0.0934,-0.0058,0.6796
