@@ -1,0 +1,23 @@
+sample,policy,n_1998,n_ever,n_post98,first_yr,obs_window,t_1st_to_50pct,t_1st_to_50pct_trunc6,iqr_yrs,peak_1yr_n,peak_2yr_n,pct_in_peak1,pct_in_peak2,n_within_2yrs,n_within_3yrs,n_within_5yrs,scheme1_hunt4,scheme2_obj_all22,scheme3_obj_binding,scheme4_pre2020_only
+Full_50,Gas Preemption (Audited),0,27,27,2020,6,1,1,2,16,20,59.3,74.1,20,20,26,Modular,Modular,Modular,NA
+Full_50,RPS Binding (>=2),7,32,25,1999,27,7,5,4,6,8,24,32,2,2,4,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,RPS 100% Clean/CES (==3),0,16,16,2015,11,6,4,3,4,5,25,31.2,1,1,6,Bespoke,Bespoke,Bespoke,NA
+Full_50,GHG Cap-and-Trade (Enactment),0,14,14,2006,20,0,0,1,8,11,57.1,78.6,11,11,11,Modular,Modular,Modular,Modular
+Full_50,GHG Power Plant Standards,1,9,8,2001,25,6,3,7,1,2,12.5,25,1,1,2,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,GHG Targets (Statutory ==2),0,17,17,2003,23,4,4,12,5,7,29.4,41.2,2,2,9,NA,Bespoke,Bespoke,NA
+Full_50,EERS Binding (==2),0,29,29,1999,27,9,5,3,7,12,24.1,41.4,2,2,2,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,Electric Decoupling (Full ==3),1,21,20,2001,25,9,6,8,3,5,15,25,1,1,1,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,Gas Decoupling (Any >=1),5,37,32,1999,27,9,1,4,6,10,18.8,31.2,3,3,4,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,Community Solar,0,23,23,2008,18,7,2,5,4,7,17.4,30.4,3,5,6,Bespoke,Bespoke,NA,Bespoke
+Full_50,Net Metering (Any Adopted),14,45,31,1999,27,6,2,7,6,7,19.4,22.6,6,10,12,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,PACE Financing,0,41,41,2008,18,2,1,6,14,22,34.1,53.7,16,24,27,Modular,Bespoke,NA,Bespoke
+Full_50,Solar Tax Credit (Any >=1),24,43,19,1999,27,8,2,8,3,5,15.8,26.3,2,4,6,Bespoke,Bespoke,NA,Bespoke
+Full_50,MGPO Green Power Option (>=1),0,29,29,1999,27,14,2,13,4,7,13.8,24.1,1,4,6,NA,Bespoke,NA,NA
+Full_50,CA Clean Cars (Sec 177),0,20,20,2002,24,4,3,4,6,8,30,40,1,3,11,Modular,Modular,Modular,Modular
+Full_50,ACC2 ZEV Mandate,0,12,12,2022,4,1,1,1,7,12,58.3,100,12,12,12,Modular,Modular,Modular,NA
+Full_50,Complete Streets (Any >=1),4,37,33,2000,26,10,2,5,6,10,18.2,30.3,3,4,7,NA,Bespoke,NA,NA
+Full_50,Public Building Standards,0,48,48,2000,26,6,5,4,8,15,16.7,31.2,5,6,12,NA,Bespoke,NA,NA
+Full_50,Climate Action Plan (State-Init),2,33,31,2000,26,8,4,2,14,17,45.2,54.8,1,2,5,NA,Bespoke,NA,NA
+Full_50,Public Benefit Funds,8,23,15,1999,27,0,0,9,8,10,53.3,66.7,10,10,10,Bespoke,Bespoke,Bespoke,Bespoke
+Full_50,Fuel Gen Disclosure,7,24,17,1999,27,0,0,2,9,11,52.9,64.7,11,13,15,NA,Bespoke,NA,NA
+Full_50,GHG Reporting/Registry (>=1),0,42,42,2006,20,1,1,2,23,27,54.8,64.3,24,28,42,Modular,Modular,NA,Modular

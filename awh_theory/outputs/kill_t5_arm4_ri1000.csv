@@ -1,0 +1,6 @@
+test,obs_est_pp_yr,ri_policy_cluster_p_2s,ri_policy_cluster_p_1s,ri_within_state_p_2s
+All22_ExecPUC,1.1378,0.004,0.004,0.001
+All22_NoACC2_ExecPUC,0.9089,0.009,0.009,0.001
+All22_SalientVoter,1.9512,0.009,0.009,0.001
+Blue_SalientVoter,2.315,0.016,0.016,0.001
+Blue_NoACC2_SalientVoter,1.243,0.031,0.031,0.001

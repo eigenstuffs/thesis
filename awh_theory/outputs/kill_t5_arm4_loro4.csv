@@ -1,0 +1,5 @@
+dropped_region,exec_est,exec_p,puc_est,puc_p,blue_sal_est,blue_sal_p
+Midwest,1.608,0,1.032,2e-4,2.124,0
+Northeast,2.166,0,1.11,2e-4,2.657,0
+South,1.319,2e-4,1.126,1e-4,2.25,1e-4
+West,1.535,3e-4,0.697,0.0027,1.949,0.003

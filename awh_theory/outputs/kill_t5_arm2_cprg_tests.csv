@@ -1,0 +1,4 @@
+sample,nonCAP_preempt_k,nonCAP_preempt_n,nonCAP_preempt_pct,p_binom_nonCAP,nonCAP_preempt_MO1_k,nonCAP_preempt_MO1_n,p_binom_nonCAP_MO1,legacyCAP_preempt_actual_k,legacyCAP_preempt_actual_n,legacyCAP_actual_pct,ALL_preempt_actual_k,ALL_preempt_actual_n,ALL_preempt_actual_pct,p_binom_ALL_preempt,nonPreempt_actual_k,nonPreempt_actual_n,nonPreempt_actual_pct,p_fisher_preempt_vs_non,ALL_UnifiedRep_actual_k,ALL_UnifiedRep_actual_n,ALL_UnifiedRep_pct,p_binom_Rep
+Discovery_35,11,12,91.7,0.00635,11,12,0.00635,4,7,57.1,15,19,78.9,0.01921,16,16,100,0.10879,18,22,81.8,0.00434
+Holdout_15,4,5,80,0.375,3,4,0.625,3,3,100,7,8,87.5,0.07031,7,7,100,1,7,8,87.5,0.07031
+Full_50,15,17,88.2,0.00235,14,16,0.00418,7,10,70,22,27,81.5,0.00151,23,23,100,0.05398,25,30,83.3,3.2e-4

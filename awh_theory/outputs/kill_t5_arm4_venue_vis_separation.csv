@@ -1,0 +1,6 @@
+test,fe_est,p_state,p_twoway,poisson_rr,exact_p,counts
+Pure_Venue_BuriedOnly_PUC_vs_Stat,0.579,0.147,0.0332,2.37,0.03508,14/1372 vs 11/2550
+Pure_Vis_ExecPUC_Sal_vs_Bur,1.981,0.0037,0.014,2.34,0.009513,30/1259 vs 14/1372
+Pure_Vis_ExecPUC_NoACC2_Sal_vs_Bur,1.363,0.037,0.0329,1.76,0.09794,22/1225 vs 14/1372
+Pure_Vis_PUCOnly_NEM_vs_Decoup,1.479,0.045,NA,1.82,0.1011,17/917 vs 14/1372
+Within_GHGTarget_JC1_NoUnrescinded,NA,NA,NA,NA,0.09173,3/15 vs 0/17

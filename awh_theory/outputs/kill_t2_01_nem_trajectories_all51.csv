@@ -1,0 +1,52 @@
+abb,split,region4,EverDereg,pre21_Dereg,pre21_ideo,ever_retail,n_transitions_from_retail,first_exit_any,first_exit_nb,solar_at_exit,dec_at_exit,p_at_exit,max_solar_24,trajectory
+DC,dc_special,NA,NA,NA,NA,1,0,NA,NA,NA,NA,NA,6.842,1998:none -> 2000:retail_nem
+HI,discovery,West,0,0,-0.867,1,1,2015,2015,34.505,3,49.09,61.755,1998:none -> 2004:retail_nem -> 2015:net_billing_dg_tariff
+VT,discovery,Northeast,0,0,-0.79,1,1,2017,2017,3.806,3,22.7,7.925,1998:retail_nem -> 2017:net_billing_dg_tariff
+ME,discovery,Northeast,1,1,-0.65,1,1,2018,2018,1.523,3,20.44,4.012,1998:retail_nem -> 2018:net_billing_dg_tariff -> 2019:retail_nem
+UT,discovery,West,0,0,0.756,1,1,2018,2018,2.481,1,14.01,7.143,1998:none -> 2002:retail_nem -> 2018:net_billing_dg_tariff
+KY,discovery,South,0,0,0.793,1,1,2021,2021,0.18,2,13.17,0.533,1998:none -> 2005:retail_nem -> 2021:net_billing_dg_tariff
+SC,discovery,South,0,0,0.655,1,1,2021,NA,0.859,2,15.49,1.486,1998:none -> 2014:retail_nem -> 2021:tou_retail_nem
+IN,discovery,Midwest,0,0,0.873,1,1,2022,2022,0.44,2,15.48,0.611,1998:none -> 2004:retail_nem -> 2022:net_billing_dg_tariff
+CA,discovery,West,0,0,-1.252,1,1,2023,2023,23.695,3,27.7,31.76,1998:retail_nem -> 2023:net_billing_dg_tariff
+NC,discovery,South,0,0,0.77,1,1,2023,NA,0.79,2,12.46,1.227,1998:none -> 2005:retail_nem -> 2023:tou_retail_nem
+AR,discovery,South,0,0,1.03,1,1,2024,2024,1.238,2,12.61,2.111,1998:none -> 2001:retail_nem -> 2024:net_billing_dg_tariff
+OR,discovery,West,1,1,-0.877,1,1,2024,2024,3.704,0,13.11,4.282,1998:none -> 1999:retail_nem -> 2024:mixed_nem_netbilling
+IL,discovery,Midwest,1,1,-0.405,1,1,2025,2025,3.074,3,15.87,3.074,1998:none -> 2007:retail_nem -> 2025:net_billing_dg_tariff
+WV,discovery,South,0,0,0.711,1,1,2025,2025,0.56,1,15.07,0.56,1998:none -> 2006:retail_nem -> 2025:net_billing_dg_tariff
+AK,discovery,West,0,0,0.374,1,0,NA,NA,NA,NA,NA,0.722,1998:none -> 2010:retail_nem
+FL,discovery,South,0,0,0.443,1,0,NA,NA,NA,NA,NA,9.066,1998:none -> 2008:retail_nem
+IA,discovery,Midwest,0,0,0.618,1,0,NA,NA,NA,NA,NA,1.578,1998:retail_nem
+KS,discovery,Midwest,0,0,0.355,1,0,NA,NA,NA,NA,NA,0.879,1998:none -> 2009:retail_nem
+MA,discovery,Northeast,1,1,-1.091,1,0,NA,NA,NA,NA,NA,8.887,1998:none -> 2008:retail_nem
+MD,discovery,South,1,1,-0.976,1,0,NA,NA,NA,NA,NA,4.303,1998:retail_nem
+MT,discovery,West,1,0,0.699,1,0,NA,NA,NA,NA,NA,1.594,1998:none -> 1999:retail_nem
+ND,discovery,Midwest,0,0,0.691,1,0,NA,NA,NA,NA,NA,0.06,1998:retail_nem
+NE,discovery,Midwest,0,0,0.579,1,0,NA,NA,NA,NA,NA,0.477,1998:none -> 2009:retail_nem
+NJ,discovery,Northeast,1,1,-0.987,1,0,NA,NA,NA,NA,NA,7.713,1998:none -> 1999:retail_nem
+NM,discovery,West,0,0,-0.839,1,0,NA,NA,NA,NA,NA,9.561,1998:none -> 2008:retail_nem
+OH,discovery,Midwest,1,1,0.699,1,0,NA,NA,NA,NA,NA,0.613,1998:none -> 1999:retail_nem
+OK,discovery,South,0,0,1.086,1,0,NA,NA,NA,NA,NA,0.84,1998:retail_nem
+PA,discovery,Northeast,1,1,0.363,1,0,NA,NA,NA,NA,NA,1.703,1998:none -> 2004:retail_nem
+RI,discovery,Northeast,1,1,-0.513,1,0,NA,NA,NA,NA,NA,7.376,1998:none -> 2006:retail_nem
+VA,discovery,South,1,1,0.025,1,0,NA,NA,NA,NA,NA,2.067,1998:none -> 1999:retail_nem
+WA,discovery,West,0,0,-0.884,1,0,NA,NA,NA,NA,NA,1.508,1998:retail_nem
+WI,discovery,Midwest,0,0,0.657,1,0,NA,NA,NA,NA,NA,1.173,1998:retail_nem
+WY,discovery,West,0,0,0.431,1,0,NA,NA,NA,NA,NA,0.978,1998:none -> 2001:retail_nem
+GA,discovery,South,0,0,0.802,0,0,NA,NA,NA,NA,NA,0.5,1998:none -> 2001:net_billing_dg_tariff
+ID,discovery,West,0,0,0.878,0,0,NA,NA,NA,NA,NA,2.411,1998:none -> 2001:utility_only_voluntary -> 2024:utility_only_mixed
+MS,discovery,South,0,0,0.712,0,0,NA,NA,NA,NA,NA,0.129,1998:none -> 2015:net_billing_dg_tariff
+NV,holdout,West,0,0,-0.608,1,1,2016,2016,3.261,2,16.89,14.663,1998:retail_nem -> 2016:net_billing_dg_tariff -> 2017:mixed_nem_netbilling
+AZ,holdout,West,0,0,0.799,1,1,2017,2017,5.718,2,15.88,12.862,1998:none -> 2008:retail_nem -> 2017:net_billing_dg_tariff
+NH,holdout,Northeast,1,1,-0.388,1,1,2017,2017,1.274,1,24.02,5.321,1998:retail_nem -> 2017:mixed_nem_netbilling
+NY,holdout,Northeast,1,1,-1.063,1,1,2017,2017,1.838,3,22.98,4.761,1998:retail_nem -> 2017:mixed_nem_netbilling
+MI,holdout,Midwest,1,1,0.497,1,1,2019,2019,0.521,1,19.3,1.062,1998:none -> 2008:retail_nem -> 2019:net_billing_dg_tariff
+LA,holdout,South,0,0,0.582,1,1,2020,2020,0.812,2,12.03,1.089,1998:none -> 2003:retail_nem -> 2020:net_billing_dg_tariff
+CO,holdout,West,0,0,-0.838,1,0,NA,NA,NA,NA,NA,7.969,1998:none -> 2005:retail_nem
+CT,holdout,Northeast,1,1,-0.939,1,0,NA,NA,NA,NA,NA,9.647,1998:retail_nem
+DE,holdout,South,1,1,-0.664,1,0,NA,NA,NA,NA,NA,3.2,1998:none -> 1999:retail_nem
+MN,holdout,Midwest,0,0,0.059,1,0,NA,NA,NA,NA,NA,1.493,1998:retail_nem
+MO,holdout,Midwest,0,0,1.148,1,0,NA,NA,NA,NA,NA,1.354,1998:none -> 2007:retail_nem
+AL,holdout,South,0,0,0.897,0,0,NA,NA,NA,NA,NA,0.144,1998:utility_avoided_cost_no_mandate
+SD,holdout,Midwest,0,0,0.721,0,0,NA,NA,NA,NA,NA,0.125,1998:utility_avoided_cost_no_mandate
+TN,holdout,South,0,0,0.917,0,0,NA,NA,NA,NA,NA,0.086,1998:none
+TX,holdout,South,1,1,1,0,0,NA,NA,NA,NA,NA,2.796,1998:utility_only_voluntary -> 2008:utility_only_mixed

@@ -1,0 +1,3 @@
+spec,b_obs,t_obs,p_ri_two,p_ri_one
+ever_dec_plus_eers ~ b_union + TW_MRP_Ideo,0.025983753252638367,2.7368558024589653,0.005994005994005994,0.002997002997002997
+ever_dec_plus_eers ~ b_union + b_sh_mine + b_sh_mfg + b_sh_util + EverDereg + TW_MRP_Ideo,0.026592362907258,2.6942199155049384,0.011988011988011988,0.004995004995004995
