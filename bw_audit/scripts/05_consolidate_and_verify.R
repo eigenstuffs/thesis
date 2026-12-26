@@ -98,6 +98,33 @@ pol_all <- out_df %>%
 stopifnot(nrow(pol_all) == 1479L)
 stopifnot(sum(duplicated(pol_all[, c("abb", "year")])) == 0L)
 
+# -------------------------------------------------------------------------
+# 3b. Second-round corrections: every row of verified_corrections.csv was checked against the source it cites,
+#     and the gasoline tax is replaced by the one-definition series from 04b_build_gas_tax_consistent.py
+# -------------------------------------------------------------------------
+fixes <- read_csv(file.path(dc_dir, "verified_corrections.csv"), show_col_types = FALSE,
+                  col_types = cols(value = col_character(), .default = col_guess()))
+stopifnot(all(fixes$column %in% names(pol_all)), all(fixes$abb %in% pol_all$abb),
+          all(fixes$year_start <= fixes$year_end), all(grepl("^http|^LBNL", fixes$source_url)))
+fix_cells <- fixes %>% rowwise() %>% reframe(column, abb, year = year_start:year_end, value)
+stopifnot(!any(duplicated(fix_cells[c("column", "abb", "year")])))
+n_changed <- 0L
+for (i in seq_len(nrow(fix_cells))) {
+  k <- which(pol_all$abb == fix_cells$abb[i] & pol_all$year == fix_cells$year[i])
+  new <- suppressWarnings(as.numeric(fix_cells$value[i])); old <- pol_all[[fix_cells$column[i]]][k]
+  if (!identical(is.na(old), is.na(new)) || (!is.na(new) && abs(old - new) > 1e-9)) n_changed <- n_changed + 1L
+  pol_all[[fix_cells$column[i]]][k] <- new
+}
+cat("\nSecond-round corrections:", nrow(fixes), "rows,", nrow(fix_cells), "cells listed,", n_changed, "cells changed.\n")
+
+gas <- read_csv(file.path(dc_dir, "gas_tax_consistent_1998_2026.csv"), show_col_types = FALSE)
+cpi20 <- unique(pol_all$cpi_u_annual_gD[pol_all$year == 2020])
+pol_all <- pol_all %>%
+  rename(z_gasoline_tax_fta_spliced_old = z_gasoline_tax_nominal) %>%
+  left_join(gas %>% transmute(abb, year, z_gasoline_tax_nominal = gas_tax_cpg / 100), by = c("abb", "year")) %>%
+  mutate(z_gasoline_tax_real_cpi = z_gasoline_tax_nominal * cpi20 / cpi_u_annual_gD)
+stopifnot(nrow(pol_all) == 1479L, !anyNA(pol_all$z_gasoline_tax_real_cpi))
+
 # Standardize canonical 25 audited policy column names (keeping all companion columns!)
 # Let's map each B&W original variable name -> canonical audited column in pol_all
 pol_map <- tribble(

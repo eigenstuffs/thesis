@@ -78,6 +78,8 @@ Group D z_gasoline_tax_real_cpi 2024-2026 sample (CA, TX, MI):
 7 TX     2024                  0.2                     0.165         314.
 8 TX     2025                  0.2                     0.161         322.
 9 TX     2026                  0.2                     0.156         333.
+
+Second-round corrections: 226 rows, 720 cells listed, 709 cells changed.
 New names:
 • `` -> `...1`
 
@@ -87,92 +89,92 @@ New names:
    <chr> <chr>                                                       <int>
  1 E     climate_action_plan_21                                         19
  2 C     community_solar                                                10
- 3 D     environment_CA_car_emissions_standards_21                       1
- 4 A     environment_ghg_cap_21                                         41
+ 3 D     environment_CA_car_emissions_standards_21                       5
+ 4 A     environment_ghg_cap_21                                         39
  5 D     environment_preemption_naturalgasbans                           0
- 6 E     environment_publicbenefit_funds_21                             14
+ 6 E     environment_publicbenefit_funds_21                             25
  7 E     fgd_21                                                          5
  8 A     ghg_standards_21                                               12
- 9 C     netmeter_yearadopted_21                                         6
-10 C     pace_21                                                        40
-11 D     public_building_standards                                      63
-12 D     w_complete_streets_21                                         132
+ 9 C     netmeter_yearadopted_21                                        10
+10 C     pace_21                                                        72
+11 D     public_building_standards                                      95
+12 D     w_complete_streets_21                                         174
 13 B     w_ee_21                                                        54
-14 C     w_Environment_Solar_TaxCredit_21                               42
-15 E     w_environment_state_nepas_21                                   46
-16 E     w_gg_rr_21                                                     42
-17 A     w_ghg_targets_21                                               98
+14 C     w_Environment_Solar_TaxCredit_21                               58
+15 E     w_environment_state_nepas_21                                   69
+16 E     w_gg_rr_21                                                     46
+17 A     w_ghg_targets_21                                               95
 18 B     w_low_income_ee_21                                              1
 19 C     w_mgpo_21                                                      10
-20 B     w4_electric_decoupling_21                                     126
-21 A     w4_environment_state_rps_21                                    15
-22 B     w4_gas_decoupling_21                                          164
-23 B     x_eers                                                         46
-24 A     x_RPS_targets_bindingonly                                      43
-25 D     z_gasoline_tax                                                 18
+20 B     w4_electric_decoupling_21                                     187
+21 A     w4_environment_state_rps_21                                    18
+22 B     w4_gas_decoupling_21                                          212
+23 B     x_eers                                                         72
+24 A     x_RPS_targets_bindingonly                                     165
+25 D     z_gasoline_tax                                                281
    states_98_20_val_changed cells_98_20_bw_na_filled states_changed_2021_2026
                       <int>                    <int>                    <int>
  1                        1                       23                        1
  2                        3                      510                        2
- 3                        1                        0                        4
- 4                       14                      408                        2
+ 3                        2                        0                        4
+ 4                       15                      408                        2
  5                        0                     1122                       23
- 6                        1                        0                        0
+ 6                        3                        0                        0
  7                        1                        0                        0
  8                        3                       23                        1
- 9                        1                        0                        0
-10                        4                        0                        5
-11                        6                        1                        0
-12                       10                        0                        3
+ 9                        3                        0                        0
+10                       12                        0                        4
+11                       10                        1                        0
+12                       15                        0                        2
 13                        4                       23                        3
-14                        6                       23                        2
-15                        2                        0                        0
-16                        6                      123                        1
+14                        9                       23                        3
+15                        3                        0                        0
+16                        7                      123                        1
 17                       11                       23                        3
 18                        1                        0                        8
 19                        2                       23                        3
-20                       15                       23                        6
-21                        5                        0                       12
-22                       15                       23                        4
-23                       13                      102                       20
-24                        9                        1                       25
-25                       17                        3                       29
+20                       23                       23                        5
+21                        7                        0                       12
+22                       23                       23                        4
+23                       20                      102                       22
+24                       25                        1                       27
+25                       41                        3                       28
    last_verified_yr na_cells_2021_2026 n_nonzero_2020_aud n_nonzero_last_aud
               <dbl>              <int>              <int>              <int>
  1             2026                  0                 32                 33
  2             2026                  0                 22                 24
  3             2026                  0                 15                 17
- 4             2026                  0                 11                 13
+ 4             2026                  0                 12                 14
  5             2026                  0                  4                 27
- 6             2026                  0                 25                 25
+ 6             2026                  0                 22                 22
  7             2026                  0                 25                 25
  8             2026                  0                  7                  8
  9             2026                  0                 46                 46
-10             2026                  0                 36                 40
-11             2024                102                 46                 46
-12             2026                  0                 36                 38
-13             2026                  0                 36                 34
-14             2026                  0                 40                 38
+10             2026                  0                 37                 41
+11             2024                102                 47                 47
+12             2026                  0                 37                 38
+13             2026                  0                 36                 36
+14             2026                  0                 40                 37
 15             2026                  0                 17                 17
 16             2026                  0                 42                 42
 17             2026                  0                 23                 22
 18             2025                204                 44                 42
 19             2026                  0                 26                 29
-20             2026                  0                 38                 37
+20             2026                  0                 38                 38
 21             2026                  0                 39                 36
-22             2026                  0                 35                 36
-23             2026                  3                 27                 24
+22             2026                  0                 33                 35
+23             2026                  4                 28                 24
 24             2026                  0                 30                 29
 25             2026                  0                 51                 51
 
-TOTAL historical value cells corrected (1998-2020, excluding gas-tax CPI deflation): 1048 
+TOTAL historical value cells corrected (1998-2020, excluding gas-tax CPI deflation): 1734 
 TOTAL historical NA cells repaired (1998-2020, incl. DC, w_gg_rr_21 2019-20, pre-onset 0s): 2454 
-TOTAL state-year policy transitions in 2021-2026 (non-gas-tax): 216 
-TOTAL state-year transitions in 2021-2026 (incl. gas-tax): 335 
+TOTAL state-year policy transitions in 2021-2026 (non-gas-tax): 230 
+TOTAL state-year transitions in 2021-2026 (incl. gas-tax): 347 
 
 --- Cross-Policy Internal Coherence Checks (1998-2026) ---
-RPS categorical >=2 vs binding % >0 mismatches (expected: early ramp years before 1st compliance yr, or CES-only NC/OR/VA): 67 rows across states: AZ, CA, CO, CT, DC, DE, MA, ME, NC, NH, NJ, NM, NV, OH, OR, PA, RI, TX, VA, VT, WA, WI, WV 
-# A tibble: 23 × 4
+RPS categorical >=2 vs binding % >0 mismatches (expected: early ramp years before 1st compliance yr, or CES-only NC/OR/VA): 86 rows across states: AZ, CA, CO, CT, DC, DE, HI, IL, KS, MA, MD, ME, MI, MN, MO, MT, NC, NH, NJ, NM, NV, OH, OR, PA, RI, TX, VA, VT, WA, WI, WV 
+# A tibble: 31 × 4
    abb   yrs             w4    x    
    <chr> <chr>           <chr> <chr>
  1 AZ    1998-1998 (n=1) 2     0    
@@ -180,42 +182,50 @@ RPS categorical >=2 vs binding % >0 mismatches (expected: early ramp years befor
  3 CO    2004-2006 (n=3) 2     0    
  4 CT    1998-2000 (n=3) 2     0    
  5 DC    2005-2006 (n=2) 2     0    
- 6 DE    2005-2006 (n=2) 2     0    
- 7 MA    1998-2002 (n=5) 2     0    
- 8 ME    1998-1999 (n=2) 2     0    
- 9 NC    2007-2009 (n=3) 2     0    
-10 NH    2007-2007 (n=1) 2     0    
-11 NJ    1999-2000 (n=2) 2     0    
-12 NM    2002-2005 (n=4) 2     0    
-13 NV    1998-2000 (n=3) 2     0    
-14 OH    2008-2008 (n=1) 2     0    
-15 OR    2007-2010 (n=4) 2     0    
-16 PA    2004-2006 (n=3) 2     0    
-17 RI    2004-2006 (n=3) 2     0    
-18 TX    1999-2006 (n=8) 2     0    
-19 VA    2020-2020 (n=1) 3     0    
-20 VT    2015-2016 (n=2) 2     0    
-21 WA    2006-2011 (n=6) 2     0    
-22 WI    1998-1998 (n=1) 2     0    
-23 WV    2009-2014 (n=6) 2     0    
+ 6 DE    2005-2007 (n=3) 2     0    
+ 7 HI    2004-2004 (n=1) 2     0    
+ 8 IL    2007-2008 (n=2) 2     0    
+ 9 KS    2009-2010 (n=2) 2     0    
+10 MA    1998-2002 (n=5) 2     0    
+11 MD    2004-2005 (n=2) 2     0    
+12 ME    1998-1999 (n=2) 2     0    
+13 MI    2008-2011 (n=4) 2     0    
+14 MN    2007-2009 (n=3) 2     0    
+15 MO    2008-2010 (n=3) 2     0    
+16 MT    2005-2007 (n=3) 2     0    
+17 NC    2007-2009 (n=3) 2     0    
+18 NH    2007-2007 (n=1) 2     0    
+19 NJ    1999-2000 (n=2) 2     0    
+20 NM    2002-2005 (n=4) 2     0    
+21 NV    1998-2002 (n=4) 2     0    
+22 OH    2008-2008 (n=1) 2     0    
+23 OR    2007-2010 (n=4) 2     0    
+24 PA    2004-2006 (n=3) 2     0    
+25 RI    2004-2006 (n=3) 2     0    
+26 TX    1999-2001 (n=3) 2     0    
+27 VA    2020-2020 (n=1) 3     0    
+28 VT    2015-2016 (n=2) 2     0    
+29 WA    2006-2011 (n=6) 2     0    
+30 WI    1998-2000 (n=3) 2     0    
+# ℹ 1 more row
 
-w_ee_21 == 2 vs x_eers > 0 mismatches: 75 rows across states: CO, CT, DC, IA, IL, IN, MA, MD, ME, MI, MN, NC, NJ, NM, NV, NY, OH, OR, PA, RI, TX, WI 
+w_ee_21 == 2 vs x_eers > 0 mismatches: 66 rows across states: AZ, CO, CT, DC, IA, IL, IN, MA, MD, ME, MI, MN, NC, NM, NV, NY, OH, OR, PA, RI, TX, WI 
 # A tibble: 22 × 4
    abb   yrs              w_ee  x_eers
    <chr> <chr>            <chr> <chr> 
- 1 CO    2007-2008 (n=2)  2     0     
- 2 CT    2005-2006 (n=2)  2     0     
- 3 DC    2008-2021 (n=14) 2     0     
- 4 IA    2008-2009 (n=2)  2     0     
- 5 IL    2007-2007 (n=1)  2     0     
- 6 IN    2009-2009 (n=1)  2     0     
- 7 MA    2008-2008 (n=1)  2     0     
- 8 MD    2007-2008 (n=2)  2     0     
- 9 ME    2009-2009 (n=1)  2     0     
-10 MI    2008-2009 (n=2)  2     0     
-11 MN    2007-2009 (n=3)  2     0     
-12 NC    2007-2026 (n=20) 2     0     
-13 NJ    2018-2019 (n=2)  2     0     
+ 1 AZ    2010-2010 (n=1)  2     0     
+ 2 CO    2007-2008 (n=2)  2     0     
+ 3 CT    2005-2006 (n=2)  2     0     
+ 4 DC    2008-2021 (n=14) 2     0     
+ 5 IA    2008-2009 (n=2)  2     0     
+ 6 IL    2007-2007 (n=1)  2     0     
+ 7 IN    2009-2009 (n=1)  2     0     
+ 8 MA    2008-2008 (n=1)  2     0     
+ 9 MD    2007-2008 (n=2)  2     0     
+10 ME    2009-2009 (n=1)  2     0     
+11 MI    2008-2008 (n=1)  2     0     
+12 MN    2007-2009 (n=3)  2     0     
+13 NC    2007-2026 (n=13) 2     0     
 14 NM    2008-2008 (n=1)  2     0     
 15 NV    2005-2009 (n=5)  2     0     
 16 NY    2008-2010 (n=3)  2     0     
@@ -226,7 +236,15 @@ w_ee_21 == 2 vs x_eers > 0 mismatches: 75 rows across states: CO, CT, DC, IA, IL
 21 TX    1999-1999 (n=1)  2     0     
 22 WI    2006-2009 (n=4)  2     0     
 
-GHG cap == 1 but GHG reporting < 2: 0 rows
+GHG cap == 1 but GHG reporting < 2: 5 rows
+# A tibble: 5 × 4
+  abb    year environment_ghg_cap_audited w_gg_rr_21
+  <chr> <dbl>                       <dbl>      <dbl>
+1 MA     2006                           1          0
+2 MA     2007                           1          0
+3 MA     2008                           1          0
+4 NH     2007                           1          0
+5 NH     2008                           1          0
 ACC II == 1 but CA clean cars != 1: 0 rows
 
-Saved policies_audited_extended_1998_2026.csv: 1479 rows x 53 cols.
+Saved policies_audited_extended_1998_2026.csv: 1479 rows x 54 cols.

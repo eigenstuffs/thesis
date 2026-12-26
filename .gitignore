@@ -4,3 +4,4 @@ bw_audit/data_raw/
 .DS_Store
 *.RData
 *.Rhistory
+bw_audit/scripts/*_rstan.rds

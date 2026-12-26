@@ -1,5 +1,7 @@
 # Audit and 2021–2026 Extension of Bergquist & Warshaw (2023)
 
+**Out of date.** This memo was written before the second round of corrections, so its numbers no longer match the data. See `README.md` in the parent folder.
+
 This report documents a line-by-line code, data, and primary-source audit of Parrish Bergquist and Christopher Warshaw (2023), *"How climate policy commitments influence energy systems and the economies of US states"* (*Nature Communications*, DOI `10.1038/s41467-023-40560-y`), together with a verified extension of all 25 climate policies and official energy and economic outcomes through 2026.
 
 Every number in this report comes from reproducible R and Python scripts inside [bw_audit/scripts/](file:///Users/bohrnsen/Documents/GitHub/thesis/bw_audit/scripts/). Nothing was extrapolated or guessed. Where official data end in 2024 or 2025, or where a policy tracker stopped updating, later years are marked `NA`.

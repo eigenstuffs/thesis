@@ -16,6 +16,8 @@ options(mc.cores = 4)
 rstan_options(auto_write = TRUE)
 
 base_dir <- "/Users/bohrnsen/Documents/GitHub/thesis/bw_audit"
+# rstan needs this flag with TBB >= 2021 (tbb/tbb_stddef.h was removed)
+Sys.setenv(R_MAKEVARS_USER = file.path(base_dir, "scripts/Makevars_stan"))
 rep_dir  <- "/Users/bohrnsen/Documents/GitHub/thesis/awh/data_cache/repo_data/replication"
 dc_dir   <- file.path(base_dir, "data_clean")
 log_dir  <- file.path(base_dir, "logs")

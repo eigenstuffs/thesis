@@ -1,5 +1,5 @@
 Compiling mixfac_1d_rstan.stan...
-Compiled in 20.4 sec.
+Compiled in 16.3 sec.
 
 New names:
 • `` -> `...1`
@@ -8,8 +8,8 @@ Units J=51, Periods T=23 | Items: bin=12, tri=8, ord4=3, met=3 | Total N=25893
 
 SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 Chain 1: 
-Chain 1: Gradient evaluation took 0.006007 seconds
-Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 60.07 seconds.
+Chain 1: Gradient evaluation took 0.004131 seconds
+Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 41.31 seconds.
 Chain 1: Adjust your expectations accordingly!
 Chain 1: 
 Chain 1: 
@@ -20,25 +20,25 @@ SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 
 SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
 Chain 2: 
-Chain 2: Gradient evaluation took 0.006184 seconds
-Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 61.84 seconds.
+Chain 2: Gradient evaluation took 0.004226 seconds
+Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 42.26 seconds.
 Chain 2: Adjust your expectations accordingly!
 Chain 2: 
 Chain 2: 
 Chain 3: 
-Chain 3: Gradient evaluation took 0.006114 seconds
-Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 61.14 seconds.
+Chain 3: Gradient evaluation took 0.004426 seconds
+Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 44.26 seconds.
 Chain 3: Adjust your expectations accordingly!
 Chain 3: 
 Chain 3: 
 Chain 4: 
-Chain 4: Gradient evaluation took 0.005936 seconds
-Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 59.36 seconds.
+Chain 4: Gradient evaluation took 0.00414 seconds
+Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 41.4 seconds.
 Chain 4: Adjust your expectations accordingly!
 Chain 4: 
 Chain 4: 
-Chain 3: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 1: Iteration:   1 / 1000 [  0%]  (Warmup)
+Chain 3: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 2: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 4: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 4: Iteration: 250 / 1000 [ 25%]  (Warmup)
@@ -48,40 +48,40 @@ Chain 3: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 4: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 4: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 1: Iteration: 500 / 1000 [ 50%]  (Warmup)
-Chain 1: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 2: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 2: Iteration: 501 / 1000 [ 50%]  (Sampling)
+Chain 1: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 3: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 3: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 4: Iteration: 750 / 1000 [ 75%]  (Sampling)
-Chain 1: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 2: Iteration: 750 / 1000 [ 75%]  (Sampling)
+Chain 1: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 3: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 4: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 4: 
-Chain 4:  Elapsed Time: 102.102 seconds (Warm-up)
-Chain 4:                75.881 seconds (Sampling)
-Chain 4:                177.983 seconds (Total)
+Chain 4:  Elapsed Time: 91.667 seconds (Warm-up)
+Chain 4:                66.223 seconds (Sampling)
+Chain 4:                157.89 seconds (Total)
 Chain 4: 
-Chain 1: Iteration: 1000 / 1000 [100%]  (Sampling)
-Chain 1: 
-Chain 1:  Elapsed Time: 106.088 seconds (Warm-up)
-Chain 1:                75.822 seconds (Sampling)
-Chain 1:                181.91 seconds (Total)
-Chain 1: 
 Chain 2: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 2: 
-Chain 2:  Elapsed Time: 108.754 seconds (Warm-up)
-Chain 2:                75.428 seconds (Sampling)
-Chain 2:                184.182 seconds (Total)
+Chain 2:  Elapsed Time: 97.115 seconds (Warm-up)
+Chain 2:                65.828 seconds (Sampling)
+Chain 2:                162.943 seconds (Total)
 Chain 2: 
+Chain 1: Iteration: 1000 / 1000 [100%]  (Sampling)
+Chain 1: 
+Chain 1:  Elapsed Time: 97.327 seconds (Warm-up)
+Chain 1:                68.339 seconds (Sampling)
+Chain 1:                165.666 seconds (Total)
+Chain 1: 
 Chain 3: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 3: 
-Chain 3:  Elapsed Time: 130.243 seconds (Warm-up)
-Chain 3:                70.747 seconds (Sampling)
-Chain 3:                200.99 seconds (Total)
+Chain 3:  Elapsed Time: 115.793 seconds (Warm-up)
+Chain 3:                63.265 seconds (Sampling)
+Chain 3:                179.058 seconds (Total)
 Chain 3: 
-Finished bw_repro_1998_2020 in 204.4 sec.
+Finished bw_repro_1998_2020 in 182.6 sec.
 Diagnostics bw_repro_1998_2020: divergences=0 | max Rhat(eta)=1.0152 | median Rhat=1.0027
 Warning messages:
 1: The largest R-hat is 1.74, indicating chains have not mixed.
@@ -101,7 +101,7 @@ New names:
     Discrimination r = 0.94755 | z_gasoline_tax: B&W=-0.0661 vs Repro=-0.0984
 
 ================ FITTING audited_1998_2020 (T=23) ================
-Units J=51, Periods T=23 | Items: bin=12, tri=8, ord4=3, met=3 | Total N=28370
+Units J=51, Periods T=23 | Items: bin=12, tri=8, ord4=3, met=3 | Total N=28379
 
 SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 
@@ -109,28 +109,28 @@ SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 
 SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 
-SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
-Chain 2: 
-Chain 1: 
-Chain 2: Gradient evaluation took 0.011816 seconds
-Chain 1: Gradient evaluation took 0.012047 seconds
-Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 120.47 seconds.
+SAMPLING FOR MODEL 'anon_modelChain 1: 
+' NOW (CHAIN 4).
+Chain 1: Gradient evaluation took 0.006975 seconds
+Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 69.75 seconds.
 Chain 1: Adjust your expectations accordingly!
 Chain 1: 
 Chain 1: 
-Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 118.16 seconds.
+Chain 2: 
+Chain 2: Gradient evaluation took 0.011731 seconds
+Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 117.31 seconds.
 Chain 2: Adjust your expectations accordingly!
 Chain 2: 
 Chain 2: 
 Chain 3: 
-Chain 3: Gradient evaluation took 0.008183 seconds
-Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 81.83 seconds.
+Chain 3: Gradient evaluation took 0.009689 seconds
+Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 96.89 seconds.
 Chain 3: Adjust your expectations accordingly!
 Chain 3: 
 Chain 3: 
 Chain 4: 
-Chain 4: Gradient evaluation took 0.007906 seconds
-Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 79.06 seconds.
+Chain 4: Gradient evaluation took 0.008744 seconds
+Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 87.44 seconds.
 Chain 4: Adjust your expectations accordingly!
 Chain 4: 
 Chain 4: 
@@ -138,50 +138,50 @@ Chain 3: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 1: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 2: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 4: Iteration:   1 / 1000 [  0%]  (Warmup)
-Chain 2: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 4: Iteration: 250 / 1000 [ 25%]  (Warmup)
-Chain 1: Iteration: 250 / 1000 [ 25%]  (Warmup)
+Chain 2: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 3: Iteration: 250 / 1000 [ 25%]  (Warmup)
-Chain 2: Iteration: 500 / 1000 [ 50%]  (Warmup)
-Chain 2: Iteration: 501 / 1000 [ 50%]  (Sampling)
+Chain 1: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 4: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 4: Iteration: 501 / 1000 [ 50%]  (Sampling)
-Chain 1: Iteration: 500 / 1000 [ 50%]  (Warmup)
-Chain 1: Iteration: 501 / 1000 [ 50%]  (Sampling)
+Chain 2: Iteration: 500 / 1000 [ 50%]  (Warmup)
+Chain 2: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 3: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 3: Iteration: 501 / 1000 [ 50%]  (Sampling)
-Chain 2: Iteration: 750 / 1000 [ 75%]  (Sampling)
+Chain 1: Iteration: 500 / 1000 [ 50%]  (Warmup)
+Chain 1: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 4: Iteration: 750 / 1000 [ 75%]  (Sampling)
-Chain 1: Iteration: 750 / 1000 [ 75%]  (Sampling)
+Chain 2: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 3: Iteration: 750 / 1000 [ 75%]  (Sampling)
-Chain 2: Iteration: 1000 / 1000 [100%]  (Sampling)
-Chain 2: 
-Chain 2:  Elapsed Time: 109.592 seconds (Warm-up)
-Chain 2:                77.362 seconds (Sampling)
-Chain 2:                186.954 seconds (Total)
-Chain 2: 
+Chain 1: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 4: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 4: 
-Chain 4:  Elapsed Time: 119.082 seconds (Warm-up)
-Chain 4:                76.149 seconds (Sampling)
-Chain 4:                195.231 seconds (Total)
+Chain 4:  Elapsed Time: 89.807 seconds (Warm-up)
+Chain 4:                70.012 seconds (Sampling)
+Chain 4:                159.819 seconds (Total)
 Chain 4: 
-Chain 1: Iteration: 1000 / 1000 [100%]  (Sampling)
-Chain 1: 
-Chain 1:  Elapsed Time: 122.319 seconds (Warm-up)
-Chain 1:                75.801 seconds (Sampling)
-Chain 1:                198.12 seconds (Total)
-Chain 1: 
+Chain 2: Iteration: 1000 / 1000 [100%]  (Sampling)
+Chain 2: 
+Chain 2:  Elapsed Time: 95.62 seconds (Warm-up)
+Chain 2:                69.802 seconds (Sampling)
+Chain 2:                165.422 seconds (Total)
+Chain 2: 
 Chain 3: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 3: 
-Chain 3:  Elapsed Time: 130.322 seconds (Warm-up)
-Chain 3:                73.328 seconds (Sampling)
-Chain 3:                203.65 seconds (Total)
+Chain 3:  Elapsed Time: 96.091 seconds (Warm-up)
+Chain 3:                70.109 seconds (Sampling)
+Chain 3:                166.2 seconds (Total)
 Chain 3: 
-Finished audited_1998_2020 in 208.4 sec.
-Diagnostics audited_1998_2020: divergences=0 | max Rhat(eta)=1.0161 | median Rhat=1.0028
+Chain 1: Iteration: 1000 / 1000 [100%]  (Sampling)
+Chain 1: 
+Chain 1:  Elapsed Time: 107.187 seconds (Warm-up)
+Chain 1:                67.918 seconds (Sampling)
+Chain 1:                175.105 seconds (Total)
+Chain 1: 
+Finished audited_1998_2020 in 178.3 sec.
+Diagnostics audited_1998_2020: divergences=0 | max Rhat(eta)=1.0160 | median Rhat=1.0024
 Warning messages:
-1: The largest R-hat is 1.75, indicating chains have not mixed.
+1: The largest R-hat is 1.74, indicating chains have not mixed.
 Running the chains for more iterations may help. See
 https://mc-stan.org/misc/warnings.html#r-hat 
 2: Bulk Effective Samples Size (ESS) is too low, indicating posterior means and medians may be unreliable.
@@ -192,26 +192,26 @@ Running the chains for more iterations may help. See
 https://mc-stan.org/misc/warnings.html#tail-ess 
 
 >>> MODEL 2 AUDITED (1999-2020) vs B&W Published Index:
-    Overall Pearson r = 0.9862 | Within-2020 r = 0.9835
-    Model 2 z_gasoline_tax (CPI-U real) discrimination: 0.123 (SE= 0.0312 )
+    Overall Pearson r = 0.9808 | Within-2020 r = 0.9833
+    Model 2 z_gasoline_tax (CPI-U real) discrimination: 0.0743 (SE= 0.0306 )
     Largest 2020 state rank shifts (B&W -> Audited 1998-2020):
 # A tibble: 12 × 6
-   abb   bw_est     est rank_bw rank_aud rank_shift
-   <chr>  <dbl>   <dbl>   <int>    <int>      <int>
- 1 PA     1.43   0.884       16       23         -7
- 2 VA     1.03   1.22        24       18          6
- 3 FL     0.309  0.145       32       37         -5
- 4 ME     2.37   2.03         3        8         -5
- 5 NV     1.36   1.31        20       15          5
- 6 WV    -0.718 -0.410       51       46          5
- 7 AK    -0.311 -0.0979      44       40          4
- 8 AL    -0.386 -0.739       46       50         -4
- 9 ID    -0.288 -0.481       43       47         -4
-10 NJ     2.02   2.06        11        7          4
-11 WA     2.20   1.70         9       13         -4
-12 WI     1.15   0.827       21       25         -4
+   abb   bw_est    est rank_bw rank_aud rank_shift
+   <chr>  <dbl>  <dbl>   <int>    <int>      <int>
+ 1 PA     1.43   0.883      16       24         -8
+ 2 ID    -0.288 -0.527      43       49         -6
+ 3 VA     1.03   1.23       24       18          6
+ 4 NV     1.36   1.24       20       15          5
+ 5 WA     2.20   1.75        9       14         -5
+ 6 WV    -0.718 -0.447      51       46          5
+ 7 AK    -0.311 -0.117      44       40          4
+ 8 AL    -0.386 -0.789      46       50         -4
+ 9 FL     0.309  0.120      32       36         -4
+10 ME     2.37   2.06        3        7         -4
+11 WI     1.15   0.835      21       25         -4
+12 AR     0.300  0.368      33       30          3
 ================ FITTING audited_1998_2026 (T=29) ================
-Units J=51, Periods T=29 | Items: bin=12, tri=8, ord4=3, met=3 | Total N=35865
+Units J=51, Periods T=29 | Items: bin=12, tri=8, ord4=3, met=3 | Total N=35873
 
 SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 
@@ -221,26 +221,26 @@ SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 
 SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 4).
 Chain 1: 
-Chain 1: Gradient evaluation took 0.030209 seconds
-Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 302.09 seconds.
+Chain 1: Gradient evaluation took 0.022515 seconds
+Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 225.15 seconds.
 Chain 1: Adjust your expectations accordingly!
 Chain 1: 
 Chain 1: 
 Chain 2: 
-Chain 2: Gradient evaluation took 0.035673 seconds
-Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 356.73 seconds.
+Chain 2: Gradient evaluation took 0.01816 seconds
+Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 181.6 seconds.
 Chain 2: Adjust your expectations accordingly!
 Chain 2: 
 Chain 2: 
 Chain 3: 
-Chain 3: Gradient evaluation took 0.02874 seconds
-Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 287.4 seconds.
+Chain 3: Gradient evaluation took 0.016151 seconds
+Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 161.51 seconds.
 Chain 3: Adjust your expectations accordingly!
 Chain 3: 
 Chain 3: 
 Chain 4: 
-Chain 4: Gradient evaluation took 0.013021 seconds
-Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 130.21 seconds.
+Chain 4: Gradient evaluation took 0.013754 seconds
+Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 137.54 seconds.
 Chain 4: Adjust your expectations accordingly!
 Chain 4: 
 Chain 4: 
@@ -248,50 +248,50 @@ Chain 4: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 3: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 2: Iteration:   1 / 1000 [  0%]  (Warmup)
 Chain 1: Iteration:   1 / 1000 [  0%]  (Warmup)
-Chain 1: Iteration: 250 / 1000 [ 25%]  (Warmup)
-Chain 2: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 3: Iteration: 250 / 1000 [ 25%]  (Warmup)
+Chain 1: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 4: Iteration: 250 / 1000 [ 25%]  (Warmup)
-Chain 1: Iteration: 500 / 1000 [ 50%]  (Warmup)
-Chain 1: Iteration: 501 / 1000 [ 50%]  (Sampling)
-Chain 2: Iteration: 500 / 1000 [ 50%]  (Warmup)
-Chain 2: Iteration: 501 / 1000 [ 50%]  (Sampling)
+Chain 2: Iteration: 250 / 1000 [ 25%]  (Warmup)
 Chain 3: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 3: Iteration: 501 / 1000 [ 50%]  (Sampling)
+Chain 1: Iteration: 500 / 1000 [ 50%]  (Warmup)
+Chain 1: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 4: Iteration: 500 / 1000 [ 50%]  (Warmup)
 Chain 4: Iteration: 501 / 1000 [ 50%]  (Sampling)
-Chain 1: Iteration: 750 / 1000 [ 75%]  (Sampling)
-Chain 2: Iteration: 750 / 1000 [ 75%]  (Sampling)
+Chain 2: Iteration: 500 / 1000 [ 50%]  (Warmup)
+Chain 2: Iteration: 501 / 1000 [ 50%]  (Sampling)
 Chain 3: Iteration: 750 / 1000 [ 75%]  (Sampling)
+Chain 1: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 4: Iteration: 750 / 1000 [ 75%]  (Sampling)
-Chain 1: Iteration: 1000 / 1000 [100%]  (Sampling)
-Chain 1: 
-Chain 1:  Elapsed Time: 141.637 seconds (Warm-up)
-Chain 1:                95.222 seconds (Sampling)
-Chain 1:                236.859 seconds (Total)
-Chain 1: 
-Chain 2: Iteration: 1000 / 1000 [100%]  (Sampling)
-Chain 2: 
-Chain 2:  Elapsed Time: 144.099 seconds (Warm-up)
-Chain 2:                95.064 seconds (Sampling)
-Chain 2:                239.163 seconds (Total)
-Chain 2: 
+Chain 2: Iteration: 750 / 1000 [ 75%]  (Sampling)
 Chain 3: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 3: 
-Chain 3:  Elapsed Time: 148.033 seconds (Warm-up)
-Chain 3:                94.631 seconds (Sampling)
-Chain 3:                242.664 seconds (Total)
+Chain 3:  Elapsed Time: 129.78 seconds (Warm-up)
+Chain 3:                89.489 seconds (Sampling)
+Chain 3:                219.269 seconds (Total)
 Chain 3: 
+Chain 1: Iteration: 1000 / 1000 [100%]  (Sampling)
+Chain 1: 
+Chain 1:  Elapsed Time: 131.218 seconds (Warm-up)
+Chain 1:                89.407 seconds (Sampling)
+Chain 1:                220.625 seconds (Total)
+Chain 1: 
 Chain 4: Iteration: 1000 / 1000 [100%]  (Sampling)
 Chain 4: 
-Chain 4:  Elapsed Time: 158.878 seconds (Warm-up)
-Chain 4:                93.233 seconds (Sampling)
-Chain 4:                252.111 seconds (Total)
+Chain 4:  Elapsed Time: 136.728 seconds (Warm-up)
+Chain 4:                89.061 seconds (Sampling)
+Chain 4:                225.789 seconds (Total)
 Chain 4: 
-Finished audited_1998_2026 in 256.3 sec.
-Diagnostics audited_1998_2026: divergences=0 | max Rhat(eta)=1.0159 | median Rhat=1.0024
+Chain 2: Iteration: 1000 / 1000 [100%]  (Sampling)
+Chain 2: 
+Chain 2:  Elapsed Time: 139.616 seconds (Warm-up)
+Chain 2:                87.6 seconds (Sampling)
+Chain 2:                227.216 seconds (Total)
+Chain 2: 
+Finished audited_1998_2026 in 231.0 sec.
+Diagnostics audited_1998_2026: divergences=0 | max Rhat(eta)=1.0178 | median Rhat=1.0024
 Warning messages:
-1: The largest R-hat is 1.54, indicating chains have not mixed.
+1: The largest R-hat is 1.75, indicating chains have not mixed.
 Running the chains for more iterations may help. See
 https://mc-stan.org/misc/warnings.html#r-hat 
 2: Bulk Effective Samples Size (ESS) is too low, indicating posterior means and medians may be unreliable.
@@ -305,129 +305,129 @@ https://mc-stan.org/misc/warnings.html#tail-ess
 # A tibble: 26 × 4
    item                                      type        est     se
    <chr>                                     <chr>     <dbl>  <dbl>
- 1 environment_preemption_naturalgasbans     binary  -0.0699 0.0478
- 2 z_gasoline_tax                            metric   0.128  0.0273
- 3 w_environment_state_nepas_21              trichot  0.434  0.0357
- 4 w_mgpo_21                                 trichot  0.598  0.0392
- 5 ghg_standards_21                          binary   0.634  0.0546
- 6 w_Environment_Solar_TaxCredit_21          trichot  0.660  0.0437
- 7 x_RPS_targets_bindingonly                 metric   0.754  0.0174
- 8 x_eers                                    metric   0.816  0.0618
- 9 fgd_21                                    binary   0.903  0.0493
-10 w4_gas_decoupling_21                      ord4     0.919  0.0425
-11 environment_publicbenefit_funds_21        binary   1.03   0.0534
-12 w_complete_streets_21                     trichot  1.13   0.0547
-13 pace_21                                   binary   1.20   0.0622
-14 w4_electric_decoupling_21                 ord4     1.20   0.0478
-15 netmeter_yearadopted_21                   binary   1.26   0.0848
-16 w4_environment_state_rps_21               ord4     1.34   0.0485
-17 w_low_income_ee_21                        trichot  1.46   0.128 
-18 environment_CA_car_emissions_standards_21 binary   1.52   0.0884
-19 w_gg_rr_21                                trichot  1.57   0.0603
-20 environment_ghg_cap_21                    binary   1.57   0.108 
-21 community_solar                           binary   1.91   0.114 
-22 w_ghg_targets_21                          trichot  1.93   0.0853
-23 climate_action_plan_21                    binary   1.99   0.116 
-24 x_eers_zi                                 binary   2.00   0.119 
-25 w_ee_21                                   trichot  2.28   0.118 
-26 public_building_standards                 binary   2.55   0.193 
+ 1 environment_preemption_naturalgasbans     binary  -0.0798 0.0505
+ 2 z_gasoline_tax                            metric   0.0857 0.0267
+ 3 w_environment_state_nepas_21              trichot  0.419  0.0365
+ 4 w_mgpo_21                                 trichot  0.595  0.0394
+ 5 w_Environment_Solar_TaxCredit_21          trichot  0.640  0.0464
+ 6 ghg_standards_21                          binary   0.646  0.0570
+ 7 x_RPS_targets_bindingonly                 metric   0.748  0.0183
+ 8 x_eers                                    metric   0.764  0.0637
+ 9 w4_gas_decoupling_21                      ord4     0.862  0.0422
+10 fgd_21                                    binary   0.894  0.0486
+11 environment_publicbenefit_funds_21        binary   0.932  0.0516
+12 w_complete_streets_21                     trichot  1.02   0.0514
+13 w4_electric_decoupling_21                 ord4     1.12   0.0450
+14 pace_21                                   binary   1.16   0.0597
+15 netmeter_yearadopted_21                   binary   1.28   0.0890
+16 w4_environment_state_rps_21               ord4     1.34   0.0495
+17 w_low_income_ee_21                        trichot  1.43   0.133 
+18 environment_ghg_cap_21                    binary   1.51   0.101 
+19 w_gg_rr_21                                trichot  1.54   0.0593
+20 environment_CA_car_emissions_standards_21 binary   1.56   0.0902
+21 community_solar                           binary   1.90   0.116 
+22 w_ghg_targets_21                          trichot  1.94   0.0868
+23 climate_action_plan_21                    binary   2.02   0.119 
+24 x_eers_zi                                 binary   2.09   0.120 
+25 w_ee_21                                   trichot  2.29   0.120 
+26 public_building_standards                 binary   2.39   0.181 
 
 >>> MODEL 3 Top 10 & Bottom 10 States in 2026:
 # A tibble: 10 × 5
    abb    year   est median std_err
    <chr> <int> <dbl>  <dbl>   <dbl>
- 1 CA     2026  3.03   3.02   0.492
- 2 ME     2026  2.48   2.47   0.356
- 3 VT     2026  2.42   2.41   0.349
- 4 NY     2026  2.39   2.37   0.365
- 5 RI     2026  2.16   2.15   0.347
- 6 NJ     2026  2.04   2.03   0.288
- 7 CT     2026  2.01   1.98   0.316
- 8 MD     2026  1.97   1.96   0.283
- 9 WA     2026  1.80   1.79   0.283
-10 CO     2026  1.76   1.76   0.268
+ 1 CA     2026  2.99   2.96   0.506
+ 2 VT     2026  2.49   2.48   0.373
+ 3 NY     2026  2.42   2.41   0.380
+ 4 ME     2026  2.32   2.31   0.355
+ 5 RI     2026  2.14   2.12   0.343
+ 6 CT     2026  2.05   2.03   0.335
+ 7 NJ     2026  2.03   2.03   0.287
+ 8 MD     2026  1.99   1.98   0.288
+ 9 WA     2026  1.85   1.84   0.292
+10 MA     2026  1.73   1.72   0.271
 # A tibble: 10 × 5
    abb    year    est median std_err
    <chr> <int>  <dbl>  <dbl>   <dbl>
- 1 SD     2026 -0.370 -0.366   0.219
- 2 KS     2026 -0.393 -0.388   0.237
- 3 ID     2026 -0.417 -0.407   0.254
- 4 TN     2026 -0.439 -0.436   0.253
- 5 WV     2026 -0.511 -0.503   0.254
- 6 WY     2026 -0.612 -0.600   0.266
- 7 MS     2026 -0.615 -0.605   0.265
- 8 NE     2026 -0.703 -0.695   0.294
- 9 AL     2026 -0.782 -0.776   0.279
-10 ND     2026 -1.02  -0.999   0.330
+ 1 KS     2026 -0.412 -0.406   0.244
+ 2 IN     2026 -0.425 -0.428   0.256
+ 3 ID     2026 -0.446 -0.431   0.252
+ 4 WY     2026 -0.471 -0.467   0.254
+ 5 WV     2026 -0.551 -0.546   0.251
+ 6 TN     2026 -0.591 -0.582   0.261
+ 7 MS     2026 -0.640 -0.629   0.292
+ 8 NE     2026 -0.723 -0.722   0.280
+ 9 AL     2026 -0.810 -0.807   0.275
+10 ND     2026 -1.04  -1.02    0.329
 
 >>> MODEL 3 Biggest Movers 2020 -> 2026:
 Biggest UP movers (2020 -> 2026):
 # A tibble: 10 × 4
    abb   y2020 y2026 delta_20_26
    <chr> <dbl> <dbl>       <dbl>
- 1 ME    1.77   2.48       0.711
- 2 CA    2.40   3.03       0.635
- 3 DC    1.02   1.59       0.570
- 4 VA    1.02   1.51       0.495
- 5 RI    1.73   2.16       0.432
- 6 WA    1.42   1.80       0.381
- 7 NJ    1.76   2.04       0.281
- 8 VT    2.15   2.42       0.274
- 9 CT    1.74   2.01       0.263
-10 NM    0.805  1.06       0.256
+ 1 DC    1.01   1.63       0.629
+ 2 CA    2.38   2.99       0.603
+ 3 VA    1.02   1.56       0.541
+ 4 ME    1.79   2.32       0.531
+ 5 RI    1.72   2.14       0.415
+ 6 WA    1.45   1.85       0.398
+ 7 VT    2.15   2.49       0.345
+ 8 NJ    1.73   2.03       0.307
+ 9 CT    1.76   2.05       0.298
+10 NM    0.806  1.08       0.275
 Biggest DOWN movers (2020 -> 2026):
 # A tibble: 10 × 4
    abb     y2020   y2026 delta_20_26
    <chr>   <dbl>   <dbl>       <dbl>
- 1 ND    -0.932  -1.02       -0.0919
- 2 IN    -0.262  -0.357      -0.0950
- 3 KS    -0.286  -0.393      -0.108 
- 4 OK    -0.0284 -0.140      -0.112 
- 5 MS    -0.434  -0.615      -0.181 
- 6 TX     0.181  -0.0318     -0.213 
- 7 MT     0.168  -0.0777     -0.246 
- 8 IA     0.359   0.111      -0.249 
- 9 AZ     0.446   0.0150     -0.431 
-10 OH     0.385  -0.122      -0.507 
+ 1 ND    -0.942  -1.04       -0.0959
+ 2 NE    -0.627  -0.723      -0.0968
+ 3 OK    -0.0473 -0.145      -0.0981
+ 4 KS    -0.306  -0.412      -0.106 
+ 5 IN    -0.270  -0.425      -0.155 
+ 6 MS    -0.448  -0.640      -0.192 
+ 7 TX     0.174  -0.0393     -0.214 
+ 8 MT     0.152  -0.0951     -0.247 
+ 9 IA     0.357   0.0994     -0.258 
+10 OH     0.318  -0.0826     -0.401 
 
 Computing transparent non-IRT policy indices (1998-2026)...
 
 Correlation matrix among indices (2000-2020 overlap):
                           irt_bw_published irt_bw_repro_2020 irt_audited_2020
-irt_bw_published                    1.0000            0.9992           0.9858
-irt_bw_repro_2020                   0.9992            1.0000           0.9853
-irt_audited_2020                    0.9858            0.9853           1.0000
-irt_audited_2026                    0.9857            0.9850           0.9996
-policy_zscore_all                   0.9609            0.9574           0.9622
-policy_zscore_binding               0.8267            0.8215           0.8282
-policy_count_binding                0.8939            0.8898           0.8947
-policy_count_elec_binding           0.8746            0.8695           0.8732
+irt_bw_published                    1.0000            0.9992           0.9806
+irt_bw_repro_2020                   0.9992            1.0000           0.9801
+irt_audited_2020                    0.9806            0.9801           1.0000
+irt_audited_2026                    0.9811            0.9805           0.9996
+policy_zscore_all                   0.9549            0.9517           0.9610
+policy_zscore_binding               0.8192            0.8141           0.8262
+policy_count_binding                0.8927            0.8887           0.8986
+policy_count_elec_binding           0.8730            0.8681           0.8733
                           irt_audited_2026 policy_zscore_all
-irt_bw_published                    0.9857            0.9609
-irt_bw_repro_2020                   0.9850            0.9574
-irt_audited_2020                    0.9996            0.9622
-irt_audited_2026                    1.0000            0.9649
-policy_zscore_all                   0.9649            1.0000
-policy_zscore_binding               0.8346            0.9035
-policy_count_binding                0.8988            0.9414
-policy_count_elec_binding           0.8776            0.9073
+irt_bw_published                    0.9811            0.9549
+irt_bw_repro_2020                   0.9805            0.9517
+irt_audited_2020                    0.9996            0.9610
+irt_audited_2026                    1.0000            0.9635
+policy_zscore_all                   0.9635            1.0000
+policy_zscore_binding               0.8320            0.9030
+policy_count_binding                0.9022            0.9443
+policy_count_elec_binding           0.8775            0.9069
                           policy_zscore_binding policy_count_binding
-irt_bw_published                         0.8267               0.8939
-irt_bw_repro_2020                        0.8215               0.8898
-irt_audited_2020                         0.8282               0.8947
-irt_audited_2026                         0.8346               0.8988
-policy_zscore_all                        0.9035               0.9414
-policy_zscore_binding                    1.0000               0.9499
-policy_count_binding                     0.9499               1.0000
-policy_count_elec_binding                0.9180               0.9453
+irt_bw_published                         0.8192               0.8927
+irt_bw_repro_2020                        0.8141               0.8887
+irt_audited_2020                         0.8262               0.8986
+irt_audited_2026                         0.8320               0.9022
+policy_zscore_all                        0.9030               0.9443
+policy_zscore_binding                    1.0000               0.9490
+policy_count_binding                     0.9490               1.0000
+policy_count_elec_binding                0.9162               0.9449
                           policy_count_elec_binding
-irt_bw_published                             0.8746
-irt_bw_repro_2020                            0.8695
-irt_audited_2020                             0.8732
-irt_audited_2026                             0.8776
-policy_zscore_all                            0.9073
-policy_zscore_binding                        0.9180
-policy_count_binding                         0.9453
+irt_bw_published                             0.8730
+irt_bw_repro_2020                            0.8681
+irt_audited_2020                             0.8733
+irt_audited_2026                             0.8775
+policy_zscore_all                            0.9069
+policy_zscore_binding                        0.9162
+policy_count_binding                         0.9449
 policy_count_elec_binding                    1.0000
 
 Step 6 completed successfully.

@@ -1,0 +1,1123 @@
+year,abb,excise_cpg,total_cpg,source_url,source_line
+1998,AK,8.0,8.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+1998,AL,16.0,18.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama 16.0 2.0 18.0 17.0 2.0 19.0 16.0 2.0 18.0 Inspection fee
+1998,AR,18.5,18.7,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 18.5 0.2 18.7 18.5 0.2 18.7 18.5 0.2 18.7 Environment surcharge
+1998,AZ,18.0,18.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+1998,CA,18.0,18.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,California /1 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+1998,CO,22.0,22.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+1998,CT,36.0,36.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 36.0 36.0 18.0 18.0 35.0 35.0
+1998,DC,20.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+1998,DE,23.0,23.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+1998,FL,4.0,12.8,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /1 4.0 8.8 12.8 4.0 8.8 12.8 4.0 8.8 12.8 Sales tax added to excise /2
+1998,GA,7.5,7.5,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+1998,HI,16.0,16.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+1998,IA,20.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 20.0 20.0 22.5 22.5 19.0 19.0
+1998,ID,25.0,26.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+1998,IL,19.0,19.3,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 0.3 19.3 21.5 21.5 19.0 19.0 Sales tax appl., env. fee /3"
+1998,IN,15.0,15.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 15.0 15.0 16.0 16.0 15.0 15.0 Sales tax applicable /3
+1998,KS,18.0,18.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 18.0 18.0 20.0 20.0 18.0 18.0
+1998,KY,15.0,16.4,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 15.0 1.4 16.4 12.0 1.4 13.4 15.0 1.4 16.4 Environmental fee /4 /3
+1998,LA,20.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+1998,MA,21.0,21.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0 /4
+1998,MD,23.5,23.5,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.3 23.5 23.5
+1998,ME,19.0,19.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 19.0 19.0 20.0 20.0 19.0 19.0
+1998,MI,19.0,19.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+1998,MN,20.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+1998,MO,17.0,17.05,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.05 17.05 17.0 0.05 17.05 15.0 0.05 15.05 Inspection fee
+1998,MS,18.0,18.4,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Missisippi 18.0 0.4 18.4 (misspelled in source)
+1998,MT,27.0,27.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+1998,NC,22.6,22.6,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 22.6 22.6 22.6 22.6 22.6 22.6 /4
+1998,ND,20.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 20.0 20.0 20.0 20.0 20.0 20.0
+1998,NE,24.6,25.2,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 24.6 0.6 25.2 24.6 0.6 25.2 24.6 0.6 25.2 Petroleum fee /5
+1998,NH,18.0,18.2,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 0.2 18.2 18.0 0.2 18.2 18.0 0.2 18.2 Oil discharge cleanup fee
+1998,NJ,10.5,10.5,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 10.5 13.5 13.5 10.5 10.5 Plus a 2.75% GRT
+1998,NM,17.0,18.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.0 18.0 18.0 1.0 19.0 17.0 1.0 18.0 Petroeum loading fee
+1998,NV,23.0,23.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 23.0 23.00 27.0 27.0 23.0 23.00
+1998,NY,8.0,8.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,New York 8.0 8.0 8.0 8.0 8.0 8.0 Sales tax applicable /3
+1998,OH,22.0,22.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 22.0 22.0 22.0 22.0 22.0 22.0 Plus 3 cents commerical
+1998,OK,16.0,17.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+1998,OR,24.0,24.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+1998,PA,12.0,25.9,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 13.9 25.9 12.0 18.8 30.8 12.0 13.9 25.9 Oil franchise tax /3
+1998,RI,28.0,29.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 28.0 1 29.0 28.0 1 29.0 28.0 1 29.0 /4 LUST tax
+1998,SC,16.0,16.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+1998,SD,21.0,21.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 21.0 21.0 21.0 21.0 19.0 19.0
+1998,TN,20.0,21.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.0 21.0 17.0 1.0 18.0 20.0 1.0 21.0 Special petroleum tax
+1998,TX,20.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+1998,UT,24.5,24.5,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+1998,VA,17.5,17.5,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+1998,VT,19.0,20.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 16.0 1.0 17.0 15.0 1.0 16.0 Petroleum cleanup fee /6
+1998,WA,23.0,23.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 23.0 23.0 23.0 23.0 23.0 23.0 0.5% privilege tax
+1998,WI,24.8,24.8,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin 24.8 24.8 24.8 24.8 24.8 24.8 /5
+1998,WV,20.5,25.35,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 4.85 25.35 20.5 4.85 25.35 20.5 4.85 25.35 Sales tax added to excise
+1998,WY,8.0,9.0,https://web.archive.org/web/19980624110240/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 8.0 1 9.0 8.0 1 9.0 8.0 1 9.0 LUST tax
+2000,AK,8.0,8.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2000,AL,16.0,18.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Alabama 16.0 2.0 18.0 17.0 2.0 19.0 16.0 2.0 18.0 Inspection fee
+2000,AR,19.5,19.7,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Arkansas /8 19.5 0.2 19.7 20.5 0.2 20.7 19.5 0.2 19.7 Environment surcharge
+2000,AZ,18.0,18.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2000,CA,18.0,18.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2000,CO,22.0,22.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2000,CT,32.0,32.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Connecticut 32.0 32.0 18.0 18.0 31.0 31.0
+2000,DC,20.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2000,DE,23.0,23.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2000,FL,4.0,13.3,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Florida /2 4.0 9.3 13.3 16.1 9.3 25.4 4.0 9.3 13.3 Sales tax added to excise /2
+2000,GA,7.5,7.5,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+2000,HI,16.0,16.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2000,IA,20.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Iowa 20.0 20.0 22.5 22.5 19.0 19.0
+2000,ID,25.0,26.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2000,IL,19.0,19.3,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,"Illinois /1 19.0 0.3 19.3 21.5 21.5 19.0 19.0 Sales tax appl., env. fee /3"
+2000,IN,15.0,15.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Indiana 15.0 15.0 16.0 16.0 15.0 15.0 Sales tax applicable /3
+2000,KS,20.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Kansas 20.0 20.0 22.0 22.0 20.0 20.0 /8
+2000,KY,15.0,16.4,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Kentucky 15.0 1.4 16.4 12.0 1.4 13.4 15.0 1.4 16.4 Environmental fee /4 /3
+2000,LA,20.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2000,MA,21.0,21.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0 /4
+2000,MD,23.5,23.5,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Maryland 23.5 23.5 24.25 24.3 23.5 23.5
+2000,ME,22.0,22.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Maine 22.0 22.0 23.0 23.0 22.0 22.0
+2000,MI,19.0,19.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2000,MN,20.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2000,MO,17.0,17.05,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Missouri 17.0 0.05 17.05 17.0 0.05 17.05 15.0 0.05 15.05 Inspection fee
+2000,MS,18.0,18.4,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Missisippi 18.0 0.4 18.4 (misspelled in source)
+2000,MT,27.0,27.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2000,NC,22.0,22.25,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,North Carolina 22.0 0.25 22.25 22.0 0.25 22.25 22.0 0.25 22.25 /4 Inspection tax
+2000,ND,21.0,21.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,North Dakota 21.0 21.0 21.0 21.0 21.0 21.0
+2000,NE,23.9,24.8,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Nebraska 23.9 0.9 24.8 23.9 0.9 24.8 23.9 0.9 24.8 Petroleum fee /5
+2000,NH,18.0,18.7,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,New Hampshire 18.0 0.7 18.7 18.0 0.7 18.7 18.0 0.7 18.7 Oil discharge cleanup fee
+2000,NJ,10.5,10.5,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,New Jersey 10.5 10.5 13.5 13.5 10.5 10.5 Plus a 2.75% GRT
+2000,NM,17.0,18.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,New Mexico 17.0 1.0 18.0 18.0 1.0 19.0 17.0 1.0 18.0 Petroeum loading fee
+2000,NV,24.0,24.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Nevada /1 24.0 24.00 27.0 27.0 24.0 24.00
+2000,NY,8.0,8.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,"New York 8.0 8.0 8.0 8.0 8.0 8.0 Sales tax applicable /3, /4"
+2000,OH,22.0,22.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Ohio 22.0 22.0 22.0 22.0 22.0 22.0 Plus 3 cents commerical
+2000,OK,16.0,17.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2000,OR,24.0,24.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2000,PA,12.0,25.9,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Pennsylvania 12.0 13.9 25.9 12.0 18.8 30.8 12.0 16.9 25.9 Oil franchise tax
+2000,RI,28.0,29.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Rhode Island 28.0 1 29.0 28.0 1 29.0 28.0 1 29.0 LUST tax
+2000,SC,16.0,16.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2000,SD,22.0,22.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2000,TN,20.0,21.4,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2000,TX,20.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2000,UT,24.5,24.75,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Utah 24.5 0.25 24.75 24.5 0.25 24.75 24.5 0.25 24.75
+2000,VA,17.5,17.5,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2000,VT,19.0,20.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Vermont 19.0 1.0 20.0 16.0 1.0 17.0 19.0 1.0 20.0 Petroleum cleanup fee /6
+2000,WA,23.0,23.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Washington 23.0 23.0 23.0 23.0 23.0 23.0 0.5% privilege tax
+2000,WI,25.8,25.8,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Wisconsin /5 25.8 25.8 25.8 25.8 25.8 25.8 /5
+2000,WV,20.5,25.35,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,West Virginia 20.5 4.85 25.35 20.5 4.85 25.35 20.5 4.85 25.35 Sales tax added to excise
+2000,WY,13.0,14.0,https://web.archive.org/web/20000815223945/http://www.taxadmin.org/fta/rate/motor_fl.html,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 LUST tax
+2001,AK,8.0,8.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2001,AL,16.0,18.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama 16.0 2.0 18.0 17.0 2.0 19.0 16.0 2.0 18.0 Inspection fee
+2001,AR,20.5,20.6,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas /8 20.5 0.1 20.6 22.5 0.1 22.6 20.5 0.1 20.6 Environment surcharge
+2001,AZ,18.0,18.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2001,CA,18.0,18.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,California /1 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2001,CO,22.0,22.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2001,CT,25.0,25.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 18.0 18.0 24.0 24.0
+2001,DC,20.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2001,DE,23.0,23.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2001,FL,4.0,13.3,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 9.3 13.3 16.1 9.3 25.4 4.0 9.3 13.3 Sales tax added to excise /2
+2001,GA,7.5,7.5,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+2001,HI,16.0,16.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2001,IA,20.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 20.0 20.0 22.5 22.5 19.0 19.0
+2001,ID,25.0,26.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2001,IL,19.0,19.3,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 0.3 19.3 21.5 21.5 19.0 19.0 Sales tax appl., env. fee /3"
+2001,IN,15.0,15.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 15.0 15.0 16.0 16.0 15.0 15.0 Sales tax applicable /3
+2001,KS,20.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 20.0 20.0 22.0 22.0 20.0 20.0 /8
+2001,KY,15.0,16.4,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 15.0 1.4 16.4 12.0 1.4 13.4 15.0 1.4 16.4 Environmental fee /4 /3
+2001,LA,20.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2001,MA,21.0,21.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2001,MD,23.5,23.5,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.3 23.5 23.5
+2001,ME,22.0,22.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 22.0 22.0 23.0 23.0 22.0 22.0
+2001,MI,19.0,19.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2001,MN,20.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2001,MO,17.0,17.05,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.05 17.05 17.0 0.05 17.05 15.0 0.05 15.05 Inspection fee
+2001,MS,18.0,18.4,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Missisippi 18.0 0.4 18.4 (misspelled in source)
+2001,MT,27.0,27.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2001,NC,24.3,24.55,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 24.3 0.25 24.55 24.3 0.25 24.55 24.6 0.25 24.85 /4 Inspection tax
+2001,ND,21.0,21.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 21.0 21.0 21.0 21.0 21.0 21.0
+2001,NE,23.9,24.8,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 23.9 0.9 24.8 23.9 0.9 24.8 23.9 0.9 24.8 Petroleum fee /5
+2001,NH,18.0,19.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.0 19.0 18.0 1.0 19.0 18.0 1.0 19.0 Oil discharge cleanup fee
+2001,NJ,10.5,10.54,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 0.04 10.54 13.5 0.04 13.54 10.5 0.04 10.54 Petroleum fee
+2001,NM,17.0,18.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.0 18.0 18.0 1.0 19.0 17.0 1.0 18.0 Petroeum loading fee
+2001,NV,24.0,24.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 24.00 27.0 27.0 24.0 24.00
+2001,NY,8.0,8.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 8.0 8.0 8.0 8.0 8.0 Sales tax applicable /3, /4"
+2001,OH,22.0,22.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 22.0 22.0 22.0 22.0 22.0 22.0 Plus 3 cents commerical
+2001,OK,16.0,17.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2001,OR,24.0,24.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2001,PA,12.0,25.9,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 13.9 25.9 12.0 18.8 30.8 12.0 13.9 25.9 Oil franchise tax
+2001,RI,28.0,29.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 28.0 1 29.0 28.0 1 29.0 28.0 1 29.0 LUST tax
+2001,SC,16.0,16.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2001,SD,22.0,22.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2001,TN,20.0,21.4,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2001,TX,20.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2001,UT,24.5,24.5,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2001,VA,17.5,17.5,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2001,VT,19.0,20.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2001,WA,23.0,23.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 23.0 23.0 23.0 23.0 23.0 23.0 0.5% privilege tax
+2001,WI,26.4,26.4,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 26.4 26.4 26.4 26.4 26.4 26.4 /5
+2001,WV,20.5,25.65,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 5.15 25.65 20.5 5.15 25.65 20.5 5.15 25.65 Sales tax added to excise
+2001,WY,13.0,14.0,https://web.archive.org/web/20011110042221/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 LUST tax
+2002,AK,8.0,8.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2002,AL,16.0,18.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Alabama /1 16.0 2.0 18.0 17.0 2.0 19.0 16.0 2.0 18.0 Inspection fee
+2002,AR,21.5,21.7,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Arkansas 21.5 0.2 21.7 22.5 0.2 22.7 21.5 0.2 21.7 Environment surcharge
+2002,AZ,18.0,18.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2002,CA,18.0,18.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2002,CO,22.0,22.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2002,CT,25.0,25.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Connecticut 25.0 25.0 18.0 18.0 24.0 24.0
+2002,DC,20.0,20.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2002,DE,23.0,23.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2002,FL,4.0,13.9,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Florida /2 4.0 9.9 13.9 16.5 9.9 26.4 4.0 9.9 13.9 Sales tax added to excise /2
+2002,GA,7.5,7.5,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+2002,HI,16.0,16.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2002,IA,20.0,20.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Iowa 20.0 20.0 22.5 22.5 19.0 19.0
+2002,ID,25.0,26.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2002,IL,19.0,19.3,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,"Illinois /1 19.0 0.3 19.3 21.5 21.5 19.0 19.0 Sales tax appl., env. fee /3"
+2002,IN,15.0,15.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Indiana 15.0 15.0 16.0 16.0 15.0 15.0 Sales tax applicable /3
+2002,KS,21.0,21.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Kansas 21.0 21.0 23.0 23.0 21.0 21.0
+2002,KY,15.0,16.4,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Kentucky 15.0 1.4 16.4 12.0 1.4 13.4 15.0 1.4 16.4 Environmental fee /4 /3
+2002,LA,20.0,20.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2002,MA,21.0,21.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2002,MD,23.5,23.5,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Maryland 23.5 23.5 24.25 24.3 23.5 23.5
+2002,ME,22.0,22.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Maine 22.0 22.0 23.0 23.0 22.0 22.0
+2002,MI,19.0,19.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2002,MN,20.0,20.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2002,MO,17.0,17.05,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Missouri 17.0 0.05 17.05 17.0 0.05 17.05 15.0 0.05 15.05 Inspection fee
+2002,MS,18.0,18.4,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Missisippi 18.0 0.4 18.4 (misspelled in source)
+2002,MT,27.0,27.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2002,NC,24.2,24.45,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,North Carolina 24.2 0.25 24.45 24.2 0.25 24.45 24.2 0.25 24.45 /4 Inspection tax
+2002,ND,21.0,21.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,North Dakota 21.0 21.0 21.0 21.0 21.0 21.0
+2002,NE,24.5,25.4,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Nebraska 24.5 0.9 25.4 24.5 0.3 24.8 24.5 0.9 25.4 Petroleum fee /5
+2002,NH,18.0,19.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,New Hampshire 18.0 1.0 19.0 18.0 1.0 19.0 18.0 1.0 19.0 Oil discharge cleanup fee
+2002,NJ,10.5,14.5,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2002,NM,17.0,18.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,New Mexico 17.0 1.0 18.0 18.0 1.0 19.0 17.0 1.0 18.0 Petroeum loading fee
+2002,NV,24.0,24.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Nevada /1 24.0 24.00 27.0 27.0 24.0 24.00
+2002,NY,8.0,22.6,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,New York 8.0 14.6 22.6 8.0 12.85 20.85 8.0 14.6 22.6 Sales tax applicable
+2002,OH,22.0,22.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Ohio 22.0 22.0 22.0 22.0 22.0 22.0 Plus 3 cents commerical
+2002,OK,16.0,17.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2002,OR,24.0,24.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2002,PA,12.0,26.6,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Pennsylvania 12.0 14.6 26.6 12.0 19.8 31.8 12.0 14.6 26.6 Oil franchise tax
+2002,RI,28.0,29.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Rhode Island 28.0 1 29.0 28.0 1 29.0 28.0 1 29.0 LUST tax
+2002,SC,16.0,16.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2002,SD,22.0,22.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2002,TN,20.0,21.4,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2002,TX,20.0,20.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2002,UT,24.5,24.75,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Utah 24.5 0.25 24.75 24.5 0.25 24.75 24.5 0.25 24.75
+2002,VA,17.5,17.5,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2002,VT,19.0,20.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Vermont 19.0 1.0 20.0 16.0 1.0 17.0 19.0 1.0 20.0 Petroleum cleanup fee
+2002,WA,23.0,23.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Washington 23.0 23.0 23.0 23.0 23.0 23.0 0.5% privilege tax
+2002,WI,27.3,27.3,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Wisconsin /5 27.3 27.3 27.3 27.3 27.3 27.3 /5
+2002,WV,20.5,25.35,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,West Virginia 20.5 4.85 25.35 20.5 4.85 25.35 20.5 4.85 25.35 Sales tax added to excise
+2002,WY,13.0,14.0,https://web.archive.org/web/20020414142700/http://www.taxadmin.org/fta/rate/motor_fl.html,Wyoming /8 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 LUST tax
+2003,AK,8.0,8.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2003,AL,16.0,18.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 17.0 2.0 19.0 16.0 2.0 18.0 Inspection fee
+2003,AR,21.5,21.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2003,AZ,18.0,18.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2003,CA,18.0,18.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2003,CO,22.0,22.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2003,CT,25.0,25.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 26.0 26.0 24.0 24.0
+2003,DC,20.0,20.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2003,DE,23.0,23.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2003,FL,4.0,14.1,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 10.1 14.1 16.6 10.1 26.7 4.0 10.1 14.1 Sales tax added to excise /2
+2003,GA,7.5,7.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+2003,HI,16.0,16.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2003,IA,20.1,20.1,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 20.1 20.1 22.5 22.5 19.0 19.0
+2003,ID,25.0,26.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2003,IL,19.0,19.8,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 0.8 19.8 21.5 0.8 22.3 19.0 0.8 19.8 Sales tax appl., env. fee /3"
+2003,IN,15.0,15.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 15.0 15.0 16.0 16.0 15.0 15.0 Sales tax applicable /3
+2003,KS,23.0,23.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas /8 23.0 23.0 25.0 25.0 23.0 23.0
+2003,KY,15.0,16.4,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 15.0 1.4 16.4 12.0 1.4 13.4 15.0 1.4 16.4 Environmental fee /4 /3
+2003,LA,20.0,20.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2003,MA,21.0,21.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2003,MD,23.5,23.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2003,ME,22.0,22.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Maine /5 22.0 22.0 23.0 23.0 22.0 22.0
+2003,MI,19.0,19.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2003,MN,20.0,20.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2003,MO,17.0,17.03,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.03 17.03 17.0 0.03 17.03 17.0 0.03 17.03 Inspection fee
+2003,MS,18.0,18.4,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2003,MT,27.0,27.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2003,NC,23.4,23.65,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 23.4 0.25 23.65 23.4 0.25 23.65 23.4 0.25 23.65 /4 Inspection tax
+2003,ND,21.0,21.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 21.0 21.0 21.0 21.0 21.0 21.0
+2003,NE,24.6,25.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 24.6 0.9 25.5 24.6 0.9 25.5 24.6 0.9 25.5 Petroleum fee /5
+2003,NH,18.0,19.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.5 19.5 18.0 1.5 19.5 18.0 1.5 19.5 Oil discharge cleanup fee
+2003,NJ,10.5,14.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2003,NM,17.0,18.9,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico /8 17.0 1.9 18.9 18.0 1.9 19.9 17.0 1.9 18.9 Petroeum loading fee
+2003,NV,24.0,24.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 24.00 27.0 27.0 24.0 24.00
+2003,NY,8.0,22.6,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,New York 8.0 14.6 22.6 8.0 12.85 20.85 8.0 14.6 22.6 Sales tax applicable
+2003,OH,22.0,22.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 22.0 22.0 22.0 22.0 22.0 22.0 Plus 3 cents commerical
+2003,OK,16.0,17.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2003,OR,24.0,24.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2003,PA,12.0,25.9,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 13.9 25.9 12.0 18.8 30.8 12.0 13.9 25.9 Oil franchise tax
+2003,RI,30.0,31.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2003,SC,16.0,16.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2003,SD,22.0,22.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2003,TN,20.0,21.4,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2003,TX,20.0,20.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2003,UT,24.5,24.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2003,VA,17.5,17.5,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2003,VT,19.0,20.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2003,WA,23.0,23.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 23.0 23.0 23.0 23.0 23.0 23.0 0.5% privilege tax
+2003,WI,28.1,28.1,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 28.1 28.1 28.1 28.1 28.1 28.1 /5
+2003,WV,20.5,25.35,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 4.85 25.35 20.5 4.85 25.35 20.5 4.85 25.35 Sales tax added to excise
+2003,WY,13.0,14.0,https://web.archive.org/web/20030423172120/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2004,AK,8.0,8.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2004,AL,16.0,18.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Alabama /1 16.0 2.0 18.0 17.0 2.0 19.0 16.0 2.0 18.0 Inspection fee
+2004,AR,21.5,21.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2004,AZ,18.0,18.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2004,CA,18.0,18.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2004,CO,22.0,22.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2004,CT,25.0,25.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Connecticut 25.0 25.0 26.0 26.0 24.0 24.0
+2004,DC,20.0,20.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2004,DE,23.0,23.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2004,FL,4.0,14.3,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Florida /2 4.0 10.3 14.3 16.7 10.3 27.0 4.0 10.3 14.3 Sales tax added to excise /2
+2004,GA,7.5,7.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+2004,HI,16.0,16.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2004,IA,20.3,20.3,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Iowa 20.3 20.3 22.5 22.5 19.0 19.0
+2004,ID,25.0,25.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Idaho 25.0 25.0 25.0 25.0 22.5 22.5 /7
+2004,IL,19.0,19.8,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,"Illinois /1 19.0 0.8 19.8 21.5 0.8 22.3 19.0 0.8 19.8 Sales tax appl., env. fee /3"
+2004,IN,18.0,18.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax applicable /3
+2004,KS,24.0,24.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2004,KY,15.0,16.4,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Kentucky 15.0 1.4 16.4 12.0 1.4 13.4 15.0 1.4 16.4 Environmental fee /4 /3
+2004,LA,20.0,20.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2004,MA,21.0,21.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2004,MD,23.5,23.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2004,ME,24.6,24.6,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Maine 24.6 24.6 25.7 25.7 24.6 24.6 /5
+2004,MI,19.0,19.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2004,MN,20.0,20.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2004,MO,17.0,17.03,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Missouri 17.0 0.03 17.03 17.0 0.03 17.03 17.0 0.03 17.03 Inspection fee
+2004,MS,18.0,18.4,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2004,MT,27.0,27.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2004,NC,24.3,24.55,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,North Carolina 24.3 0.25 24.55 24.3 0.25 24.55 24.3 0.25 24.55 /4 Inspection tax
+2004,ND,21.0,21.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,North Dakota 21.0 21.0 21.0 21.0 21.0 21.0
+2004,NE,24.8,25.7,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Nebraska 24.8 0.9 25.7 24.8 0.9 25.7 24.8 0.9 25.7 Petroleum fee /5
+2004,NH,18.0,19.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,New Hampshire 18.0 1.5 19.5 18.0 1.5 19.5 18.0 1.5 19.5 Oil discharge cleanup fee
+2004,NJ,10.5,14.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2004,NM,17.0,18.9,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,New Mexico 17.0 1.9 18.9 18.0 1.9 19.9 17.0 1.9 18.9 Petroeum loading fee
+2004,NV,24.0,24.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Nevada /1 24.0 24.0 27.0 27.0 24.0 24.0
+2004,NY,8.0,22.6,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,New York 8.0 14.6 22.6 8.0 12.85 20.85 8.0 14.6 22.6 Sales tax applicable
+2004,OH,24.0,24.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Ohio /8 24.0 24.0 24.0 24.0 24.0 24.0 Plus 3 cents commerical
+2004,OK,16.0,17.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2004,OR,24.0,24.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2004,PA,12.0,26.2,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Pennsylvania 12.0 14.2 26.2 12.0 19.2 31.2 12.0 14.2 26.2 Oil franchise tax
+2004,RI,30.0,31.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2004,SC,16.0,16.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2004,SD,22.0,22.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2004,TN,20.0,21.4,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2004,TX,20.0,20.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2004,UT,24.5,24.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2004,VA,17.5,17.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2004,VT,19.0,20.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2004,WA,28.0,28.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Washington 28.0 28.0 28.0 28.0 28.0 28.0 0.5% privilege tax
+2004,WI,28.5,28.5,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Wisconsin 28.5 28.5 28.5 28.5 28.5 28.5 /5
+2004,WV,20.5,25.35,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,West Virginia 20.5 4.85 25.35 20.5 4.85 25.35 20.5 4.85 25.35 Sales tax added to excise
+2004,WY,13.0,14.0,https://web.archive.org/web/20040411104905/http://www.taxadmin.org/fta/rate/motor_fl.html,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2005,AK,8.0,8.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2005,AL,16.0,18.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2005,AR,21.5,21.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2005,AZ,18.0,18.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2005,CA,18.0,18.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2005,CO,22.0,22.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2005,CT,25.0,25.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 26.0 26.0 25.0 25.0
+2005,DC,22.5,22.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 22.5 22.5 22.5 22.5 22.5 22.5
+2005,DE,23.0,23.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2005,FL,4.0,14.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 10.5 14.5 16.8 10.5 27.3 4.0 10.5 14.5 Sales tax added to excise /2
+2005,GA,7.5,7.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 7.5 7.5 7.5 7.5 7.5 Sales tax applicable (3%)
+2005,HI,16.0,16.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2005,IA,20.5,20.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 20.5 20.5 22.5 22.5 19.0 19.0
+2005,ID,25.0,25.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 25.0 25.0 25.0 22.5 22.5 /7
+2005,IL,19.0,20.1,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2005,IN,18.0,18.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax applicable /3
+2005,KS,24.0,24.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2005,KY,16.0,17.4,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 16.0 1.4 17.4 13.0 1.4 14.4 16.0 1.4 17.4 Environmental fee /4 /3
+2005,LA,20.0,20.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2005,MA,21.0,21.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2005,MD,23.5,23.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2005,ME,25.2,25.2,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 25.2 25.2 26.3 26.3 25.2 25.2 /5
+2005,MI,19.0,19.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2005,MN,20.0,20.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2005,MO,17.0,17.03,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.03 17.03 17.0 0.03 17.03 17.0 0.03 17.03 Inspection fee
+2005,MS,18.0,18.4,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2005,MT,27.0,27.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2005,NC,26.6,26.85,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 26.6 0.25 26.85 26.6 0.25 26.85 26.6 0.25 26.85 /4 Inspection tax
+2005,ND,21.0,21.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 21.0 21.0 21.0 21.0 21.0 21.0
+2005,NE,25.4,26.3,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 25.4 0.9 26.3 25.4 0.9 26.3 25.4 0.9 26.3 Petroleum fee /5
+2005,NH,18.0,19.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.5 19.5 18.0 1.5 19.5 18.0 1.5 19.5 Oil discharge cleanup fee
+2005,NJ,10.5,14.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2005,NM,17.0,18.9,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.9 18.9 21.0 1.9 22.9 17.0 1.9 18.9 Petroeum loading fee
+2005,NV,23.0,23.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 23.0 23.00 27.0 27.0 23.0 23.00
+2005,NY,8.0,23.2,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,New York 8.0 15.2 23.2 8.0 13.45 21.45 8.0 15.2 23.2 Petroleum Tax & Sales tax appl.
+2005,OH,26.0,26.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 26.0 26.0 26.0 26.0 26.0 26.0 Plus 3 cents commerical
+2005,OK,16.0,17.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2005,OR,24.0,24.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2005,PA,12.0,30.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 18.0 30.0 12.0 24.4 36.4 12.0 18.0 30.0 Oil franchise tax
+2005,RI,30.0,31.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2005,SC,16.0,16.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2005,SD,22.0,22.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2005,TN,20.0,21.4,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2005,TX,20.0,20.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2005,UT,24.5,24.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2005,VA,17.5,17.5,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2005,VT,19.0,20.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2005,WA,28.0,28.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 28.0 28.0 28.0 28.0 28.0 28.0 0.5% privilege tax
+2005,WI,29.1,29.1,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 29.1 29.1 29.1 29.1 29.1 29.1 /5
+2005,WV,20.5,27.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 6.50 27.00 20.5 6.50 27.00 20.5 6.50 27.00 Sales tax added to excise
+2005,WY,13.0,14.0,https://web.archive.org/web/20050401051511/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2006,AK,8.0,8.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2006,AL,16.0,18.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2006,AR,21.5,21.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2006,AZ,18.0,18.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2006,CA,18.0,18.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2006,CO,22.0,22.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2006,CT,25.0,25.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 26.0 26.0 25.0 25.0
+2006,DC,22.5,22.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 22.5 22.5 22.5 22.5 22.5 22.5
+2006,DE,23.0,23.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2006,FL,4.0,14.9,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 10.9 14.9 16.8 10.9 27.7 4.0 10.9 14.9 Sales tax added to excise /2
+2006,GA,7.5,15.3,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 7.8 15.3 7.5 9.0 16.5 7.5 7.8 15.3 Sales tax added to excise
+2006,HI,16.0,16.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2006,IA,20.7,20.7,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 20.7 20.7 22.5 22.5 19.0 19.0
+2006,ID,25.0,26.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2006,IL,19.0,20.1,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2006,IN,18.0,18.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax applicable /3
+2006,KS,24.0,24.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2006,KY,17.1,18.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 17.1 1.4 18.5 14.1 1.4 15.5 17.1 1.4 18.5 Environmental fee /4 /3
+2006,LA,20.0,20.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2006,MA,21.0,21.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2006,MD,23.5,23.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2006,ME,25.9,25.9,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 25.9 25.9 27.0 27.0 25.9 25.9 /5
+2006,MI,19.0,19.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2006,MN,20.0,20.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2006,MO,17.0,17.55,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.55 17.55 17.0 0.55 17.55 17.0 0.55 17.55 Inspection fee
+2006,MS,18.0,18.4,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2006,MT,27.0,27.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2006,NC,29.9,30.15,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 29.9 0.25 30.15 29.9 0.25 30.15 29.9 0.25 30.15 /4 Inspection tax
+2006,ND,23.0,23.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2006,NE,26.1,27.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 26.1 0.9 27.0 26.1 0.9 27.0 26.1 0.9 27.0 Petroleum fee /5
+2006,NH,18.0,19.625,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2006,NJ,10.5,14.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2006,NM,17.0,18.9,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.9 18.9 21.0 1.9 22.9 17.0 1.9 18.9 Petroleum loading fee
+2006,NV,24.0,24.805,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 0.805 24.805 27.0 0.75 27.8 24.0 0.805 24.805 Inspection & cleanup fee
+2006,NY,8.0,23.9,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,New York 8.0 15.9 23.9 8.0 14.15 22.15 8.0 15.9 23.9 Petroleum Tax & Sales tax appl.
+2006,OH,28.0,28.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2006,OK,16.0,17.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2006,OR,24.0,24.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2006,PA,12.0,31.2,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2006,RI,30.0,31.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2006,SC,16.0,16.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2006,SD,22.0,22.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2006,TN,20.0,21.4,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2006,TX,20.0,20.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2006,UT,24.5,24.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2006,VA,17.5,17.5,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2006,VT,19.0,20.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2006,WA,31.0,31.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Washington /8 31.0 31.0 31.0 31.0 31.0 31.0 0.5% privilege tax
+2006,WI,29.9,32.9,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 29.9 3.0 32.9 29.9 3.0 32.9 29.9 3.0 32.9 /5 Petroleum Insp. Fee
+2006,WV,20.5,27.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 6.50 27.00 20.5 6.50 27.00 20.5 6.50 27.00 Sales tax added to excise
+2006,WY,13.0,14.0,https://web.archive.org/web/20060519113949/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2007,AK,8.0,8.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 0.0 0.0
+2007,AL,16.0,18.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2007,AR,21.5,21.5,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2007,AZ,18.0,18.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2007,CA,18.0,18.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2007,CO,22.0,22.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2007,CT,25.0,25.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 26.0 26.0 25.0 25.0
+2007,DC,20.0,20.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2007,DE,23.0,23.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT /5
+2007,FL,4.0,15.3,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 11.3 15.3 16.8 11.6 28.4 4.0 11.3 15.3 Sales tax added to excise /2
+2007,GA,7.5,15.2,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 7.7 15.2 7.5 8.8 16.3 7.5 7.7 15.2 Sales tax added to excise
+2007,HI,16.0,16.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax applicable
+2007,IA,21.0,21.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 21.0 22.5 22.5 19.0 19.0
+2007,ID,25.0,26.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2007,IL,19.0,20.1,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2007,IN,18.0,18.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax applicable /3
+2007,KS,24.0,24.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2007,KY,18.3,19.7,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 18.3 1.4 19.7 15.3 1.4 16.7 18.3 1.4 19.7 Environmental fee /4 /3
+2007,LA,20.0,20.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2007,MA,21.0,21.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2007,MD,23.5,23.5,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2007,ME,26.8,26.8,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 26.8 26.8 27.9 27.9 26.8 26.8 /5
+2007,MI,19.0,19.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2007,MN,20.0,20.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2007,MO,17.0,17.55,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.55 17.55 17.0 0.55 17.55 17.0 0.55 17.55 Inspection fee
+2007,MS,18.0,18.4,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2007,MT,27.0,27.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2007,NC,29.9,30.15,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 29.9 0.25 30.15 29.9 0.25 30.15 29.9 0.25 30.15 /4 Inspection tax
+2007,ND,23.0,23.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2007,NE,27.1,28.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 27.1 0.9 28.0 27.1 0.3 27.4 27.1 0.9 28.0 Petroleum fee /5
+2007,NH,18.0,19.625,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2007,NJ,10.5,14.5,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2007,NM,17.0,18.875,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2007,NV,24.0,24.805,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 0.805 24.805 27.0 0.75 27.75 24.0 0.805 24.805 Inspection & cleanup fee
+2007,NY,8.0,24.6,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,New York 8.0 16.6 24.6 8.0 14.85 22.85 8.0 16.6 24.6 Petroleum Tax & Sales tax appl.
+2007,OH,28.0,28.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2007,OK,16.0,17.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2007,OR,24.0,24.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2007,PA,12.0,31.2,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2007,RI,30.0,31.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2007,SC,16.0,16.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2007,SD,22.0,22.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2007,TN,20.0,21.4,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2007,TX,20.0,20.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2007,UT,24.5,24.5,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2007,VA,17.5,17.5,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 16.0 16.0 17.5 17.5 /6
+2007,VT,19.0,20.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2007,WA,34.0,34.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Washington /8 34.0 34.0 34.0 34.0 34.0 34.0 0.5% privilege tax
+2007,WI,30.9,32.9,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 /5 Petroleum Insp. Fee
+2007,WV,20.5,31.5,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 11 31.5 20.5 11 31.5 20.5 11 31.5 Sales tax added to excise
+2007,WY,13.0,14.0,https://web.archive.org/web/20070819194007/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2008,AK,8.0,8.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2008,AL,16.0,18.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2008,AR,21.5,21.5,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2008,AZ,18.0,18.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2008,CA,18.0,18.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2008,CO,22.0,22.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2008,CT,25.0,25.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 37.0 37.0 25.0 25.0
+2008,DC,20.0,20.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2008,DE,23.0,23.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT
+2008,FL,4.0,15.6,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 11.6 15.6 16.8 12.2 29.0 4.0 11.6 15.6 Sales tax added to excise /2
+2008,GA,7.5,18.5,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 11.0 18.5 7.5 12.3 19.8 7.5 11.0 18.5 Sales tax added to excise
+2008,HI,17.0,17.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax applicable
+2008,IA,20.7,20.7,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 20.7 20.7 22.5 22.5 19.0 19.0
+2008,ID,25.0,26.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 22.5 1 23.5 Clean water tax /7
+2008,IL,19.0,20.1,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2008,IN,18.0,18.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax applicable /3
+2008,KS,24.0,24.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2008,KY,19.6,21.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 19.6 1.4 21.0 16.6 1.4 18.0 19.6 1.4 21.0 Environmental fee /4 /3
+2008,LA,20.0,20.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2008,MA,21.0,21.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2008,MD,23.5,23.5,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2008,ME,27.6,27.6,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 27.6 27.6 28.8 28.8 27.6 27.6 /5
+2008,MI,19.0,19.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2008,MN,20.0,20.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 20.0 20.0 20.0 20.0 20.0 20.0
+2008,MO,17.0,17.55,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.55 17.55 17.0 0.55 17.55 17.0 0.55 17.55 Inspection fee
+2008,MS,18.0,18.4,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2008,MT,27.0,27.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2008,NC,29.9,30.15,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 29.9 0.25 30.15 29.9 0.25 30.15 29.9 0.25 30.15 /4 Inspection tax
+2008,ND,23.0,23.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2008,NE,23.0,23.9,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 23.0 0.9 23.9 23.0 0.3 23.3 23.0 0.9 23.9 Petroleum fee /5
+2008,NH,18.0,19.625,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2008,NJ,10.5,14.5,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2008,NM,17.0,18.875,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2008,NV,24.0,24.055,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 0.055 24.055 27.0 27.00 24.0 0.055 24.055 Inspection fee
+2008,NY,8.0,24.4,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 16.4 24.4 8.0 14.65 22.65 8.0 16.4 24.4 Petroleum Tax, Sales tax appl."
+2008,OH,28.0,28.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2008,OK,16.0,17.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2008,OR,24.0,24.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2008,PA,12.0,31.2,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2008,RI,30.0,31.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2008,SC,16.0,16.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2008,SD,22.0,22.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2008,TN,20.0,21.4,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2008,TX,20.0,20.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2008,UT,24.5,24.5,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2008,VA,17.5,17.5,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 17.5 17.5 17.5 17.5 /6
+2008,VT,19.0,20.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 1.0 20.0 25.0 1.0 26.0 19.0 1.0 20.0 Petroleum cleanup fee
+2008,WA,36.0,36.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Washington /8 36.0 36.0 36.0 36.0 36.0 36.0 0.5% privilege tax
+2008,WI,30.9,32.9,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 /5 Petroleum Insp. Fee
+2008,WV,20.5,32.2,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 11.7 32.2 20.5 11.7 32.2 20.5 11.7 32.2 Sales tax added to excise
+2008,WY,13.0,14.0,https://web.archive.org/web/20080509134656/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2010,AK,8.0,8.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2010,AL,16.0,18.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2010,AR,21.5,21.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 21.5 22.5 22.5 21.5 21.5
+2010,AZ,18.0,18.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 18.0 18.0 18.0 18.0 18.0 /3
+2010,CA,18.0,18.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,California 18.0 18.0 18.0 18.0 18.0 18.0 Sales tax applicable
+2010,CO,22.0,22.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2010,CT,25.0,25.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 37.0 37.0 25.0 25.0
+2010,DC,20.0,20.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2010,DE,23.0,23.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.5% GRT
+2010,FL,4.0,16.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 12.0 16.0 16.8 12.8 29.6 4.0 12.0 16.0 Sales tax added to excise /2
+2010,GA,7.5,16.8,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 9.3 16.8 7.5 10.0 17.5 7.5 9.3 16.8 Sales tax added to excise
+2010,HI,17.0,17.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax applicable
+2010,IA,21.0,21.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 21.0 22.5 22.5 19.0 19.0
+2010,ID,25.0,26.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 25.0 1 26.0 Clean water tax /7
+2010,IL,19.0,20.1,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2010,IN,18.0,18.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax applicable /3
+2010,KS,24.0,24.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2010,KY,22.7,24.1,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 22.7 1.4 24.1 19.7 1.4 21.1 22.7 1.4 24.1 Environmental fee /4 /3
+2010,LA,20.0,20.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2010,MA,21.0,21.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2010,MD,23.5,23.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2010,ME,29.5,29.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 29.5 29.5 30.7 30.7 29.5 29.5 /5
+2010,MI,19.0,19.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax applicable
+2010,MN,27.1,27.1,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 27.1 27.1 27.1 27.1 27.1 27.1
+2010,MO,17.0,17.55,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.55 17.55 17.0 0.55 17.55 17.0 0.55 17.55 Inspection fee
+2010,MS,18.0,18.4,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2010,MT,27.0,27.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2010,NC,30.3,30.55,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 30.3 0.25 30.55 30.3 0.25 30.55 30.3 0.25 30.55 /4 Inspection tax
+2010,ND,23.0,23.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2010,NE,26.8,27.7,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 26.8 0.9 27.7 26.8 0.3 27.1 26.8 0.9 27.7 Petroleum fee /5
+2010,NH,18.0,19.625,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2010,NJ,10.5,14.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2010,NM,17.0,18.875,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2010,NV,24.0,24.055,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 0.055 24.055 27.0 27.00 24.0 0.055 24.055 Inspection fee
+2010,NY,8.0,24.4,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 16.4 24.4 8.0 14.65 22.65 8.0 16.4 24.4 Petroleum Tax, Sales tax appl."
+2010,OH,28.0,28.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2010,OK,16.0,17.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2010,OR,24.0,24.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 24.0 24.0 24.0 24.0 24.0 24.0
+2010,PA,12.0,31.2,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2010,RI,30.0,31.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 30.0 1 31.0 30.0 1 31.0 30.0 1 31.0 LUST tax
+2010,SC,16.0,16.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 16.0 16.0 16.0 16.0 16.0
+2010,SD,22.0,22.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 22.0 22.0 22.0 20.0 20.0
+2010,TN,20.0,21.4,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2010,TX,20.0,20.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2010,UT,24.5,24.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2010,VA,17.5,17.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 17.5 17.5 17.5 17.5 /6
+2010,VT,19.0,24.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 5.5 24.5 25.0 4.0 29.0 19.0 5.5 24.5 Cleanup Fee & Trans. Fee
+2010,WA,37.5,37.5,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 37.5 37.5 37.5 37.5 37.5 37.5 0.5% privilege tax
+2010,WI,30.9,32.9,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin /5 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 /5 Petroleum Insp. Fee
+2010,WV,20.5,32.2,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 11.7 32.2 20.5 11.7 32.2 20.5 11.7 32.2 Sales tax added to excise
+2010,WY,13.0,14.0,https://web.archive.org/web/20100307015349/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2011,AK,8.0,8.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2011,AL,16.0,18.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2011,AR,21.5,21.8,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2011,AZ,18.0,19.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 1.0 19.0 18.0 1.0 19.0 18.0 1.0 19.0 /3 LUST Tax
+2011,CA,35.3,35.3,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,California 35.3 35.3 18.0 18.0 18.0 18.0 Sales tax additional /8
+2011,CO,22.0,22.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2011,CT,25.0,25.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 39.6 39.6 25.0 25.0
+2011,DC,20.0,20.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 20.0 20.0 20.0 20.0 20.0 20.0
+2011,DE,23.0,23.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2011,FL,4.0,16.2,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 12.2 16.2 16.0 14.0 30.0 4.0 12.2 16.2 Sales tax added to excise /2
+2011,GA,7.5,17.6,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 10.1 17.6 7.5 11.3 18.8 7.5 10.1 17.6 Sales tax added to excise
+2011,HI,17.0,17.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax additional
+2011,IA,21.0,22.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 1.0 22.0 22.5 1.0 23.5 19.0 1.0 20.0 Environmental fee
+2011,ID,25.0,26.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 25.0 1 26.0 Clean water tax /7
+2011,IL,19.0,20.1,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2011,IN,18.0,18.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax additional /3
+2011,KS,24.0,24.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2011,KY,24.5,25.9,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 24.5 1.4 25.9 21.5 1.4 22.9 24.5 1.4 25.9 Environmental fee /4 /3
+2011,LA,20.0,20.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2011,MA,21.0,21.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2011,MD,23.5,23.5,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2011,ME,29.5,29.5,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 29.5 29.5 30.7 30.7 29.5 29.5 /5
+2011,MI,19.0,19.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax additional
+2011,MN,27.5,29.6,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 27.5 2.1 29.6 27.5 2.1 29.6 27.5 2.1 29.6 Environment & Inspect fee /5
+2011,MO,17.0,17.3,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection fee
+2011,MS,18.0,18.4,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2011,MT,27.0,27.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2011,NC,32.5,32.75,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 32.5 0.25 32.75 32.5 0.25 32.75 32.5 0.25 32.75 /4 Inspection tax
+2011,ND,23.0,23.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2011,NE,26.4,27.3,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 26.4 0.9 27.3 26.4 0.3 26.7 26.4 0.9 27.3 Petroleum fee /5
+2011,NH,18.0,19.625,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2011,NJ,10.5,14.5,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2011,NM,17.0,18.875,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2011,NV,24.0,24.805,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 24.0 0.805 24.805 27.0 0.75 27.75 24.0 0.805 24.805 Inspection & cleanup fee
+2011,NY,8.0,25.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 17.0 25.0 8.0 15.25 23.25 8.0 17.0 25.0 Petroleum Tax, Sales tax appl."
+2011,OH,28.0,28.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2011,OK,16.0,17.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2011,OR,30.0,30.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 30.0 30.0 30.0 30.0 30.0 30.0
+2011,PA,12.0,31.2,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2011,RI,32.0,33.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 LUST tax
+2011,SC,16.0,16.75,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2011,SD,22.0,24.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 2 24.0 22.0 2 24.0 20.0 2 22.0 Inspection fee
+2011,TN,20.0,21.4,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2011,TX,20.0,20.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2011,UT,24.5,24.5,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2011,VA,17.5,17.5,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 17.5 17.5 17.5 17.5 /6
+2011,VT,19.0,24.98,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 5.98 24.98 25.0 4.0 29.0 19.0 5.98 24.98 Cleanup Fee & Trans. Fee
+2011,WA,37.5,37.5,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 37.5 37.5 37.5 37.5 37.5 37.5 0.5% privilege tax
+2011,WI,30.9,32.9,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2011,WV,20.5,32.2,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 11.7 32.2 20.5 11.7 32.2 20.5 11.7 32.2 Sales tax added to excise
+2011,WY,13.0,14.0,https://web.archive.org/web/20110515213719/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2012,AK,8.0,8.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2012,AL,16.0,18.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2012,AR,21.5,21.8,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2012,AZ,18.0,19.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /9 LUST Tax
+2012,CA,35.7,41.2,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,California 35.7 5.5 41.2 13.0 25.0 38.0 35.7 5.5 41.2 Includes prepaid sales tax /8
+2012,CO,22.0,22.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2012,CT,25.0,25.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 46.2 46.2 25.0 25.0
+2012,DC,23.5,23.5,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2012,DE,23.0,23.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2012,FL,4.0,16.6,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 12.6 16.6 17.9 12.6 30.5 4.0 12.6 16.6 Sales tax added to excise /2
+2012,GA,7.5,20.4,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 12.9 20.4 7.5 14.3 21.8 7.5 12.9 20.4 Sales tax added to excise
+2012,HI,17.0,17.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax additional
+2012,IA,21.0,22.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 1.0 22.0 22.5 1.0 23.5 19.0 1.0 20.0 Environmental fee
+2012,ID,25.0,26.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 25.0 1 26.0 Clean water tax /7
+2012,IL,19.0,20.1,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2012,IN,18.0,18.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax additional /3
+2012,KS,24.0,24.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 24.0 26.0 26.0 24.0 24.0
+2012,KY,26.4,27.8,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 26.4 1.4 27.8 23.4 1.4 24.8 26.4 1.4 27.8 Environmental fee /4 /3
+2012,LA,20.0,20.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 20.0 20.0 20.0 20.0 20.0
+2012,MA,21.0,21.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2012,MD,23.5,23.5,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2012,ME,30.0,30.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 30.0 30.0 31.2 31.2 30.0 30.0 /5
+2012,MI,19.0,19.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax additional
+2012,MN,28.0,28.1,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 28.0 0.1 28.1 28.0 0.1 28.1 28.0 0.1 28.1 Inspect fee /5
+2012,MO,17.0,17.3,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection fee
+2012,MS,18.0,18.4,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2012,MT,27.0,27.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2012,NC,38.9,39.15,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 38.9 0.25 39.15 38.9 0.25 39.15 38.9 0.25 39.15 /4 Inspection tax
+2012,ND,23.0,23.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2012,NE,26.7,27.6,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 26.7 0.9 27.6 26.7 0.3 27.0 26.7 0.9 27.6 Petroleum fee /5
+2012,NH,18.0,19.625,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2012,NJ,10.5,14.5,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2012,NM,17.0,18.875,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2012,NV,23.0,23.805,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2012,NY,8.0,25.8,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 17.8 25.8 8.0 16.05 24.05 8.0 17.8 25.8 Petroleum Tax, Sales tax aditional"
+2012,OH,28.0,28.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2012,OK,16.0,17.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2012,OR,30.0,30.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 30.0 30.0 30.0 30.0 30.0 30.0
+2012,PA,12.0,31.2,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2012,RI,32.0,33.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 LUST tax
+2012,SC,16.0,16.75,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2012,SD,22.0,24.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 2 24.0 22.0 2 24.0 20.0 2 22.0 Inspection fee
+2012,TN,20.0,21.4,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2012,TX,20.0,20.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2012,UT,24.5,24.5,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2012,VA,17.5,17.5,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 17.5 17.5 17.5 17.5 /6
+2012,VT,19.0,26.13,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 7.13 26.13 25.0 4.0 29.0 19.0 7.13 26.13 Cleanup Fee & Trans. Fee
+2012,WA,37.5,37.5,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 37.5 37.5 37.5 37.5 37.5 37.5 0.5% privilege tax
+2012,WI,30.9,32.9,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2012,WV,20.5,33.4,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 12.9 33.4 20.5 12.9 33.4 20.5 12.9 33.4 Sales tax added to excise
+2012,WY,13.0,14.0,https://web.archive.org/web/20120121163528/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2013,AK,8.0,8.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2013,AL,16.0,18.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2013,AR,21.5,21.8,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2013,AZ,18.0,19.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /9 LUST Tax
+2013,CA,36.0,43.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,California 36.0 7.0 43.0 10.0 29.0 39.0 36.0 7.0 43.0 Includes prepaid sales tax /8
+2013,CO,22.0,22.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2013,CT,25.0,25.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 51.2 51.2 25.0 25.0 Plus a 7% Petroleum tax
+2013,DC,23.5,23.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2013,DE,23.0,23.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2013,FL,4.0,16.9,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 12.9 16.9 4.0 27.0 31.0 4.0 12.9 16.9 Sales tax added to excise /2
+2013,GA,7.5,19.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 12.0 19.5 7.5 14.5 22.0 7.5 12.0 19.5 Sales tax added to excise
+2013,HI,17.0,17.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax additional
+2013,IA,21.0,22.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 1.0 22.0 22.5 1.0 23.5 19.0 1.0 20.0 Environmental fee
+2013,ID,25.0,26.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 25.0 1 26.0 Clean water tax /7
+2013,IL,19.0,20.1,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2013,IN,18.0,18.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax additional /3
+2013,KS,24.0,25.03,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 1.03 25.03 26.0 1.03 27.030 24.0 1.03 25.03 Environmental & Inspection fees
+2013,KY,28.5,29.9,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 28.5 1.4 29.9 25.5 1.4 26.9 28.5 1.4 29.9 Environmental fee /4 /3
+2013,LA,20.0,20.125,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2013,MA,21.0,21.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 21.0 21.0 21.0 21.0 21.0 21.0
+2013,MD,23.5,23.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 23.5 23.5 24.25 24.25 23.5 23.5
+2013,ME,30.0,30.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 30.0 30.0 31.2 31.2 30.0 30.0 /5
+2013,MI,19.0,19.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax additional
+2013,MN,28.5,28.6,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee /5
+2013,MO,17.0,17.3,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection fee
+2013,MS,18.0,18.4,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2013,MT,27.0,27.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2013,NC,37.5,37.75,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 37.5 0.25 37.75 37.5 0.25 37.75 37.5 0.25 37.75 /4 Inspection tax
+2013,ND,23.0,23.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2013,NE,24.6,25.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 24.6 0.9 25.5 24.6 0.3 24.9 24.6 0.9 25.5 Petroleum fee /5
+2013,NH,18.0,19.625,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2013,NJ,10.5,14.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2013,NM,17.0,18.875,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2013,NV,23.0,23.805,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2013,NY,8.0,26.6,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 18.6 26.6 8.0 16.85 24.85 8.0 18.6 26.6 Petroleum Tax, Sales tax aditional"
+2013,OH,28.0,28.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0 Plus 3 cents commerical
+2013,OK,16.0,17.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2013,OR,30.0,30.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 30.0 30.0 30.0 30.0 30.0 30.0
+2013,PA,12.0,31.2,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 12.0 19.2 31.2 12.0 26.1 38.1 12.0 19.2 31.2 Oil franchise tax
+2013,RI,32.0,33.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 LUST tax
+2013,SC,16.0,16.75,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2013,SD,22.0,24.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 2 24.0 22.0 2 24.0 22.0 2 24.0 Inspection fee
+2013,TN,20.0,21.4,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2013,TX,20.0,20.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2013,UT,24.5,24.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2013,VA,17.5,17.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 17.5 17.5 17.5 17.5 17.5 17.5 /6
+2013,VT,19.0,26.68,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont 19.0 7.68 26.68 25.0 4.0 29.0 19.0 7.68 26.68 Cleanup Fee & Trans. Fee
+2013,WA,37.5,37.5,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 37.5 37.5 37.5 37.5 37.5 37.5 0.5% privilege tax
+2013,WI,30.9,32.9,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2013,WV,20.5,34.7,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 14.2 34.7 20.5 14.2 34.7 20.5 14.2 34.7 Sales tax added to excise
+2013,WY,13.0,14.0,https://web.archive.org/web/20130522200938/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 13.0 1 14.0 13.0 1 14.0 13.0 1 14.0 License tax
+2014,AK,8.0,8.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2014,AL,16.0,18.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2014,AR,21.5,21.8,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2014,AZ,18.0,19.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /9 LUST Tax
+2014,CA,39.5,46.5,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,California 39.5 7.0 46.5 10.0 28.0 38.0 39.5 7.0 46.5 Includes prepaid sales tax /8
+2014,CO,22.0,22.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 20.0 20.0
+2014,CT,25.0,25.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 54.9 54.9 25.0 25.0 Plus a 8.1% Petroleum tax
+2014,DC,23.5,23.5,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2014,DE,23.0,23.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2014,FL,4.0,17.1,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 13.1 17.1 4.0 27.3 31.3 4.0 13.1 17.1 Sales tax added to excise /2
+2014,GA,7.5,19.3,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 11.8 19.3 7.5 13.8 21.3 7.5 11.8 19.3 Sales tax added to excise
+2014,HI,17.0,17.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax additional
+2014,IA,21.0,22.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 1.0 22.0 22.5 1.0 23.5 19.0 1.0 20.0 Environmental fee
+2014,ID,25.0,26.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 25.0 1 26.0 Clean water tax /7
+2014,IL,19.0,20.1,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2014,IN,18.0,18.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax additional /3
+2014,KS,24.0,25.03,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 1.03 25.03 26.0 1.03 27.030 24.0 1.03 25.03 Environmental & Inspection fees
+2014,KY,29.4,30.8,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 29.4 1.4 30.8 26.4 1.4 27.8 29.4 1.4 30.8 Environmental fee /4 /3
+2014,LA,20.0,20.125,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2014,MA,24.0,24.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2014,MD,27.0,27.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland 27.0 27.0 27.75 27.75 27.0 27.0
+2014,ME,30.0,30.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 30.0 30.0 31.2 31.2 30.0 30.0 /5
+2014,MI,19.0,19.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax additional
+2014,MN,28.5,28.6,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee /5
+2014,MO,17.0,17.3,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection fee
+2014,MS,18.0,18.4,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2014,MT,27.0,27.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2014,NC,37.5,37.75,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 37.5 0.25 37.75 37.5 0.25 37.75 37.5 0.25 37.75 /4 Inspection tax
+2014,ND,23.0,23.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2014,NE,26.4,27.3,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 26.4 0.9 27.3 26.4 0.3 26.7 26.4 0.9 27.3 Petroleum fee /5
+2014,NH,18.0,19.625,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 18.0 1.625 19.625 18.0 1.625 19.625 18.0 1.625 19.625 Oil discharge cleanup fee
+2014,NJ,10.5,14.5,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2014,NM,17.0,18.875,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2014,NV,23.0,23.805,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2014,NY,8.0,26.4,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 18.4 26.4 8.0 16.65 24.65 8.0 18.4 26.4 Petroleum Tax, Sales tax aditional"
+2014,OH,28.0,28.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0
+2014,OK,16.0,17.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2014,OR,30.0,30.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 30.0 30.0 30.0 30.0 30.0 30.0
+2014,PA,40.7,40.7,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 40.7 40.7 51.0 51.0 40.7 40.7 Oil franchise tax only
+2014,RI,32.0,33.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 LUST tax
+2014,SC,16.0,16.75,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2014,SD,22.0,24.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 2 24.0 22.0 2 24.0 22.0 2 24.0 Inspection fee
+2014,TN,20.0,21.4,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2014,TX,20.0,20.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2014,UT,24.5,24.5,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2014,VA,11.1,11.1,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 11.1 11.1 20.2 20.2 11.1 11.1 /6
+2014,VT,18.2,31.97,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont /10 18.2 13.77 31.97 27.0 4.0 31.0 18.2 13.77 31.97 Cleanup Fee & Trans. Fee
+2014,WA,37.5,37.5,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 37.5 37.5 37.5 37.5 37.5 37.5 0.5% privilege tax
+2014,WI,30.9,32.9,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2014,WV,20.5,35.7,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 15.2 35.7 20.5 15.2 35.7 20.5 15.2 35.7 Sales tax added to excise
+2014,WY,23.0,24.0,https://web.archive.org/web/20140403145331/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2015,AK,8.0,8.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Alaska 8.0 8.0 8.0 8.0 8.0 8.0
+2015,AL,16.0,18.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Alabama /1 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee
+2015,AR,21.5,21.8,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2015,AZ,18.0,19.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /9 LUST Tax
+2015,CA,36.0,42.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,California 36.0 6.5 42.5 11.0 27.0 38.0 36.0 6.5 42.5 Includes prepaid sales tax /8
+2015,CO,22.0,22.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Colorado 22.0 22.0 20.5 20.5 20.0 20.0
+2015,CT,25.0,25.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Connecticut 25.0 25.0 54.5 54.5 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2015,DC,23.5,23.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2015,DE,23.0,23.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2015,FL,4.0,28.525,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Florida /2 4.0 24.525 28.525 4.0 27.6 31.6 4.0 24.525 28.525 Sales tax added to excise /2
+2015,GA,7.5,19.3,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Georgia 7.5 11.8 19.3 7.5 13.8 21.3 7.5 11.8 19.3 Sales tax added to excise
+2015,HI,17.0,17.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax additional
+2015,IA,21.0,22.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Iowa 21.0 1.0 22.0 22.5 1.0 23.5 19.0 1.0 20.0 Environmental fee
+2015,ID,25.0,26.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Idaho 25.0 1 26.0 25.0 1 26.0 25.0 1 26.0 Clean water tax /7
+2015,IL,19.0,20.1,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2015,IN,18.0,18.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax additional /3
+2015,KS,24.0,25.03,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Kansas 24.0 1.03 25.03 26.0 1.03 27.030 24.0 1.03 25.03 Environmental & Inspection fees
+2015,KY,26.2,27.6,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Kentucky 26.2 1.4 27.6 23.2 1.4 24.6 26.2 1.4 27.6 Environmental fee /4 /3
+2015,LA,20.0,20.125,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2015,MA,24.0,24.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2015,MD,30.3,30.3,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Maryland /5 30.3 30.3 31.50 31.50 30.3 30.3
+2015,ME,30.0,30.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Maine 30.0 30.0 31.2 31.2 30.0 30.0 /5
+2015,MI,19.0,19.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax additional
+2015,MN,28.5,28.6,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee /5
+2015,MO,17.0,17.3,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection & Load fees
+2015,MS,18.0,18.4,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2015,MT,27.0,27.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2015,NC,37.5,37.75,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,North Carolina 37.5 0.25 37.75 37.5 0.25 37.75 37.5 0.25 37.75 /4 Inspection tax
+2015,ND,23.0,23.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2015,NE,25.6,26.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Nebraska 25.6 0.9 26.5 25.6 0.3 25.9 25.6 0.9 26.5 Petroleum fee /5
+2015,NH,22.2,23.825,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2015,NJ,10.5,14.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2015,NM,17.0,18.875,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2015,NV,23.0,23.805,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2015,NY,8.0,25.8,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,"New York 8.0 17.8 25.8 8.0 16.05 24.05 8.0 17.8 25.8 Petroleum Tax, Sales tax aditional"
+2015,OH,28.0,28.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0
+2015,OK,16.0,17.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2015,OR,30.0,30.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Oregon /1 30.0 30.0 30.0 30.0 30.0 30.0
+2015,PA,50.5,50.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Pennsylvania 50.5 50.5 64.2 64.2 50.5 50.5 Oil franchise tax only
+2015,RI,32.0,33.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Rhode Island 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 LUST tax
+2015,SC,16.0,16.75,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,South Carolina 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2015,SD,22.0,24.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,South Dakota /1 22.0 2 24.0 22.0 2 24.0 22.0 2 24.0 Inspection fee
+2015,TN,20.0,21.4,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2015,TX,20.0,20.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2015,UT,24.5,24.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Utah 24.5 24.5 24.5 24.5 24.5 24.5
+2015,VA,16.2,16.2,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Virginia /1 16.2 16.2 20.2 20.2 16.2 16.2 /6
+2015,VT,12.1,31.97,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Vermont /5 12.1 19.87 31.97 28.0 4.0 32.0 18.2 13.77 31.97 Cleanup Fee & Trans. Fee
+2015,WA,37.5,37.5,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Washington 37.5 37.5 37.5 37.5 37.5 37.5 0.5% privilege tax
+2015,WI,30.9,32.9,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2015,WV,20.5,34.6,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,West Virginia 20.5 14.1 34.6 20.5 14.1 34.6 20.5 14.1 34.6 Sales tax added to excise
+2015,WY,23.0,24.0,https://web.archive.org/web/20150203072742/http://www.taxadmin.org/fta/rate/mf.pdf,Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2016,AK,8.0,8.95,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Alaska 8.0 0.95 8.95 8.0 0.95 8.95 8.0 0.95 8.95 Refining Surcharge
+2016,AL,16.0,18.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Alabama /1 /10 16.0 2.0 18.0 19.0 19.0 16.0 2.0 18.0 Inspection fee /10
+2016,AR,21.5,21.8,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2016,AZ,18.0,19.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /9 LUST Tax
+2016,CA,30.0,35.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,California 30.0 5.0 35.0 13.0 22.5 35.5 30.0 5.0 35.0 Includes prepaid sales tax /8
+2016,CO,22.0,22.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Colorado 22.0 22.0 20.5 20.5 20.0 20.0
+2016,CT,25.0,25.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Connecticut 25.0 25.0 50.3 50.3 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2016,DC,23.5,23.5,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2016,DE,23.0,23.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2016,FL,4.0,28.4,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Florida /2 4.0 24.4 28.4 4.0 27.7 31.7 4.0 24.4 28.4 Sales tax added to excise /2
+2016,GA,26.0,26.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Georgia /5 26.0 26.0 29.0 29.0 26.0 26.0 /5 Local sales tax additional
+2016,HI,17.0,17.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Hawaii /1 17.0 17.0 17.0 17.0 17.0 17.0 Sales tax additional
+2016,IA,30.8,31.8,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Iowa 30.8 1.0 31.8 32.5 1.0 33.5 29.3 1.0 30.3 Environmental fee
+2016,ID,32.0,33.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Idaho 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 Clean water tax /7
+2016,IL,19.0,20.1,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2016,IN,18.0,18.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Indiana 18.0 18.0 16.0 16.0 18.0 18.0 Sales tax additional /3
+2016,KS,24.0,25.03,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Kansas 24.0 1.03 25.03 26.0 1.03 27.030 24.0 1.03 25.03 Environmental & Inspection fees
+2016,KY,24.6,26.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Kentucky 24.6 1.4 26.0 21.6 1.4 23.0 24.6 1.4 26.0 Environmental fee /4 /3
+2016,LA,20.0,20.125,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2016,MA,24.0,24.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2016,MD,32.6,32.6,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Maryland /5 32.6 32.6 33.35 33.35 32.6 32.6 /5
+2016,ME,30.0,30.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Maine 30.0 30.0 31.2 31.2 30.0 30.0
+2016,MI,19.0,19.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Michigan 19.0 19.0 15.0 15.0 19.0 19.0 Sales tax additional
+2016,MN,28.5,28.6,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee
+2016,MO,17.0,17.3,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection & Load fees
+2016,MS,18.0,18.4,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2016,MT,27.0,27.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Montana 27.0 27.0 27.75 27.75 27.0 27.0
+2016,NC,35.0,35.25,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,North Carolina 35.0 0.25 35.25 35.0 0.25 35.25 35.0 0.25 35.25 /5 /10 Inspection tax
+2016,ND,23.0,23.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2016,NE,26.8,27.7,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Nebraska 26.8 0.9 27.7 26.8 0.3 27.1 26.8 0.9 27.7 Petroleum fee /5
+2016,NH,22.2,23.825,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2016,NJ,10.5,14.5,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,New Jersey 10.5 4.0 14.50 13.5 4.0 17.50 10.5 4.0 14.50 Petroleum fee
+2016,NM,17.0,18.875,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2016,NV,23.0,23.805,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2016,NY,8.0,25.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,"New York 8.0 17.0 25.0 8.0 15.25 23.25 8.0 17.0 25.0 Petroleum Tax, Sales tax aditional"
+2016,OH,28.0,28.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0
+2016,OK,16.0,17.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2016,OR,30.0,30.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Oregon /1 30.0 30.0 30.0 30.0 30.0 30.0
+2016,PA,50.3,50.3,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Pennsylvania 50.3 50.3 64.0 64.0 50.3 50.3 Oil franchise tax only
+2016,RI,33.0,34.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Rhode Island 33.0 1 34.0 33.0 1 34.0 33.0 1 34.0 LUST tax
+2016,SC,16.0,16.75,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,South Carolina 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2016,SD,28.0,30.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,South Dakota /1 28.0 2 30.0 28.0 2 30.0 28.0 2 30.0 Inspection fee
+2016,TN,20.0,21.4,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Tennessee /1 20.0 1.4 21.4 17.0 1.4 18.4 20.0 1.4 21.4 Petroleum Tax & Envir. Fee
+2016,TX,20.0,20.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2016,UT,29.4,29.4,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Utah 29.4 29.4 29.4 29.4 29.4 29.4
+2016,VA,16.2,16.2,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Virginia /1 16.2 16.2 20.2 20.2 16.2 16.2 /6
+2016,VT,12.1,30.46,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Vermont /5 12.1 18.36 30.46 28.0 4.0 32.0 12.1 18.36 30.46 Cleanup Fee & Trans. Fee
+2016,WA,44.5,44.5,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Washington /10 44.5 44.5 44.5 44.5 44.5 44.5 0.5% privilege tax /10
+2016,WI,30.9,32.9,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2016,WV,20.5,33.2,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,West Virginia 20.5 12.7 33.2 20.5 12.7 33.2 20.5 12.7 33.2 Sales tax added to excise
+2016,WY,23.0,24.0,https://web.archive.org/web/20160407225254/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2018,AK,8.0,8.95,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Alaska 8.0 0.95 8.95 8.0 0.95 8.95 8.0 0.95 8.95 Refining Surcharge
+2018,AL,18.0,18.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Alabama /1 18.0 18.0 19.0 19.0 18.0 18.0
+2018,AR,21.5,21.8,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2018,AZ,18.0,19.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /8 LUST Tax
+2018,CA,41.7,46.7,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,California 41.7 5.0 46.7 36.0 25.0 61.0 41.7 5.0 46.7 Includes prepaid sales tax /7
+2018,CO,22.0,22.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Colorado 22.0 22.0 20.5 20.5 20.0 20.0
+2018,CT,25.0,25.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Connecticut 25.0 25.0 41.7 41.7 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2018,DC,23.5,23.5,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2018,DE,23.0,23.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2018,FL,17.725,31.425,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Florida /2 17.725 13.7 31.425 18.6 13.7 32.3 17.725 13.700 31.425 Sales tax added to excise /2
+2018,GA,26.8,26.8,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Georgia /5 26.8 26.8 30.0 30.0 26.8 26.8 /5 Local sales tax additional
+2018,HI,16.0,16.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax additional
+2018,IA,30.5,30.5,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Iowa 30.5 30.5 32.5 32.5 29.0 29.0
+2018,ID,32.0,33.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Idaho 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 Clean Water Fee
+2018,IL,19.0,20.1,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2018,IN,28.0,28.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Indiana /5 28.0 28.0 26.0 26.0 28.0 28.0 Sales tax additional /3
+2018,KS,24.0,25.03,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Kansas 24.0 1.03 25.03 26.0 1.03 27.03 24.0 1.03 25.03 Environmental & Inspection fees
+2018,KY,24.6,26.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Kentucky 24.6 1.4 26.0 21.6 1.4 23.0 24.6 1.4 26.0 Environmental fee /4 /3
+2018,LA,20.0,20.125,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2018,MA,24.0,24.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2018,MD,33.8,33.8,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Maryland /5 33.8 33.8 34.55 34.55 33.8 33.8 /5
+2018,ME,30.0,30.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Maine 30.0 30.0 31.2 31.2 30.0 30.0
+2018,MI,26.3,26.3,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Michigan 26.3 26.3 26.3 26.3 26.3 26.3 Sales tax additional
+2018,MN,28.5,28.6,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee
+2018,MO,17.0,17.3,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Missouri 17.0 0.3 17.3 17.0 0.3 17.3 17.0 0.3 17.3 Inspection & Load fees
+2018,MS,18.0,18.4,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2018,MT,31.5,31.5,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Montana 31.5 31.5 29.25 29.25 31.5 31.5
+2018,NC,35.1,35.35,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,North Carolina 35.1 0.25 35.35 35.1 0.25 35.35 35.1 0.25 35.35 /5 Inspection tax
+2018,ND,23.0,23.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2018,NE,28.4,29.3,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Nebraska 28.4 0.9 29.3 28.4 0.3 28.7 28.4 0.9 29.3 Petroleum fee /5
+2018,NH,22.2,23.825,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2018,NJ,10.5,37.1,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,New Jersey 10.5 26.6 37.10 13.5 30.7 44.20 10.5 26.6 37.10 Petroleum fee
+2018,NM,17.0,18.875,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2018,NV,23.0,23.805,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2018,NY,8.0,24.9,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,"New York 8.0 16.9 24.9 8.0 15.15 23.15 8.0 16.9 24.9 Petroleum Tax, Sales tax aditional"
+2018,OH,28.0,28.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Ohio 28.0 28.0 28.0 28.0 28.0 28.0
+2018,OK,16.0,17.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Oklahoma 16.0 1.0 17.0 13.0 1.0 14.0 16.0 1.0 17.0 Environmental fee
+2018,OR,34.0,34.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Oregon /1 34.0 34.0 34.0 34.0 34.0 34.0
+2018,PA,57.6,57.6,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Pennsylvania 57.6 57.6 74.1 74.1 57.6 57.6 Oil franchise tax only /5
+2018,RI,33.0,34.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Rhode Island 33.0 1 34.0 33.0 1 34.0 33.0 1 34.0 LUST tax
+2018,SC,16.0,16.75,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,South Carolina /9 16.0 0.75 16.75 16.0 0.75 16.75 16.0 0.75 16.75 Inspection fee & LUST tax
+2018,SD,28.0,30.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,South Dakota /1 28.0 2 30.0 28.0 2 30.0 26.6 2 28.6 Inspection fee (gasohol E10)
+2018,TN,24.0,25.4,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Tennessee /1 /9 24.0 1.4 25.4 21.0 1.4 22.4 24.0 1.4 25.4 Petroleum Tax & Envir. Fee
+2018,TX,20.0,20.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2018,UT,29.4,29.4,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Utah 29.4 29.4 29.4 29.4 29.4 29.4 /4
+2018,VA,16.2,16.2,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Virginia /1 16.2 16.2 20.2 20.2 16.2 16.2 /6
+2018,VT,12.1,30.72,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Vermont /5 12.1 18.62 30.72 28.0 4.0 32.0 12.1 18.62 30.72 Cleanup Fee & Trans. Fee
+2018,WA,49.4,49.4,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Washington 49.4 49.4 49.4 49.4 49.4 49.4 0.5% privilege tax
+2018,WI,30.9,32.9,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2018,WV,20.5,35.7,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,West Virginia 20.5 15.2 35.7 20.5 15.2 35.7 20.5 15.2 35.7 Sales tax added to excise
+2018,WY,23.0,24.0,https://web.archive.org/web/20180405220126/https://www.taxadmin.org/assets/docs/Research/Rates/mf.pdf,Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2019,AK,8.0,8.95,https://www.taxadmin.org (mf_2019.pdf),Alaska 8.0 0.95 8.95 8.0 0.95 8.95 8.0 0.95 8.95 Refining Surcharge
+2019,AL,18.0,18.0,https://www.taxadmin.org (mf_2019.pdf),Alabama /1 18.0 18.0 19.0 19.0 18.0 18.0
+2019,AR,21.5,21.8,https://www.taxadmin.org (mf_2019.pdf),Arkansas 21.5 0.3 21.8 22.5 0.3 22.8 21.5 0.3 21.8 Environmental fee
+2019,AZ,18.0,19.0,https://www.taxadmin.org (mf_2019.pdf),Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /8 LUST Tax
+2019,CA,41.7,47.7,https://www.taxadmin.org (mf_2019.pdf),California 41.7 6.0 47.7 36.0 31.0 67.0 41.7 6.0 47.7 Includes prepaid sales tax /7
+2019,CO,22.0,22.0,https://www.taxadmin.org (mf_2019.pdf),Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2019,CT,25.0,25.0,https://www.taxadmin.org (mf_2019.pdf),Connecticut 25.0 25.0 43.9 43.9 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2019,DC,23.5,23.5,https://www.taxadmin.org (mf_2019.pdf),Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2019,DE,23.0,23.0,https://www.taxadmin.org (mf_2019.pdf),Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2019,FL,18.1,31.425,https://www.taxadmin.org (mf_2019.pdf),Florida /2 18.1 13.925 31.425 19.1 13.8 32.3 18.1 13.925 31.425 Sales tax added to excise /2
+2019,GA,27.5,27.5,https://www.taxadmin.org (mf_2019.pdf),Georgia /5 27.5 27.5 30.8 30.8 27.5 27.5 /5 Local sales tax additional
+2019,HI,16.0,16.0,https://www.taxadmin.org (mf_2019.pdf),Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax additional
+2019,IA,30.5,30.5,https://www.taxadmin.org (mf_2019.pdf),Iowa 30.5 30.5 32.5 32.5 29.0 29.0
+2019,ID,32.0,33.0,https://www.taxadmin.org (mf_2019.pdf),Idaho 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 Clean Water Fee
+2019,IL,19.0,20.1,https://www.taxadmin.org (mf_2019.pdf),"Illinois /1 19.0 1.1 20.1 21.5 1.1 22.6 19.0 1.1 20.1 Sales tax add., env. & LUST fee /3"
+2019,IN,29.0,29.0,https://www.taxadmin.org (mf_2019.pdf),Indiana /5 29.0 29.0 48.0 48.0 29.0 29.0 Sales tax additional
+2019,KS,24.0,25.03,https://www.taxadmin.org (mf_2019.pdf),Kansas 24.0 1.03 25.03 26.0 1.03 27.03 24.0 1.03 25.03 Environmental & Inspection fees
+2019,KY,24.6,26.0,https://www.taxadmin.org (mf_2019.pdf),Kentucky 24.6 1.4 26.0 21.6 1.4 23.0 24.6 1.4 26.0 Environmental fee /4 /3
+2019,LA,20.0,20.125,https://www.taxadmin.org (mf_2019.pdf),Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2019,MA,24.0,24.0,https://www.taxadmin.org (mf_2019.pdf),Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2019,MD,35.3,35.3,https://www.taxadmin.org (mf_2019.pdf),Maryland /5 35.3 35.3 36.05 36.05 35.3 35.3 /5
+2019,ME,30.0,30.0,https://www.taxadmin.org (mf_2019.pdf),Maine 30.0 30.0 31.2 31.2 30.0 30.0
+2019,MI,26.3,26.3,https://www.taxadmin.org (mf_2019.pdf),Michigan 26.3 26.3 26.3 26.3 26.3 26.3 Sales tax additional
+2019,MN,28.5,28.6,https://www.taxadmin.org (mf_2019.pdf),Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee
+2019,MO,17.0,17.4,https://www.taxadmin.org (mf_2019.pdf),Missouri 17.0 0.42 17.4 17.0 0.42 17.4 17.0 0.3 17.3 Inspection & Load fees
+2019,MS,18.0,18.4,https://www.taxadmin.org (mf_2019.pdf),Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2019,MT,31.5,31.5,https://www.taxadmin.org (mf_2019.pdf),Montana 31.5 31.5 29.25 29.25 31.5 31.5
+2019,NC,36.2,36.45,https://www.taxadmin.org (mf_2019.pdf),North Carolina 36.2 0.25 36.45 36.2 0.25 36.45 36.2 0.25 36.45 /5 Inspection tax
+2019,ND,23.0,23.0,https://www.taxadmin.org (mf_2019.pdf),North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2019,NE,29.6,30.5,https://www.taxadmin.org (mf_2019.pdf),Nebraska 29.6 0.9 30.5 29.6 0.3 29.9 29.6 0.9 30.5 Petroleum fee /5
+2019,NH,22.2,23.825,https://www.taxadmin.org (mf_2019.pdf),New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2019,NJ,10.5,41.4,https://www.taxadmin.org (mf_2019.pdf),New Jersey 10.5 30.9 41.4 13.5 35.0 48.5 10.5 30.9 41.40 Petroleum fee
+2019,NM,17.0,18.875,https://www.taxadmin.org (mf_2019.pdf),New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2019,NV,23.0,23.805,https://www.taxadmin.org (mf_2019.pdf),Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2019,NY,8.05,25.75,https://www.taxadmin.org (mf_2019.pdf),"New York 8.05 17.7 25.75 8.0 15.95 23.95 8.05 17.7 25.8 Petroleum Tax, Sales tax aditional"
+2019,OH,28.0,28.0,https://www.taxadmin.org (mf_2019.pdf),Ohio 28.0 28.0 28.0 28.0 28.0 28.0
+2019,OK,19.0,20.0,https://www.taxadmin.org (mf_2019.pdf),Oklahoma 19.0 1.0 20.0 19.0 1.0 20.0 19.0 1.0 20.0 Environmental fee
+2019,OR,34.0,34.0,https://www.taxadmin.org (mf_2019.pdf),Oregon /1 34.0 34.0 34.0 34.0 34.0 34.0
+2019,PA,57.6,57.6,https://www.taxadmin.org (mf_2019.pdf),Pennsylvania 57.6 57.6 74.1 74.1 57.6 57.6 Oil franchise tax only /5
+2019,RI,33.0,34.0,https://www.taxadmin.org (mf_2019.pdf),Rhode Island /9 33.0 1 34.0 33.0 1 34.0 33.0 1 34.0 LUST tax
+2019,SC,20.0,20.75,https://www.taxadmin.org (mf_2019.pdf),South Carolina /9 20.0 0.75 20.75 20.0 0.75 20.75 20.0 0.75 20.75 Inspection fee & LUST tax
+2019,SD,28.0,30.0,https://www.taxadmin.org (mf_2019.pdf),South Dakota /1 28.0 2 30.0 28.0 2 30.0 26.6 2 28.6 Inspection fee (gasohol E10)
+2019,TN,25.0,26.4,https://www.taxadmin.org (mf_2019.pdf),Tennessee /1 /9 25.0 1.4 26.4 24.0 1.4 25.4 25.0 1.4 26.4 Petroleum Tax & Envir. Fee
+2019,TX,20.0,20.0,https://www.taxadmin.org (mf_2019.pdf),Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2019,UT,30.0,30.0,https://www.taxadmin.org (mf_2019.pdf),Utah 30.0 30.0 30.0 30.0 30.0 30.0 /4
+2019,VA,16.2,16.2,https://www.taxadmin.org (mf_2019.pdf),Virginia /1 16.2 16.2 20.2 20.2 16.2 16.2 /6
+2019,VT,12.1,31.19,https://www.taxadmin.org (mf_2019.pdf),Vermont /5 12.1 19.09 31.19 28.0 4.0 32.0 12.1 19.09 31.19 Cleanup Fee & Trans. Fee
+2019,WA,49.4,49.4,https://www.taxadmin.org (mf_2019.pdf),Washington 49.4 49.4 49.4 49.4 49.4 49.4 0.5% privilege tax
+2019,WI,30.9,32.9,https://www.taxadmin.org (mf_2019.pdf),Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2019,WV,20.5,35.7,https://www.taxadmin.org (mf_2019.pdf),West Virginia 20.5 15.2 35.7 20.5 15.2 35.7 20.5 15.2 35.7 Sales tax added to excise
+2019,WY,23.0,24.0,https://www.taxadmin.org (mf_2019.pdf),Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2020,AK,8.0,8.95,https://www.taxadmin.org (mf_2020.pdf),Alaska 8.0 0.95 8.95 8.0 0.95 8.95 8.0 0.95 8.95 Refining Surcharge
+2020,AL,24.0,24.0,https://www.taxadmin.org (mf_2020.pdf),Alabama /1 /9 24.0 24.0 25.0 25.0 24.0 24.0
+2020,AR,21.5,24.8,https://www.taxadmin.org (mf_2020.pdf),"Arkansas 21.5 3.3 24.8 22.5 6.3 28.8 21.5 3.3 24.8 Environmental fee, W. Sales Tax"
+2020,AZ,18.0,19.0,https://www.taxadmin.org (mf_2020.pdf),Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /8 LUST Tax
+2020,CA,47.3,53.3,https://www.taxadmin.org (mf_2020.pdf),California 47.3 6.0 53.3 36.0 32.0 68.0 47.3 6.0 53.3 Includes prepaid sales tax /7
+2020,CO,22.0,22.0,https://www.taxadmin.org (mf_2020.pdf),Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2020,CT,25.0,25.0,https://www.taxadmin.org (mf_2020.pdf),Connecticut 25.0 25.0 46.5 46.5 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2020,DC,23.5,23.5,https://www.taxadmin.org (mf_2020.pdf),Dist. of Columbia 23.5 23.5 23.5 23.5 23.5 23.5
+2020,DE,23.0,23.0,https://www.taxadmin.org (mf_2020.pdf),Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2020,FL,18.3,34.396,https://www.taxadmin.org (mf_2020.pdf),Florida /2 18.3 16.096 34.396 19.3 13.9 33.2 18.3 16.096 34.396 Sales tax added to excise /2
+2020,GA,27.9,27.9,https://www.taxadmin.org (mf_2020.pdf),Georgia /5 27.9 27.9 31.3 31.3 27.9 27.9 /5 Local sales tax additional
+2020,HI,16.0,16.0,https://www.taxadmin.org (mf_2020.pdf),Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax additional
+2020,IA,30.5,30.5,https://www.taxadmin.org (mf_2020.pdf),Iowa 30.5 30.5 32.5 32.5 29.0 29.0
+2020,ID,32.0,33.0,https://www.taxadmin.org (mf_2020.pdf),Idaho 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 Clean Water Fee
+2020,IL,38.0,39.1,https://www.taxadmin.org (mf_2020.pdf),"Illinois /1/5 38.0 1.1 39.1 45.5 1.1 46.6 38.0 1.1 39.1 Sales tax add., env. & LUST fee /3"
+2020,IN,30.0,30.0,https://www.taxadmin.org (mf_2020.pdf),Indiana /5 30.0 30.0 49.0 49.0 30.0 30.0 Sales tax additional
+2020,KS,24.0,24.03,https://www.taxadmin.org (mf_2020.pdf),Kansas 24.0 0.03 24.03 26.0 0.03 26.03 24.0 0.03 24.03 Inspection fees
+2020,KY,24.6,26.0,https://www.taxadmin.org (mf_2020.pdf),Kentucky 24.6 1.4 26.0 21.6 1.4 23.0 24.6 1.4 26.0 Environmental fee /4 /3
+2020,LA,20.0,20.001,https://www.taxadmin.org (mf_2020.pdf),Louisiana 20.0 0.001 20.001 20.0 0.001 20.001 20.0 0.001 20.001 Inspection fee
+2020,MA,24.0,24.0,https://www.taxadmin.org (mf_2020.pdf),Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2020,MD,36.7,36.7,https://www.taxadmin.org (mf_2020.pdf),Maryland /5 36.7 36.7 37.45 37.45 36.7 36.7 /5
+2020,ME,30.0,30.0,https://www.taxadmin.org (mf_2020.pdf),Maine 30.0 30.0 31.2 31.2 30.0 30.0
+2020,MI,26.3,26.3,https://www.taxadmin.org (mf_2020.pdf),Michigan 26.3 26.3 26.3 26.3 26.3 26.3 Sales tax additional
+2020,MN,28.5,28.6,https://www.taxadmin.org (mf_2020.pdf),Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee
+2020,MO,17.0,17.4,https://www.taxadmin.org (mf_2020.pdf),Missouri 17.0 0.42 17.4 17.0 0.42 17.4 17.0 0.3 17.3 Inspection & Load fees
+2020,MS,18.0,18.4,https://www.taxadmin.org (mf_2020.pdf),Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2020,MT,32.0,32.0,https://www.taxadmin.org (mf_2020.pdf),Montana 32.0 32.0 29.45 29.45 32.0 32.0
+2020,NC,36.1,36.35,https://www.taxadmin.org (mf_2020.pdf),North Carolina 36.1 0.25 36.35 36.1 0.25 36.35 36.1 0.25 36.35 /5 Inspection tax
+2020,ND,23.0,23.0,https://www.taxadmin.org (mf_2020.pdf),North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2020,NE,29.3,30.2,https://www.taxadmin.org (mf_2020.pdf),Nebraska 29.3 0.9 30.2 29.3 0.3 29.6 29.3 0.9 30.2 Petroleum fee /5
+2020,NH,22.2,23.825,https://www.taxadmin.org (mf_2020.pdf),New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2020,NJ,10.5,41.4,https://www.taxadmin.org (mf_2020.pdf),New Jersey 10.5 30.9 41.4 13.5 35.0 48.5 10.5 30.9 41.40 Petroleum fee
+2020,NM,17.0,18.875,https://www.taxadmin.org (mf_2020.pdf),New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2020,NV,23.0,23.805,https://www.taxadmin.org (mf_2020.pdf),Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2020,NY,8.05,25.45,https://www.taxadmin.org (mf_2020.pdf),"New York 8.05 17.4 25.45 8.0 15.65 23.65 8.05 17.4 25.5 Petroleum Tax, Sales tax aditional"
+2020,OH,38.5,38.5,https://www.taxadmin.org (mf_2020.pdf),Ohio 38.5 38.5 47.0 47.0 38.5 38.5
+2020,OK,19.0,20.0,https://www.taxadmin.org (mf_2020.pdf),Oklahoma 19.0 1.0 20.0 19.0 1.0 20.0 19.0 1.0 20.0 Environmental fee
+2020,OR,36.0,36.0,https://www.taxadmin.org (mf_2020.pdf),Oregon /1 36.0 36.0 36.0 36.0 36.0 36.0
+2020,PA,57.6,57.6,https://www.taxadmin.org (mf_2020.pdf),Pennsylvania 57.6 57.6 74.1 74.1 57.6 57.6 Oil franchise tax only /5
+2020,RI,34.0,35.0,https://www.taxadmin.org (mf_2020.pdf),Rhode Island /5 34.0 1 35.0 34.0 1 35.0 34.0 1 35.0 LUST tax
+2020,SC,22.0,22.75,https://www.taxadmin.org (mf_2020.pdf),South Carolina /9 22.0 0.75 22.75 22.0 0.75 22.75 22.0 0.75 22.75 Inspection fee & LUST tax
+2020,SD,28.0,30.0,https://www.taxadmin.org (mf_2020.pdf),South Dakota /1 28.0 2 30.0 28.0 2 30.0 26.6 2 28.6 Inspection fee (gasohol E10)
+2020,TN,26.0,27.4,https://www.taxadmin.org (mf_2020.pdf),Tennessee /1 26.0 1.4 27.4 27.0 1.4 28.4 26.0 1.4 27.4 Petroleum Tax & Envir. Fee
+2020,TX,20.0,20.0,https://www.taxadmin.org (mf_2020.pdf),Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2020,UT,31.1,31.1,https://www.taxadmin.org (mf_2020.pdf),Utah 31.1 31.1 31.1 31.1 31.1 31.1 /4
+2020,VA,16.2,16.2,https://www.taxadmin.org (mf_2020.pdf),Virginia /1 16.2 16.2 20.2 20.2 16.2 16.2 /6
+2020,VT,12.1,30.81,https://www.taxadmin.org (mf_2020.pdf),Vermont /5 12.1 18.71 30.81 28.0 4.0 32.0 12.1 18.71 30.81 Cleanup Fee & Trans. Fee
+2020,WA,49.4,49.4,https://www.taxadmin.org (mf_2020.pdf),Washington 49.4 49.4 49.4 49.4 49.4 49.4 0.5% privilege tax
+2020,WI,30.9,32.9,https://www.taxadmin.org (mf_2020.pdf),Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2020,WV,20.5,35.7,https://www.taxadmin.org (mf_2020.pdf),West Virginia 20.5 15.2 35.7 20.5 15.2 35.7 20.5 15.2 35.7 Sales tax added to excise
+2020,WY,23.0,24.0,https://www.taxadmin.org (mf_2020.pdf),Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2021,AK,8.0,8.95,https://www.taxadmin.org (mf_2021.pdf),Alaska 8.0 0.95 8.95 8.0 0.95 8.95 8.0 0.95 8.95 Refining Surcharge
+2021,AL,26.0,26.0,https://www.taxadmin.org (mf_2021.pdf),Alabama /1 /9 26.0 26.0 27.0 27.0 26.0 26.0
+2021,AR,21.5,24.8,https://www.taxadmin.org (mf_2021.pdf),"Arkansas 21.5 3.3 24.8 22.5 6.3 28.8 21.5 3.3 24.8 Environmental fee, W. Sales Tax"
+2021,AZ,18.0,19.0,https://www.taxadmin.org (mf_2021.pdf),Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /8 LUST Tax
+2021,CA,50.5,55.5,https://www.taxadmin.org (mf_2021.pdf),California 50.5 5.0 55.5 38.5 26.0 64.5 50.5 5.0 55.5 Includes prepaid sales tax /7
+2021,CO,22.0,22.0,https://www.taxadmin.org (mf_2021.pdf),Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2021,CT,25.0,25.0,https://www.taxadmin.org (mf_2021.pdf),Connecticut 25.0 25.0 44.6 44.6 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2021,DC,28.8,28.8,https://www.taxadmin.org (mf_2021.pdf),Dist. of Columbia 28.8 28.8 28.8 28.8 28.8 28.8
+2021,DE,23.0,23.0,https://www.taxadmin.org (mf_2021.pdf),Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2021,FL,18.5,32.625,https://www.taxadmin.org (mf_2021.pdf),Florida /2 18.5 14.125 32.625 18.5 15.0 33.5 18.5 14.125 32.625 Sales tax added to excise /2
+2021,GA,28.7,28.7,https://www.taxadmin.org (mf_2021.pdf),Georgia /5 28.7 28.7 32.2 32.2 28.7 28.7 /5 Local sales tax additional
+2021,HI,16.0,16.0,https://www.taxadmin.org (mf_2021.pdf),Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax additional
+2021,IA,30.0,30.0,https://www.taxadmin.org (mf_2021.pdf),Iowa 30.0 30.0 32.5 32.5 29.0 29.0
+2021,ID,32.0,33.0,https://www.taxadmin.org (mf_2021.pdf),Idaho 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 Clean Water Fee
+2021,IL,38.7,39.8,https://www.taxadmin.org (mf_2021.pdf),"Illinois /1/5 38.7 1.1 39.8 46.2 1.1 47.3 38.7 1.1 39.8 Sales tax add., env. & LUST fee /3"
+2021,IN,31.0,31.0,https://www.taxadmin.org (mf_2021.pdf),Indiana /5 31.0 31.0 51.0 51.0 31.0 31.0 Sales tax additional
+2021,KS,24.0,24.03,https://www.taxadmin.org (mf_2021.pdf),Kansas 24.0 0.03 24.03 26.0 0.03 26.03 24.0 0.03 24.03 Inspection fees
+2021,KY,24.6,26.0,https://www.taxadmin.org (mf_2021.pdf),Kentucky 24.6 1.4 26.0 21.6 1.4 23.0 24.6 1.4 26.0 Environmental fee /4 /3
+2021,LA,20.0,20.125,https://www.taxadmin.org (mf_2021.pdf),Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2021,MA,24.0,24.0,https://www.taxadmin.org (mf_2021.pdf),Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2021,MD,36.3,36.3,https://www.taxadmin.org (mf_2021.pdf),Maryland /5 36.3 36.3 37.05 37.05 36.3 36.3 /5
+2021,ME,30.0,30.0,https://www.taxadmin.org (mf_2021.pdf),Maine 30.0 30.0 31.2 31.2 30.0 30.0
+2021,MI,26.3,26.3,https://www.taxadmin.org (mf_2021.pdf),Michigan 26.3 26.3 26.3 26.3 26.3 26.3 Sales tax additional
+2021,MN,28.5,28.6,https://www.taxadmin.org (mf_2021.pdf),Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee
+2021,MO,17.0,17.4,https://www.taxadmin.org (mf_2021.pdf),Missouri 17.0 0.42 17.4 17.0 0.42 17.4 17.0 0.3 17.3 Inspection & Load fees
+2021,MS,18.0,18.4,https://www.taxadmin.org (mf_2021.pdf),Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2021,MT,32.0,32.0,https://www.taxadmin.org (mf_2021.pdf),Montana 32.0 32.0 29.45 29.45 32.0 32.0
+2021,NC,36.1,36.35,https://www.taxadmin.org (mf_2021.pdf),North Carolina 36.1 0.25 36.35 36.1 0.25 36.35 36.1 0.25 36.35 /5 Inspection tax
+2021,ND,23.0,23.0,https://www.taxadmin.org (mf_2021.pdf),North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2021,NE,28.7,29.6,https://www.taxadmin.org (mf_2021.pdf),Nebraska 28.7 0.9 29.6 28.7 0.3 29.0 28.7 0.9 29.6 Petroleum fee /5
+2021,NH,22.2,23.825,https://www.taxadmin.org (mf_2021.pdf),New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2021,NJ,10.5,50.7,https://www.taxadmin.org (mf_2021.pdf),New Jersey 10.5 40.2 50.7 13.5 44.2 57.7 10.5 40.2 50.70 Petroleum fee
+2021,NM,17.0,18.875,https://www.taxadmin.org (mf_2021.pdf),New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2021,NV,24.0,24.805,https://www.taxadmin.org (mf_2021.pdf),Nevada /1 24.0 0.805 24.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2021,NY,8.05,24.65,https://www.taxadmin.org (mf_2021.pdf),"New York 8.05 16.6 24.65 8.0 14.85 22.85 8.05 16.6 24.7 Petroleum Tax, Sales tax aditional"
+2021,OH,38.5,38.5,https://www.taxadmin.org (mf_2021.pdf),Ohio 38.5 38.5 47.0 47.0 38.5 38.5
+2021,OK,19.0,20.0,https://www.taxadmin.org (mf_2021.pdf),Oklahoma 19.0 1.0 20.0 19.0 1.0 20.0 19.0 1.0 20.0 Environmental fee
+2021,OR,36.0,36.0,https://www.taxadmin.org (mf_2021.pdf),Oregon /1 36.0 36.0 36.0 36.0 36.0 36.0
+2021,PA,57.6,57.6,https://www.taxadmin.org (mf_2021.pdf),Pennsylvania 57.6 57.6 74.1 74.1 57.6 57.6 Oil franchise tax only /5
+2021,RI,34.0,35.0,https://www.taxadmin.org (mf_2021.pdf),Rhode Island /5 34.0 1 35.0 34.0 1 35.0 34.0 1 35.0 LUST tax
+2021,SC,24.0,24.75,https://www.taxadmin.org (mf_2021.pdf),South Carolina /9 24.0 0.75 24.75 24.0 0.75 24.75 24.0 0.75 24.75 Inspection fee & LUST tax
+2021,SD,28.0,30.0,https://www.taxadmin.org (mf_2021.pdf),South Dakota /1 28.0 2 30.0 28.0 2 30.0 26.6 2 28.6 Inspection fee (gasohol E10)
+2021,TN,26.0,27.4,https://www.taxadmin.org (mf_2021.pdf),Tennessee /1 26.0 1.4 27.4 27.0 1.4 28.4 26.0 1.4 27.4 Petroleum Tax & Envir. Fee
+2021,TX,20.0,20.0,https://www.taxadmin.org (mf_2021.pdf),Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2021,UT,31.4,31.4,https://www.taxadmin.org (mf_2021.pdf),Utah 31.4 31.4 31.4 31.4 31.4 31.4 /4
+2021,VA,21.2,21.2,https://www.taxadmin.org (mf_2021.pdf),Virginia /1 21.2 21.2 20.2 20.2 21.2 21.2 /6
+2021,VT,12.1,30.46,https://www.taxadmin.org (mf_2021.pdf),Vermont /5 12.1 18.36 30.46 28.0 4.0 32.0 12.1 18.36 30.46 Cleanup Fee & Trans. Fee
+2021,WA,49.4,49.4,https://www.taxadmin.org (mf_2021.pdf),Washington 49.4 49.4 49.4 49.4 49.4 49.4 0.5% privilege tax
+2021,WI,30.9,32.9,https://www.taxadmin.org (mf_2021.pdf),Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2021,WV,20.5,35.7,https://www.taxadmin.org (mf_2021.pdf),West Virginia 20.5 15.2 35.7 20.5 15.2 35.7 20.5 15.2 35.7 Sales tax added to excise
+2021,WY,23.0,24.0,https://www.taxadmin.org (mf_2021.pdf),Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax
+2022,AK,8.0,8.95,https://www.taxadmin.org (mf_2022.pdf),Alaska 8.0 0.95 8.95 8.0 0.95 8.95 8.0 0.95 8.95 Refining Surcharge
+2022,AL,28.0,28.0,https://www.taxadmin.org (mf_2022.pdf),Alabama /1 28.0 28.0 29.0 29.0 28.0 28.0
+2022,AR,21.5,24.8,https://www.taxadmin.org (mf_2022.pdf),"Arkansas 21.5 3.3 24.8 22.5 6.3 28.8 21.5 3.3 24.8 Environmental fee, W. Sales Tax"
+2022,AZ,18.0,19.0,https://www.taxadmin.org (mf_2022.pdf),Arizona 18.0 1.0 19.0 26.0 1.0 27.0 18.0 1.0 19.0 /8 LUST Tax
+2022,CA,51.1,56.6,https://www.taxadmin.org (mf_2022.pdf),California 51.1 5.5 56.6 38.9 27.0 65.9 51.1 5.5 56.6 Includes prepaid sales tax /7
+2022,CO,22.0,22.0,https://www.taxadmin.org (mf_2022.pdf),Colorado 22.0 22.0 20.5 20.5 22.0 22.0
+2022,CT,25.0,25.0,https://www.taxadmin.org (mf_2022.pdf),Connecticut 25.0 25.0 40.1 40.1 25.0 25.0 Plus a 8.1% Petroleum tax (gas)
+2022,DC,33.8,33.8,https://www.taxadmin.org (mf_2022.pdf),Dist. of Columbia 33.8 33.8 33.8 33.8 33.8 33.8
+2022,DE,23.0,23.0,https://www.taxadmin.org (mf_2022.pdf),Delaware 23.0 23.0 22.0 22.0 23.0 23.0 Plus 0.9% GRT
+2022,FL,19.0,33.425,https://www.taxadmin.org (mf_2022.pdf),Florida /2 19.0 14.425 33.425 19.0 15.3 34.3 19.0 14.425 33.425 Sales tax added to excise /2
+2022,GA,29.1,29.1,https://www.taxadmin.org (mf_2022.pdf),Georgia /5 29.1 29.1 32.6 32.6 29.1 29.1 /5 Local sales tax additional
+2022,HI,16.0,16.0,https://www.taxadmin.org (mf_2022.pdf),Hawaii /1 16.0 16.0 16.0 16.0 16.0 16.0 Sales tax additional
+2022,IA,30.0,30.0,https://www.taxadmin.org (mf_2022.pdf),Iowa 30.0 30.0 32.5 32.5 30.0 30.0
+2022,ID,32.0,33.0,https://www.taxadmin.org (mf_2022.pdf),Idaho 32.0 1 33.0 32.0 1 33.0 32.0 1 33.0 Clean Water Fee
+2022,IL,39.2,40.3,https://www.taxadmin.org (mf_2022.pdf),"Illinois /1/5 39.2 1.1 40.3 46.7 1.1 47.8 39.2 1.1 40.3 Sales tax add., env. & LUST fee /3"
+2022,IN,32.0,32.0,https://www.taxadmin.org (mf_2022.pdf),Indiana /5 32.0 32.0 53.0 53.0 32.0 32.0 Sales tax additional
+2022,KS,24.0,24.03,https://www.taxadmin.org (mf_2022.pdf),Kansas 24.0 0.03 24.03 26.0 0.03 26.03 24.0 0.03 24.03 Inspection fees
+2022,KY,24.6,26.0,https://www.taxadmin.org (mf_2022.pdf),Kentucky 24.6 1.4 26.0 21.6 1.4 23.0 24.6 1.4 26.0 Environmental fee /4 /3
+2022,LA,20.0,20.125,https://www.taxadmin.org (mf_2022.pdf),Louisiana 20.0 0.125 20.125 20.0 0.125 20.125 20.0 0.125 20.125 Inspection fee
+2022,MA,24.0,24.0,https://www.taxadmin.org (mf_2022.pdf),Massachusetts 24.0 24.0 24.0 24.0 24.0 24.0
+2022,MD,36.1,36.1,https://www.taxadmin.org (mf_2022.pdf),Maryland /5 36.1 36.1 36.85 36.85 36.1 36.1 /5
+2022,ME,30.0,30.0,https://www.taxadmin.org (mf_2022.pdf),Maine 30.0 30.0 31.2 31.2 30.0 30.0
+2022,MI,27.2,27.2,https://www.taxadmin.org (mf_2022.pdf),Michigan /5 27.2 27.2 27.2 27.2 27.2 27.2 Sales tax additional
+2022,MN,28.5,28.6,https://www.taxadmin.org (mf_2022.pdf),Minnesota 28.5 0.1 28.6 28.5 0.1 28.6 28.5 0.1 28.6 Inspect fee
+2022,MO,19.5,19.9,https://www.taxadmin.org (mf_2022.pdf),Missouri /9 19.5 0.42 19.9 19.5 0.42 19.9 19.5 0.3 19.8 Inspection & Load fees
+2022,MS,18.0,18.4,https://www.taxadmin.org (mf_2022.pdf),Mississippi 18.0 0.4 18.4 18.0 0.4 18.4 18.0 0.4 18.4 Environmental fee
+2022,MT,32.5,32.5,https://www.taxadmin.org (mf_2022.pdf),Montana 32.5 32.5 29.55 29.55 32.5 32.5
+2022,NC,38.5,38.75,https://www.taxadmin.org (mf_2022.pdf),North Carolina 38.5 0.25 38.75 38.5 0.25 38.75 38.5 0.25 38.75 /5 Inspection tax
+2022,ND,23.0,23.0,https://www.taxadmin.org (mf_2022.pdf),North Dakota 23.0 23.0 23.0 23.0 23.0 23.0
+2022,NE,24.8,25.7,https://www.taxadmin.org (mf_2022.pdf),Nebraska 24.8 0.9 25.7 24.8 0.3 25.1 24.8 0.9 25.7 Petroleum fee /5
+2022,NH,22.2,23.825,https://www.taxadmin.org (mf_2022.pdf),New Hampshire 22.2 1.625 23.825 22.2 1.625 23.825 22.2 1.625 23.825 Oil discharge cleanup fee
+2022,NJ,10.5,42.4,https://www.taxadmin.org (mf_2022.pdf),New Jersey 10.5 31.9 42.4 13.5 35.9 49.4 10.5 31.9 42.4 Petroleum fee
+2022,NM,17.0,18.875,https://www.taxadmin.org (mf_2022.pdf),New Mexico 17.0 1.875 18.875 21.0 1.875 22.875 17.0 1.875 18.875 Petroleum loading fee
+2022,NV,23.0,23.805,https://www.taxadmin.org (mf_2022.pdf),Nevada /1 23.0 0.805 23.805 27.0 0.75 27.75 23.0 0.805 23.805 Inspection & cleanup fee
+2022,NY,8.05,25.35,https://www.taxadmin.org (mf_2022.pdf),"New York 8.05 17.3 25.35 8.0 15.55 23.55 8.05 17.3 25.4 Petroleum Tax, Sales tax aditional"
+2022,OH,38.5,38.5,https://www.taxadmin.org (mf_2022.pdf),Ohio 38.5 38.5 47.0 47.0 38.5 38.5
+2022,OK,19.0,19.0,https://www.taxadmin.org (mf_2022.pdf),Oklahoma 19.0 19.0 19.0 19.0 19.0 19.0
+2022,OR,38.0,38.0,https://www.taxadmin.org (mf_2022.pdf),Oregon /1 38.0 38.0 38.0 38.0 38.0 38.0
+2022,PA,57.6,57.6,https://www.taxadmin.org (mf_2022.pdf),Pennsylvania 57.6 57.6 74.1 74.1 57.6 57.6 Oil franchise tax only /5
+2022,RI,34.0,35.0,https://www.taxadmin.org (mf_2022.pdf),Rhode Island /5 34.0 1 35.0 34.0 1 35.0 34.0 1 35.0 LUST tax
+2022,SC,26.0,26.75,https://www.taxadmin.org (mf_2022.pdf),South Carolina /9 26.0 0.75 26.75 26.0 0.75 26.75 26.0 0.75 26.75 Inspection fee & LUST tax
+2022,SD,28.0,30.0,https://www.taxadmin.org (mf_2022.pdf),South Dakota /1 28.0 2 30.0 28.0 2 30.0 14.0 2 16.0 Inspection fee (gasohol E10)
+2022,TN,26.0,27.4,https://www.taxadmin.org (mf_2022.pdf),Tennessee /1 26.0 1.4 27.4 27.0 1.4 28.4 26.0 1.4 27.4 Petroleum Tax & Envir. Fee
+2022,TX,20.0,20.0,https://www.taxadmin.org (mf_2022.pdf),Texas 20.0 20.0 20.0 20.0 20.0 20.0
+2022,UT,31.9,31.9,https://www.taxadmin.org (mf_2022.pdf),Utah 31.9 31.9 31.9 31.9 31.9 31.9 /4
+2022,VA,26.2,26.2,https://www.taxadmin.org (mf_2022.pdf),Virginia /1 26.2 26.2 27.0 27.0 26.2 26.2 /6
+2022,VT,12.1,32.14,https://www.taxadmin.org (mf_2022.pdf),Vermont /5 12.1 20.04 32.14 28.0 5.0 33.0 12.1 20.04 32.14 Cleanup Fee & Trans. Fee
+2022,WA,49.4,49.4,https://www.taxadmin.org (mf_2022.pdf),Washington 49.4 49.4 49.4 49.4 49.4 49.4 0.5% privilege tax
+2022,WI,30.9,32.9,https://www.taxadmin.org (mf_2022.pdf),Wisconsin 30.9 2.0 32.9 30.9 2.0 32.9 30.9 2.0 32.9 Petroleum Insp. Fee
+2022,WV,20.5,35.7,https://www.taxadmin.org (mf_2022.pdf),West Virginia 20.5 15.2 35.7 20.5 15.2 35.7 20.5 15.2 35.7 Sales tax added to excise
+2022,WY,23.0,24.0,https://www.taxadmin.org (mf_2022.pdf),Wyoming 23.0 1 24.0 23.0 1 24.0 23.0 1 24.0 License tax

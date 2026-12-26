@@ -1,0 +1,194 @@
+Warning messages:
+1: `position_dodge()` requires non-overlapping x intervals. 
+2: `position_dodge()` requires non-overlapping x intervals. 
+3: `position_dodge()` requires non-overlapping x intervals. 
+4: `position_dodge()` requires non-overlapping x intervals. 
+5: `position_dodge()` requires non-overlapping x intervals. 
+6: `position_dodge()` requires non-overlapping x intervals. 
+Warning messages:
+1: `position_dodge()` requires non-overlapping x intervals. 
+2: `position_dodge()` requires non-overlapping x intervals. 
+3: `position_dodge()` requires non-overlapping x intervals. 
+4: `position_dodge()` requires non-overlapping x intervals. 
+5: `position_dodge()` requires non-overlapping x intervals. 
+6: `position_dodge()` requires non-overlapping x intervals. 
+Warning messages:
+1: `position_dodge()` requires non-overlapping x intervals. 
+2: `position_dodge()` requires non-overlapping x intervals. 
+3: `position_dodge()` requires non-overlapping x intervals. 
+4: `position_dodge()` requires non-overlapping x intervals. 
+5: `position_dodge()` requires non-overlapping x intervals. 
+6: `position_dodge()` requires non-overlapping x intervals. 
+Warning messages:
+1: `position_dodge()` requires non-overlapping x intervals. 
+2: `position_dodge()` requires non-overlapping x intervals. 
+3: `position_dodge()` requires non-overlapping x intervals. 
+4: `position_dodge()` requires non-overlapping x intervals. 
+5: `position_dodge()` requires non-overlapping x intervals. 
+6: `position_dodge()` requires non-overlapping x intervals. 
+                                                  quantity bw_data_2020
+1           Fig 1: average change in index since 2000 (SD)        1.762
+2           Fig 1: states with a higher index than in 2000       51.000
+3                          Fig 3a: r, RPS target and index        0.853
+4                        Fig 3b: r, policy count and index        0.960
+5          Fig 4a: r, lagged index and log electricity CO2       -0.626
+6 Fig 4b: r, change in index and change in electricity CO2       -0.161
+  corrected_2020 extended
+1          1.709    1.659
+2         51.000   51.000
+3          0.858    0.898
+4          0.961    0.963
+5         -0.640   -0.680
+6         -0.194   -0.202
+                                    label                            series
+1              Electricity CO2 per capita               B&W data, 2000-2020
+2              Electricity CO2 per capita         Corrected data, 2000-2020
+3              Electricity CO2 per capita Corrected and extended, 2000-2025
+4                    Total CO2 per capita               B&W data, 2000-2020
+5                    Total CO2 per capita         Corrected data, 2000-2020
+6                    Total CO2 per capita Corrected and extended, 2000-2025
+7                 Total energy production               B&W data, 2000-2020
+8                 Total energy production         Corrected data, 2000-2020
+9                 Total energy production Corrected and extended, 2000-2025
+10           Total electricity generation               B&W data, 2000-2020
+11           Total electricity generation         Corrected data, 2000-2020
+12           Total electricity generation Corrected and extended, 2000-2025
+13               Total energy consumption               B&W data, 2000-2020
+14               Total energy consumption         Corrected data, 2000-2020
+15               Total energy consumption Corrected and extended, 2000-2025
+16               Retail electricity sales               B&W data, 2000-2020
+17               Retail electricity sales         Corrected data, 2000-2020
+18               Retail electricity sales Corrected and extended, 2000-2025
+19                      Electricity price               B&W data, 2000-2020
+20                      Electricity price         Corrected data, 2000-2020
+21                      Electricity price Corrected and extended, 2000-2025
+22                         GDP per capita               B&W data, 2000-2020
+23                         GDP per capita         Corrected data, 2000-2020
+24                         GDP per capita Corrected and extended, 2000-2025
+25                       Wages per worker               B&W data, 2000-2020
+26                       Wages per worker         Corrected data, 2000-2020
+27                       Wages per worker Corrected and extended, 2000-2025
+28                        Jobs per capita               B&W data, 2000-2020
+29                        Jobs per capita         Corrected data, 2000-2020
+30                        Jobs per capita Corrected and extended, 2000-2025
+31           Coal, electricity generation               B&W data, 2000-2020
+32           Coal, electricity generation         Corrected data, 2000-2020
+33           Coal, electricity generation Corrected and extended, 2000-2025
+34            Gas, electricity generation               B&W data, 2000-2020
+35            Gas, electricity generation         Corrected data, 2000-2020
+36            Gas, electricity generation Corrected and extended, 2000-2025
+37           Wind, electricity generation               B&W data, 2000-2020
+38           Wind, electricity generation         Corrected data, 2000-2020
+39           Wind, electricity generation Corrected and extended, 2000-2025
+40          Solar, electricity generation               B&W data, 2000-2020
+41          Solar, electricity generation         Corrected data, 2000-2020
+42          Solar, electricity generation Corrected and extended, 2000-2025
+43          Hydro, electricity generation               B&W data, 2000-2020
+44          Hydro, electricity generation         Corrected data, 2000-2020
+45          Hydro, electricity generation Corrected and extended, 2000-2025
+46 All renewables, electricity generation               B&W data, 2000-2020
+47 All renewables, electricity generation         Corrected data, 2000-2020
+48 All renewables, electricity generation Corrected and extended, 2000-2025
+49                Coal, energy production               B&W data, 2000-2020
+50                Coal, energy production         Corrected data, 2000-2020
+51                Coal, energy production Corrected and extended, 2000-2025
+52                 Gas, energy production               B&W data, 2000-2020
+53                 Gas, energy production         Corrected data, 2000-2020
+54                 Gas, energy production Corrected and extended, 2000-2025
+55          Renewables, energy production               B&W data, 2000-2020
+56          Renewables, energy production         Corrected data, 2000-2020
+57          Renewables, energy production Corrected and extended, 2000-2025
+58              Coal, end-use consumption               B&W data, 2000-2020
+59              Coal, end-use consumption         Corrected data, 2000-2020
+60              Coal, end-use consumption Corrected and extended, 2000-2025
+61               Gas, end-use consumption               B&W data, 2000-2020
+62               Gas, end-use consumption         Corrected data, 2000-2020
+63               Gas, end-use consumption Corrected and extended, 2000-2025
+64             Solar, end-use consumption               B&W data, 2000-2020
+65             Solar, end-use consumption         Corrected data, 2000-2020
+66             Solar, end-use consumption Corrected and extended, 2000-2025
+67              Wind, end-use consumption               B&W data, 2000-2020
+68              Wind, end-use consumption         Corrected data, 2000-2020
+69              Wind, end-use consumption Corrected and extended, 2000-2025
+70        Fossil fuels, total consumption               B&W data, 2000-2020
+71        Fossil fuels, total consumption         Corrected data, 2000-2020
+72        Fossil fuels, total consumption Corrected and extended, 2000-2025
+73          Renewables, total consumption               B&W data, 2000-2020
+74          Renewables, total consumption         Corrected data, 2000-2020
+75          Renewables, total consumption Corrected and extended, 2000-2025
+      est    se      t     p nobs last_year
+1  -5.059 2.462 -2.055 0.040 1071      2020
+2  -5.837 2.800 -2.084 0.037 1071      2020
+3  -5.638 3.211 -1.756 0.079 1326      2025
+4  -1.857 0.945 -1.965 0.049 1071      2020
+5  -1.937 0.985 -1.965 0.049 1071      2020
+6  -2.040 1.117 -1.826 0.068 1275      2024
+7  -6.657 4.733 -1.406 0.160 1071      2020
+8  -6.922 5.407 -1.280 0.200 1071      2020
+9  -4.325 6.974 -0.620 0.535 1275      2024
+10 -4.040 2.039 -1.982 0.048 1071      2020
+11 -4.097 2.094 -1.957 0.050 1071      2020
+12 -2.459 2.624 -0.937 0.349 1326      2025
+13 -2.821 1.281 -2.201 0.028 1071      2020
+14 -3.294 1.318 -2.499 0.012 1071      2020
+15 -4.432 1.436 -3.086 0.002 1275      2024
+16 -3.303 1.410 -2.343 0.019 1071      2020
+17 -3.361 1.595 -2.107 0.035 1071      2020
+18 -4.075 1.949 -2.091 0.037 1275      2024
+19  0.724 1.261  0.574 0.566 1020      2020
+20  0.642 1.169  0.549 0.583 1071      2020
+21  1.430 1.297  1.103 0.270 1326      2025
+22 -1.771 1.244 -1.423 0.155 1071      2020
+23 -1.392 1.411 -0.987 0.324 1071      2020
+24 -0.924 1.437 -0.643 0.520 1326      2025
+25 -0.894 0.810 -1.105 0.269 1071      2020
+26 -0.782 0.929 -0.842 0.400 1071      2020
+27 -0.431 0.915 -0.470 0.638 1326      2025
+28 -0.518 0.355 -1.461 0.144 1071      2020
+29 -0.644 0.372 -1.734 0.083 1071      2020
+30 -0.585 0.449 -1.303 0.193 1326      2025
+31  0.194 0.959  0.203 0.840 1071      2020
+32  0.509 1.134  0.449 0.654 1071      2020
+33  0.988 1.555  0.636 0.525 1326      2025
+34 -0.259 1.149 -0.226 0.821 1071      2020
+35  0.191 1.326  0.144 0.886 1071      2020
+36  0.128 1.516  0.084 0.933 1326      2025
+37 -0.603 0.593 -1.017 0.309 1071      2020
+38 -0.757 0.649 -1.167 0.243 1071      2020
+39 -1.111 0.901 -1.232 0.218 1326      2025
+40  0.221 0.133  1.665 0.096 1071      2020
+41  0.286 0.186  1.537 0.124 1071      2020
+42  0.981 0.448  2.189 0.029 1326      2025
+43  0.198 0.461  0.429 0.668 1071      2020
+44  0.402 0.561  0.716 0.474 1071      2020
+45  0.551 0.738  0.747 0.455 1326      2025
+46  0.162 0.913  0.177 0.859 1071      2020
+47  0.827 1.219  0.678 0.497 1071      2020
+48  1.462 1.596  0.916 0.360 1326      2025
+49  1.118 1.523  0.735 0.463 1071      2020
+50  1.542 1.717  0.898 0.369 1071      2020
+51  2.150 1.898  1.133 0.257 1275      2024
+52 -1.379 1.304 -1.058 0.290 1071      2020
+53 -1.498 1.389 -1.078 0.281 1071      2020
+54 -2.480 1.679 -1.477 0.140 1275      2024
+55  0.815 0.765  1.065 0.287 1071      2020
+56  0.963 0.914  1.054 0.292 1071      2020
+57  1.200 1.036  1.158 0.247 1275      2024
+58  0.319 0.221  1.443 0.149 1071      2020
+59  0.355 0.234  1.517 0.129 1071      2020
+60  0.493 0.267  1.848 0.065 1275      2024
+61 -0.363 0.221 -1.645 0.100 1071      2020
+62 -0.388 0.243 -1.601 0.109 1071      2020
+63 -0.749 0.280 -2.673 0.008 1275      2024
+64  0.049 0.030  1.648 0.099 1071      2020
+65  0.021 0.014  1.466 0.143 1071      2020
+66  0.063 0.029  2.164 0.030 1275      2024
+67 -0.003 0.004 -0.596 0.551 1071      2020
+68  0.000 0.000  1.770 0.077 1071      2020
+69  0.000 0.000  1.432 0.152 1275      2024
+70  1.417 1.089  1.301 0.193 1071      2020
+71  1.533 1.063  1.442 0.149 1071      2020
+72  2.290 1.277  1.793 0.073 1275      2024
+73 -0.516 0.345 -1.493 0.135 1071      2020
+74 -0.301 0.251 -1.202 0.229 1071      2020
+75 -0.153 0.290 -0.529 0.597 1275      2024
