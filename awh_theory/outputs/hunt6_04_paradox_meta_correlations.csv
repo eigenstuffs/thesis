@@ -1,0 +1,12 @@
+x,y,k,r_pearson,p_pearson,rho_spearman,p_spearman
+pol_polarization,co2_tot_reduction,19,0.001,0.9967,-0.026,0.9148
+pol_polarization,co2_elec_reduction,19,0.33,0.1671,0.423,0.0713
+pol_polarization,co2_trans_reduction,19,0.124,0.6136,0.332,0.1655
+pol_polarization,b_pres_l1,19,0.615,0.005,0.612,0.0054
+pol_polarization,b_resind_l1,19,0.31,0.1964,0.349,0.1427
+irt_loading,co2_tot_reduction,19,0.174,0.4761,0.081,0.7426
+irt_loading,co2_elec_reduction,19,0.442,0.0579,0.5,0.0293
+irt_loading,b_pres_l1,19,0.555,0.0137,0.577,0.0098
+irt_loading,b_resind_l1,19,0.312,0.1934,0.309,0.1982
+max_ideo_ad26,co2_tot_reduction,19,0.033,0.8943,0.153,0.5305
+max_ideo_ad26,b_pres_l1,19,-0.433,0.0642,-0.535,0.0182

@@ -1,0 +1,14 @@
+dataset,col,type,n_non_na,pct_non_na,n_unique,min_yr,max_yr
+lbnl_rps_ces_panel,abb,character,1479,100,51,1998,2026
+lbnl_rps_ces_panel,year,numeric,1479,100,29,1998,2026
+lbnl_rps_ces_panel,lbnl_statewide_sales_gwh,numeric,1479,100,1479,1998,2026
+lbnl_rps_ces_panel,lbnl_rps_applicable_sales_gwh,numeric,1479,100,650,1998,2026
+lbnl_rps_ces_panel,lbnl_rps_target_pct,numeric,1377,93.1,325,2000,2026
+lbnl_rps_ces_panel,lbnl_ces_target_pct,numeric,1377,93.1,16,2000,2026
+lbnl_rps_ces_panel,lbnl_rps_demand_gwh,numeric,1377,93.1,578,2000,2026
+lbnl_rps_ces_panel,lbnl_ces_incremental_demand_gwh,numeric,1377,93.1,11,2000,2026
+lbnl_rps_ces_panel,lbnl_rps_achievement_pct,numeric,549,37.1,311,1999,2025
+lbnl_rps_ces_panel,lbnl_rps_cost_pct_bill,numeric,393,26.6,390,2007,2025
+lbnl_rps_ces_panel,lbnl_rps_applicable_share,numeric,1479,100,536,1998,2026
+lbnl_rps_ces_panel,lbnl_rps_effective_target_pct,numeric,1377,93.1,616,2000,2026
+lbnl_rps_ces_panel,lbnl_rps_plus_ces_effective_pct,numeric,1377,93.1,616,2000,2026

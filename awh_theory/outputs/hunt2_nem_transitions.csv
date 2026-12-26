@@ -1,0 +1,36 @@
+abb,ever_retail_nem,first_retail_yr,ever_shifted,first_shift_yr,left_retail_yr,regime_2015,regime_2020,regime_2026,transitions,ever_dereg,pre21_dereg,decoupl_2015,decoupl_2020,decoupl_2026,ever_decoupl,pre21_ideo,solar_res_2024,solar_dist_2024,p_res_2024
+HI,1,2004,1,2015,2015,net_billing_dg_tariff,net_billing_dg_tariff,net_billing_dg_tariff,2004:none->retail_nem; 2015:retail_nem->net_billing_dg_tariff,0,0,3,3,3,3,-0.8671666666666668,61.75527799270476,24.121787526600098,42.86
+VT,1,1998,1,2017,2017,retail_nem,net_billing_dg_tariff,net_billing_dg_tariff,2017:retail_nem->net_billing_dg_tariff,0,0,3,3,3,3,-0.79,7.924825864108293,4.993020508965961,21.9
+ME,1,1998,1,2018,2018,retail_nem,retail_nem,retail_nem,2018:retail_nem->net_billing_dg_tariff; 2019:net_billing_dg_tariff->retail_nem,1,1,3,3,3,3,-0.6496666666666667,4.012198038746711,9.328647475321722,24.29
+UT,1,2002,1,2018,2018,retail_nem,net_billing_dg_tariff,net_billing_dg_tariff,2002:none->retail_nem; 2018:retail_nem->net_billing_dg_tariff,0,0,0,1,1,1,0.7558333333333334,7.142857142857143,2.9377471357599108,12.22
+KY,1,2005,1,2021,2021,retail_nem,retail_nem,net_billing_dg_tariff,2005:none->retail_nem; 2021:retail_nem->net_billing_dg_tariff,0,0,2,2,2,2,0.793,0.5325603343669948,0.24618608516856855,12.79
+SC,1,2014,0,NA,2021,retail_nem,retail_nem,tou_retail_nem,2014:none->retail_nem; 2021:retail_nem->tou_retail_nem,0,0,2,2,2,2,0.6546666666666667,1.4859108633592393,0.7770284421731664,14.23
+IN,1,2004,1,2022,2022,retail_nem,retail_nem,net_billing_dg_tariff,2004:none->retail_nem; 2022:retail_nem->net_billing_dg_tariff,0,0,2,2,2,2,0.8725,0.6110214433940512,0.43569831362598477,14.77
+CA,1,1998,1,2023,2023,retail_nem,retail_nem,net_billing_dg_tariff,2023:retail_nem->net_billing_dg_tariff,0,0,3,3,3,3,-1.2523333333333333,31.760332102061298,15.251071402586156,31.97
+NC,1,2005,0,NA,2023,retail_nem,retail_nem,tou_retail_nem,2005:none->retail_nem; 2023:retail_nem->tou_retail_nem,0,0,2,2,3,3,0.7703333333333333,1.2265395824828882,0.7935896283166138,14.13
+AR,1,2001,1,2024,2024,retail_nem,retail_nem,net_billing_dg_tariff,2001:none->retail_nem; 2024:retail_nem->net_billing_dg_tariff,0,0,2,2,2,2,1.0296666666666667,1.5000709812767166,1.1054656524420687,12.32
+OR,1,1999,1,2024,2024,retail_nem,retail_nem,mixed_nem_netbilling,1999:none->retail_nem; 2024:retail_nem->mixed_nem_netbilling,1,1,3,3,0,3,-0.87716666666666665,4.281817103546436,1.707991415845328,14.7
+IL,1,2007,1,2025,2025,retail_nem,retail_nem,net_billing_dg_tariff,2007:none->retail_nem; 2025:retail_nem->net_billing_dg_tariff,1,1,0,3,3,3,-0.4048333333333333,3.073886990217668,1.5759948962756012,15.87
+WV,1,2006,1,2025,2025,retail_nem,retail_nem,net_billing_dg_tariff,2006:none->retail_nem; 2025:retail_nem->net_billing_dg_tariff,0,0,0,0,1,1,0.7110000000000001,0.5601164163532029,0.23097970932091966,15.07
+GA,0,NA,1,2001,NA,net_billing_dg_tariff,net_billing_dg_tariff,net_billing_dg_tariff,2001:none->net_billing_dg_tariff,0,0,1,1,1,1,0.8019999999999999,0.5000968081639977,0.44371588115995264,14.08
+MS,0,NA,1,2015,NA,net_billing_dg_tariff,net_billing_dg_tariff,net_billing_dg_tariff,2015:none->net_billing_dg_tariff,0,0,2,2,2,2,0.7121666666666667,0.12925598991172763,0.07043440570217685,13.39
+AK,1,2010,0,NA,NA,retail_nem,retail_nem,retail_nem,2010:none->retail_nem,0,0,0,0,0,0,0.3745,0.721868365180467,0.3538364596965731,24.82
+FL,1,2008,0,NA,NA,retail_nem,retail_nem,retail_nem,2008:none->retail_nem,0,0,0,0,0,0,0.4428333333333333,8.740132296593458,4.908282072551718,14.14
+IA,1,1998,0,NA,NA,retail_nem,retail_nem,retail_nem,:->,0,0,0,0,0,0,0.6178333333333333,1.577945227677848,0.8899654791567737,13.4
+ID,0,NA,0,NA,NA,utility_only_voluntary,utility_only_voluntary,utility_only_mixed,2001:none->utility_only_voluntary; 2024:utility_only_voluntary->utility_only_mixed,0,0,3,3,3,3,0.8776666666666667,2.411470132347681,1.083658430862592,11.52
+KS,1,2009,0,NA,NA,retail_nem,retail_nem,retail_nem,2009:none->retail_nem,0,0,2,2,2,2,0.3546666666666667,0.878827665071365,0.4233766418276232,14.15
+MA,1,2008,0,NA,NA,retail_nem,retail_nem,retail_nem,2008:none->retail_nem,1,1,3,3,3,3,-1.0913333333333335,8.886608517188302,8.415571476016511,29.35
+MD,1,1998,0,NA,NA,retail_nem,retail_nem,retail_nem,:->,1,1,3,3,3,3,-0.9758333333333333,4.302828154996193,2.5837753014321754,17.86
+MT,1,1999,0,NA,NA,retail_nem,retail_nem,retail_nem,1999:none->retail_nem,1,0,2,0,0,2,0.6991666666666666,1.5939122834078874,0.7304904452602843,12.66
+ND,1,1998,0,NA,NA,retail_nem,retail_nem,retail_nem,:->,0,0,0,0,0,0,0.6906666666666667,0.05968367651447329,0.01476755862720775,11.51
+NE,1,2009,0,NA,NA,retail_nem,retail_nem,retail_nem,2009:none->retail_nem,0,0,0,0,0,0,0.5786666666666667,0.47667400011282224,0.18655473382637083,11.53
+NJ,1,1999,0,NA,NA,retail_nem,retail_nem,retail_nem,1999:none->retail_nem,1,1,0,3,3,3,-0.9868333333333333,7.712807959570436,5.501237599097609,19.34
+NM,1,2008,0,NA,NA,retail_nem,retail_nem,retail_nem,2008:none->retail_nem,0,0,1,1,1,1,-0.839,9.56122856003191,2.836385446595273,14.2
+OH,1,1999,0,NA,NA,retail_nem,retail_nem,retail_nem,1999:none->retail_nem,1,1,3,3,3,3,0.699,0.6128559311084771,0.38878825436171227,15.99
+OK,1,1998,0,NA,NA,retail_nem,retail_nem,retail_nem,:->,0,0,2,2,2,2,1.0861666666666667,0.8396781033153431,0.3289286440333401,12.24
+PA,1,2004,0,NA,NA,retail_nem,retail_nem,retail_nem,2004:none->retail_nem,1,1,0,0,0,0,0.36266666666666664,1.6060223136657703,0.8472095075504532,17.77
+RI,1,2006,0,NA,NA,retail_nem,retail_nem,retail_nem,2006:none->retail_nem,1,1,3,3,3,3,-0.5128333333333334,7.375659382064808,3.9609439854528206,28.65
+VA,1,1999,0,NA,NA,retail_nem,retail_nem,retail_nem,1999:none->retail_nem,1,1,0,0,0,0,0.025000000000000022,2.067054657508529,0.8704716895006253,14.41
+WA,1,1998,0,NA,NA,retail_nem,retail_nem,retail_nem,:->,0,0,3,3,3,3,-0.884,1.507644447816685,0.7455613207086252,11.9
+WI,1,1998,0,NA,NA,retail_nem,retail_nem,retail_nem,:->,0,0,1,1,1,3,0.6568333333333333,1.172790202342918,0.654049182438522,17.18
+WY,1,2001,0,NA,NA,retail_nem,retail_nem,retail_nem,2001:none->retail_nem,0,0,0,0,0,2,0.43083333333333335,0.9775846746321715,0.19236007081574288,12.47

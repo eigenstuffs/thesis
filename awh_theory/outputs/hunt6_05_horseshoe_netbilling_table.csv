@@ -1,0 +1,4 @@
+ideo_bin,n,states,nb_rate_pct,nb_states,mean_solar_dist_19_nb,gas_pre_pct,ces100_pct
+1_DeepBlue (<-0.4),12,"CA,HI,IL,MA,MD,ME,NJ,NM,OR,RI,VT,WA",41.7,"CA,HI,IL,OR,VT",6.26,8.3,75
+2_Purple (-0.4 to +0.4),4,"AK,KS,PA,VA",0,,NA,25,25
+3_DeepRed (>+0.4),19,"AR,FL,GA,IA,ID,IN,KY,MS,MT,NC,ND,NE,OH,OK,SC,UT,WI,WV,WY",36.8,"AR,GA,IN,KY,MS,UT,WV",0.33,89.5,5.3

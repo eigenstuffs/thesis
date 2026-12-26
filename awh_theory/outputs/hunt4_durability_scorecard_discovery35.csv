@@ -1,0 +1,24 @@
+policy_id,label,venue,cost_incidence,sector,ever_states,at_risk_yrs,n_retrench,states_retrench,pct_states_retrench,rate_per_100_yrs
+P14_ACC2_ZEV,ACC2 ZEV Mandate (2025-26 Pause),Executive_Admin,Salient_Voter,Transport,9,26,6,6,66.7,23.08
+P04_GHG_Target_Exec,GHG Target (Executive/Non-Stat),Executive_Admin,Voluntary_Plan,Cross,9,51,3,3,33.3,5.88
+P02_GHG_Cap,GHG Cap-and-Trade (RGGI/WCI),Mixed_ExecStat,Buried_Utility,Power,10,122,2,2,20,1.64
+P09_NetMeter_Retail,Retail Net Metering (vs Net Billing),PUC_Admin,Salient_Voter,Power,32,701,11,11,34.4,1.57
+P13_CA_Cars_Sec177,CA Clean Cars (Sec 177),Executive_Admin,Salient_Voter,Transport,13,227,3,3,23.1,1.32
+P06_Elec_Decoup,Electric Utility Decoupling,PUC_Admin,Buried_Utility,Power,28,464,6,5,17.9,1.29
+P11_Solar_TaxCred,Solar Tax Credit,Fiscal_Sunset,Subsidy_OptIn,Power,30,663,6,6,20,0.9
+P05_EERS_Binding,Binding EERS,Statutory,Buried_Utility,Power,20,339,3,3,15,0.88
+P07_Gas_Decoup,Gas Utility Decoupling,PUC_Admin,Buried_Utility,Buildings,26,462,4,3,11.5,0.87
+P03_GHG_PowerStd,GHG Power Plant Standards,Statutory,Buried_Utility,Power,8,125,1,1,12.5,0.8
+P22_GHG_Registry,GHG Reporting/Registry,Mixed_ExecStat,Voluntary_Plan,Cross,29,518,4,4,13.8,0.77
+P01_RPS_Binding,Binding RPS/CES,Statutory,Buried_Utility,Power,21,416,3,3,14.3,0.72
+P20_PBF,Public Benefit Funds,Statutory,Buried_Utility,Power,16,380,1,1,6.2,0.26
+P19_CAP_StateInit,Climate Action Plan (State-Init),Executive_Admin,Voluntary_Plan,Cross,23,441,1,1,4.3,0.23
+P17_Complete_St,Complete Streets,Mixed_ExecStat,Subsidy_OptIn,Transport,25,477,1,1,4,0.21
+P18_Pub_Bldg_Std,Public Building Standards,Statutory,Subsidy_OptIn,Buildings,33,571,1,1,3,0.18
+P04b_GHG_Target_Stat,GHG Target (Statutory),Statutory,Buried_Utility,Cross,11,192,0,0,0,0
+P08_Comm_Solar,Community Solar,Statutory,Subsidy_OptIn,Power,16,176,0,0,0,0
+P10_PACE,PACE Financing,Statutory,Subsidy_OptIn,Buildings,28,375,0,0,0,0
+P12_MGPO,Mandatory Green Power Option,Statutory,Subsidy_OptIn,Power,21,293,0,0,0,0
+P15_Gas_Preempt,Gas-Ban Preemption,Statutory,Preemption,Buildings,19,81,0,0,0,0
+P21_FGD,Fuel Generation Disclosure,Statutory,Subsidy_OptIn,Power,15,396,0,0,0,0
+P23_State_NEPA,State NEPA,Statutory,Buried_Utility,Cross,12,336,0,0,0,0

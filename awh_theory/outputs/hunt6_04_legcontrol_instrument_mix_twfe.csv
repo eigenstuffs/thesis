@@ -1,0 +1,14 @@
+dv,n,b_Split_vs_Dem,p_Split,b_Rep_vs_Dem,p_Rep
+D1_Hidden,763,-0.132,0.2563,-0.374,0.0015
+D4_Subsidy,763,-0.002,0.9861,-0.058,0.6095
+D3a_PureSymb,763,0.152,0.3811,0.155,0.3819
+D5_VisCapCar,763,-0.22,0.1417,-0.399,0.0033
+D6_VisTax,763,-0.124,0.0932,-0.141,0.2442
+Mix_Hidden_minus_Cap,763,0.087,0.367,0.025,0.7762
+Mix_Sub_minus_Cap,763,0.218,0.1186,0.34,0.0359
+Mix_Symb_minus_Bind,763,0.514,0.0348,0.674,0.0019
+environment_ghg_cap_audited,763,0.003,0.9637,-0.062,0.2893
+ca_car_std_clean,763,-0.151,0.0771,-0.223,0.0074
+x_rps_binding_audited,763,-1.124,0.2602,-3.431,0.0051
+rps_exempt_load_share,254,0.038,0.5443,-0.058,0.3732
+rps_headline_minus_eff,696,0.075,0.8629,-0.125,0.7767

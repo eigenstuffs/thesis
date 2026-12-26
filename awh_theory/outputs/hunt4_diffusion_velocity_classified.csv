@@ -1,0 +1,20 @@
+policy,n_1998,n_ever,n_post98,first_post98_yr,median_post98_yr,t_1st_to_50pct_yrs,iqr_yrs_25_75,peak_1yr_n,peak_1yr_yr,pct_in_peak1,peak_2yr_n,peak_2yr_start,pct_in_peak2,ideo_diff_adopt_vs_non,auc_pre21_ideo,diff_class
+Gas Preemption (Audited),0,19,19,2020,2021,1,2,12,2021,63.2,13,2020,68.4,1.109,0.938,1_Preemptive_ModelBill
+RPS Binding (>=2),4,21,17,1999,2006,7,4,4,2004,23.5,5,2004,29.4,-0.971,0.881,3_ProClimate_Bespoke_Regulatory
+RPS 100% Clean/CES (==3),0,11,11,2015,2021,6,3,3,2021,27.3,4,2020,36.4,-1.036,0.83,3_ProClimate_Bespoke_Regulatory
+GHG Cap-and-Trade (Enactment),0,10,10,2006,2007,1,10,4,2006,40,7,2006,70,-1.313,0.96,2_ProClimate_Modular_Template
+GHG Power Plant Standards,1,8,7,2001,2007,6,15,1,2001,14.3,2,2006,28.6,-1.094,0.88,3_ProClimate_Bespoke_Regulatory
+EERS Binding (==2),0,20,20,2000,2008,8,3,5,2008,25,8,2007,40,-0.919,0.81,3_ProClimate_Bespoke_Regulatory
+Electric Decoupling (Full ==3),1,15,14,2001,2010,9,7,2,2007,14.3,3,2006,21.4,-0.977,0.807,3_ProClimate_Bespoke_Regulatory
+Gas Decoupling (Any >=1),3,26,23,2000,2008,8,5,4,2006,17.4,7,2006,30.4,-0.301,0.517,3_ProClimate_Bespoke_Regulatory
+Community Solar,0,16,16,2008,2015,7,5,3,2016,18.8,5,2015,31.2,-1.212,0.931,3_ProClimate_Bespoke_Regulatory
+Net Metering (Any Adopted),9,34,25,1999,2004,5,7,5,1999,20,5,1999,20,-0.76,0.941,3_ProClimate_Bespoke_Regulatory
+PACE Financing,0,28,28,2008,2010,2,6,10,2009,35.7,14,2009,50,-0.65,0.689,2_ProClimate_Modular_Template
+Solar Tax Credit (Any >=1),15,30,15,1999,2007,8,8,2,1999,13.3,4,2007,26.7,-0.787,0.86,3_ProClimate_Bespoke_Regulatory
+CA Clean Cars (Sec 177),0,13,13,2002,2005,3,2,5,2005,38.5,7,2005,53.8,-1.204,0.951,2_ProClimate_Modular_Template
+ACC2 ZEV Mandate,0,9,9,2022,2023,1,1,5,2023,55.6,9,2022,100,-1.415,0.983,2_ProClimate_Modular_Template
+Complete Streets (Any >=1),4,25,21,2000,2009,9,9,3,2009,14.3,4,2008,19,-0.76,0.74,4_ProClimate_Planning_Other
+Public Building Standards,0,33,33,2000,2007,7,3,7,2007,21.2,12,2007,36.4,-0.447,0.561,4_ProClimate_Planning_Other
+Climate Action Plan (State-Init),2,23,21,2002,2008,6,1,12,2008,57.1,14,2007,66.7,-0.875,0.837,4_ProClimate_Planning_Other
+Public Benefit Funds,7,16,9,1999,1999,0,9,5,1999,55.6,5,1999,55.6,-1.04,0.882,3_ProClimate_Bespoke_Regulatory
+GHG Reporting/Registry (>=1),0,29,29,2006,2007,1,2,16,2007,55.2,20,2007,69,-0.689,0.747,2_ProClimate_Modular_Template

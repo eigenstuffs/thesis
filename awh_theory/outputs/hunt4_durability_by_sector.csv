@@ -1,0 +1,5 @@
+sector,n_policies,at_risk_yrs,n_retrench,rate_per_100_yrs,pct_of_active_spells_retrenched
+Transport,3,730,10,1.37,21.3
+Power,11,4075,33,0.81,14.7
+Cross,5,1538,8,0.52,9.5
+Buildings,3,1408,5,0.36,4.6

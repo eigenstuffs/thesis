@@ -1,0 +1,7 @@
+dataset,col,type,n_non_na,pct_non_na,n_unique,min_yr,max_yr
+lbnl_capacity_additions,region,character,12474,100,7,NA,NA
+lbnl_capacity_additions,technology,character,12474,100,6,NA,NA
+lbnl_capacity_additions,offtaker,character,12474,100,7,NA,NA
+lbnl_capacity_additions,rps_status,character,12474,100,2,NA,NA
+lbnl_capacity_additions,year_label,character,12474,100,27,NA,NA
+lbnl_capacity_additions,mw_ac,numeric,12474,100,1592,NA,NA

@@ -1,0 +1,4 @@
+LegControl,n,D1_Hidden,D4_Subsidy,D3a_PureSymb,D5_VisCapCar,D6_VisTax,Mix_Hidden_minus_Cap,Mix_Sub_minus_Cap,rps_exempt_share,rps_cost_bill
+Split,25,0.277,0.719,0.743,0.074,-0.203,0.204,0.645,0.157,1.601
+UnifiedDem,132,1.195,0.826,0.242,1.204,0.342,-0.01,-0.378,0.089,2.303
+UnifiedRep,203,-0.391,0.103,0.516,-0.438,-0.046,0.047,0.54,0.171,0.954

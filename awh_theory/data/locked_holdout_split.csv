@@ -1,0 +1,52 @@
+abb,state_name,region,irt_2000,irt_high_2000,split
+IL,Illinois,Midwest,-0.651077823541234,1,discovery
+WI,Wisconsin,Midwest,-0.6524148432163018,1,discovery
+MN,Minnesota,Midwest,-0.6527744894504715,1,holdout
+IA,Iowa,Midwest,-0.8133345606030062,1,discovery
+OH,Ohio,Midwest,-0.879359450208664,1,discovery
+MI,Michigan,Midwest,-1.0639599541617897,1,holdout
+ND,North Dakota,Midwest,-1.2059925754777765,0,discovery
+SD,South Dakota,Midwest,-1.242497946631176,0,holdout
+IN,Indiana,Midwest,-1.2506485828837248,0,discovery
+KS,Kansas,Midwest,-1.3296179389660294,0,discovery
+NE,Nebraska,Midwest,-1.492912902235489,0,discovery
+MO,Missouri,Midwest,-1.5232468441122191,0,holdout
+VT,Vermont,Northeast,-0.19597642711104685,1,discovery
+ME,Maine,Northeast,-0.4087235211205847,1,discovery
+CT,Connecticut,Northeast,-0.4501320852426828,1,holdout
+MA,Massachusetts,Northeast,-0.4885763474866225,1,discovery
+NJ,New Jersey,Northeast,-0.5785395479073856,0,discovery
+NH,New Hampshire,Northeast,-0.7376473794968449,0,holdout
+NY,New York,Northeast,-0.7394973563219154,0,holdout
+RI,Rhode Island,Northeast,-0.9578548716818134,0,discovery
+PA,Pennsylvania,Northeast,-1.0530974909032276,0,discovery
+TX,Texas,South,-0.3392328690274475,1,holdout
+MD,Maryland,South,-0.38937578893420327,1,discovery
+DE,Delaware,South,-0.5950295555959906,1,holdout
+FL,Florida,South,-0.6067298788102795,1,discovery
+VA,Virginia,South,-0.926832331303436,1,discovery
+NC,North Carolina,South,-1.030920896788011,1,discovery
+KY,Kentucky,South,-1.0380355296904735,1,discovery
+LA,Louisiana,South,-1.3424744250503169,0,holdout
+GA,Georgia,South,-1.4348402768382849,0,discovery
+TN,Tennessee,South,-1.514959943142573,0,holdout
+AR,Arkansas,South,-1.5164131234717595,0,discovery
+AL,Alabama,South,-1.5238132855037598,0,holdout
+MS,Mississippi,South,-1.52920359978374,0,discovery
+SC,South Carolina,South,-1.532019145865041,0,discovery
+OR,Oregon,West,-0.15129565483996824,1,discovery
+CA,California,West,-0.5417203418847111,1,discovery
+HI,Hawaii,West,-0.6733754460781523,1,discovery
+NV,Nevada,West,-0.7413327489100304,1,holdout
+MT,Montana,West,-0.8511981753493644,1,discovery
+WA,Washington,West,-0.9603305030697578,1,discovery
+OK,Oklahoma,West,-1.2145188338293649,1,discovery
+CO,Colorado,West,-1.2521626798659058,0,holdout
+AZ,Arizona,West,-1.3308514297022678,0,holdout
+WV,West Virginia,West,-1.494123240609177,0,discovery
+UT,Utah,West,-1.4971049834936698,0,discovery
+ID,Idaho,West,-1.515642471248707,0,discovery
+NM,New Mexico,West,-1.533348209294316,0,discovery
+WY,Wyoming,West,-1.5425271087114691,0,discovery
+AK,Alaska,West,-1.5480196677995497,0,discovery
+DC,District of Columbia,DC,-0.8192065626635279,NA,dc_special
