@@ -1,0 +1,1121 @@
+Saved master panel: 1479 rows x 232 cols (.rds and .csv)
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+
+=== HEADLINE CO2 DIAGNOSTICS (State + Region x Year FE vs Strict State + Year FE) ===
+# A tibble: 48 × 9
+   sample                fe                policy              dv             
+   <chr>                 <chr>             <chr>               <chr>          
+ 1 Audited_2000_2020_50  abb + region_year Binding_Zscore      ln_co2_elec_pc 
+ 2 Audited_2000_2020_50  abb + region_year IRT_aud20_unadj     ln_co2_elec_pc 
+ 3 Audited_2000_2020_51  abb + region_year IRT_aud20_MOC_fixed ln_co2_elec_pc 
+ 4 Audited_2000_2020_51  abb + region_year IRT_aud20_unadj     ln_co2_elec_pc 
+ 5 BW_orig_2000_2020_51  abb + region_year IRT_BW_pub_unadj    ln_co2_elec_pc 
+ 6 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap     ln_co2_elec_pc 
+ 7 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp    ln_co2_elec_pc 
+ 8 Extended_2000_2025_50 abb + region_year Binding_Zscore      ln_co2_elec_pc 
+ 9 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed ln_co2_elec_pc 
+10 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj     ln_co2_elec_pc 
+11 Extended_2000_2025_51 abb + region_year IRT_aud26_MOC_fixed ln_co2_elec_pc 
+12 Extended_2000_2025_51 abb + region_year IRT_aud26_unadj     ln_co2_elec_pc 
+13 Audited_2000_2020_50  abb + year        Binding_Zscore      ln_co2_elec_pc 
+14 Audited_2000_2020_50  abb + year        IRT_aud20_unadj     ln_co2_elec_pc 
+15 Audited_2000_2020_51  abb + year        IRT_aud20_MOC_fixed ln_co2_elec_pc 
+16 Audited_2000_2020_51  abb + year        IRT_aud20_unadj     ln_co2_elec_pc 
+17 BW_orig_2000_2020_51  abb + year        IRT_BW_pub_unadj    ln_co2_elec_pc 
+18 Extended_2000_2025_50 abb + year        Binding_GHG_Cap     ln_co2_elec_pc 
+19 Extended_2000_2025_50 abb + year        Binding_RPS_10pp    ln_co2_elec_pc 
+20 Extended_2000_2025_50 abb + year        Binding_Zscore      ln_co2_elec_pc 
+21 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed ln_co2_elec_pc 
+22 Extended_2000_2025_50 abb + year        IRT_aud26_unadj     ln_co2_elec_pc 
+23 Extended_2000_2025_51 abb + year        IRT_aud26_MOC_fixed ln_co2_elec_pc 
+24 Extended_2000_2025_51 abb + year        IRT_aud26_unadj     ln_co2_elec_pc 
+25 Audited_2000_2020_50  abb + region_year Binding_Zscore      ln_co2_total_pc
+26 Audited_2000_2020_50  abb + region_year IRT_aud20_unadj     ln_co2_total_pc
+27 Audited_2000_2020_51  abb + region_year IRT_aud20_MOC_fixed ln_co2_total_pc
+28 Audited_2000_2020_51  abb + region_year IRT_aud20_unadj     ln_co2_total_pc
+29 BW_orig_2000_2020_51  abb + region_year IRT_BW_pub_unadj    ln_co2_total_pc
+30 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap     ln_co2_total_pc
+31 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp    ln_co2_total_pc
+32 Extended_2000_2025_50 abb + region_year Binding_Zscore      ln_co2_total_pc
+33 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed ln_co2_total_pc
+34 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj     ln_co2_total_pc
+35 Extended_2000_2025_51 abb + region_year IRT_aud26_MOC_fixed ln_co2_total_pc
+36 Extended_2000_2025_51 abb + region_year IRT_aud26_unadj     ln_co2_total_pc
+37 Audited_2000_2020_50  abb + year        Binding_Zscore      ln_co2_total_pc
+38 Audited_2000_2020_50  abb + year        IRT_aud20_unadj     ln_co2_total_pc
+39 Audited_2000_2020_51  abb + year        IRT_aud20_MOC_fixed ln_co2_total_pc
+40 Audited_2000_2020_51  abb + year        IRT_aud20_unadj     ln_co2_total_pc
+41 BW_orig_2000_2020_51  abb + year        IRT_BW_pub_unadj    ln_co2_total_pc
+42 Extended_2000_2025_50 abb + year        Binding_GHG_Cap     ln_co2_total_pc
+43 Extended_2000_2025_50 abb + year        Binding_RPS_10pp    ln_co2_total_pc
+44 Extended_2000_2025_50 abb + year        Binding_Zscore      ln_co2_total_pc
+45 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed ln_co2_total_pc
+46 Extended_2000_2025_50 abb + year        IRT_aud26_unadj     ln_co2_total_pc
+47 Extended_2000_2025_51 abb + year        IRT_aud26_MOC_fixed ln_co2_total_pc
+48 Extended_2000_2025_51 abb + year        IRT_aud26_unadj     ln_co2_total_pc
+    nobs     est     se t_stat  p_val
+   <dbl>   <dbl>  <dbl>  <dbl>  <dbl>
+ 1  1050 -0.0654 0.0261  -2.51 0.0156
+ 2  1050 -0.116  0.0429  -2.72 0.0091
+ 3  1071 -0.0617 0.0277  -2.23 0.026 
+ 4  1071 -0.130  0.0427  -3.04 0.0037
+ 5  1071 -0.113  0.0374  -3.01 0.0041
+ 6  1300 -0.226  0.0774  -2.93 0.0052
+ 7  1300 -0.0651 0.0323  -2.02 0.0492
+ 8  1300 -0.0555 0.031   -1.79 0.0796
+ 9  1300 -0.0591 0.0316  -1.87 0.0616
+10  1300 -0.108  0.0491  -2.2  0.0323
+11  1326 -0.0601 0.0309  -1.94 0.0518
+12  1326 -0.109  0.047   -2.33 0.0241
+13  1050 -0.0799 0.0345  -2.32 0.0312
+14  1050 -0.136  0.0543  -2.51 0.0207
+15  1071 -0.075  0.0332  -2.26 0.0238
+16  1071 -0.147  0.0554  -2.64 0.0156
+17  1071 -0.128  0.0518  -2.46 0.023 
+18  1300 -0.195  0.0972  -2    0.0562
+19  1300 -0.0523 0.028   -1.87 0.0734
+20  1300 -0.0512 0.0331  -1.55 0.134 
+21  1300 -0.0606 0.0371  -1.63 0.102 
+22  1300 -0.101  0.0583  -1.74 0.0945
+23  1326 -0.0622 0.0373  -1.67 0.0955
+24  1326 -0.104  0.0585  -1.78 0.0878
+25  1050 -0.0144 0.0116  -1.24 0.219 
+26  1050 -0.0403 0.0156  -2.58 0.013 
+27  1071 -0.0216 0.0096  -2.24 0.025 
+28  1071 -0.0461 0.0158  -2.93 0.0052
+29  1071 -0.0417 0.0163  -2.57 0.0133
+30  1250 -0.0431 0.0287  -1.5  0.140 
+31  1250 -0.0164 0.013   -1.26 0.212 
+32  1250 -0.0144 0.012   -1.2  0.237 
+33  1250 -0.0192 0.0111  -1.73 0.0838
+34  1250 -0.0359 0.0172  -2.09 0.0417
+35  1275 -0.0227 0.0113  -2.02 0.0436
+36  1275 -0.0421 0.0173  -2.43 0.0186
+37  1050 -0.0175 0.0122  -1.44 0.165 
+38  1050 -0.0406 0.0204  -1.99 0.0601
+39  1071 -0.0224 0.0121  -1.86 0.0635
+40  1071 -0.0444 0.0208  -2.14 0.0451
+41  1071 -0.0343 0.0205  -1.67 0.110 
+42  1250 -0.0504 0.0301  -1.68 0.106 
+43  1250 -0.01   0.013   -0.77 0.449 
+44  1250 -0.0122 0.0125  -0.98 0.337 
+45  1250 -0.0178 0.014   -1.27 0.203 
+46  1250 -0.0305 0.0223  -1.37 0.184 
+47  1275 -0.0206 0.0143  -1.44 0.151 
+48  1275 -0.0351 0.0227  -1.54 0.136 
+
+=== GENERATION MIX (PERCENTAGE POINTS, NO log(x+1e-9)!) & REAL ECONOMIC OUTCOMES (Extended 2000-2025, 50 States) ===
+# A tibble: 88 × 9
+   sample                fe                policy             
+   <chr>                 <chr>             <chr>              
+ 1 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+ 2 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+ 3 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+ 4 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+ 5 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+ 6 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+ 7 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+ 8 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+ 9 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+10 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+11 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+12 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+13 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+14 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+15 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+16 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+17 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+18 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+19 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+20 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+21 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+22 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+23 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+24 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+25 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+26 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+27 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+28 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+29 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+30 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+31 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+32 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+33 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+34 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+35 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+36 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+37 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+38 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+39 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+40 Extended_2000_2025_50 abb + region_year Binding_GHG_Cap    
+41 Extended_2000_2025_50 abb + region_year Binding_RPS_10pp   
+42 Extended_2000_2025_50 abb + region_year Binding_Zscore     
+43 Extended_2000_2025_50 abb + region_year IRT_aud26_MOC_fixed
+44 Extended_2000_2025_50 abb + region_year IRT_aud26_unadj    
+45 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+46 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+47 Extended_2000_2025_50 abb + year        Binding_Zscore     
+48 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+49 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+50 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+51 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+52 Extended_2000_2025_50 abb + year        Binding_Zscore     
+53 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+54 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+55 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+56 Extended_2000_2025_50 abb + year        Binding_Zscore     
+57 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+58 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+59 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+60 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+61 Extended_2000_2025_50 abb + year        Binding_Zscore     
+62 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+63 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+64 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+65 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+66 Extended_2000_2025_50 abb + year        Binding_Zscore     
+67 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+68 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+69 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+70 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+71 Extended_2000_2025_50 abb + year        Binding_Zscore     
+72 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+73 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+74 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+75 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+76 Extended_2000_2025_50 abb + year        Binding_Zscore     
+77 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+78 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+79 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+80 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+81 Extended_2000_2025_50 abb + year        Binding_Zscore     
+82 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+83 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+84 Extended_2000_2025_50 abb + year        Binding_GHG_Cap    
+85 Extended_2000_2025_50 abb + year        Binding_RPS_10pp   
+86 Extended_2000_2025_50 abb + year        Binding_Zscore     
+87 Extended_2000_2025_50 abb + year        IRT_aud26_MOC_fixed
+88 Extended_2000_2025_50 abb + year        IRT_aud26_unadj    
+   dv                     nobs     est     se t_stat  p_val
+   <chr>                 <dbl>   <dbl>  <dbl>  <dbl>  <dbl>
+ 1 coalgen_pct            1300  1.19   6.82     0.17 0.863 
+ 2 coalgen_pct            1300 -0.304  1.53    -0.2  0.844 
+ 3 coalgen_pct            1300  0.714  1.65     0.43 0.668 
+ 4 coalgen_pct            1300  0.422  1.46     0.29 0.772 
+ 5 coalgen_pct            1300  0.754  2.45     0.31 0.759 
+ 6 gasgen_pct             1300 -0.406  8.34    -0.05 0.961 
+ 7 gasgen_pct             1300  0.592  1.43     0.42 0.680 
+ 8 gasgen_pct             1300 -0.0776 1.34    -0.06 0.954 
+ 9 gasgen_pct             1300 -1.46   2.38    -0.61 0.542 
+10 ln_elec_price_real     1300  0.0573 0.0278   2.06 0.0444
+11 ln_elec_price_real     1300  0.0022 0.0102   0.21 0.833 
+12 ln_elec_price_real     1300  0.0091 0.0117   0.78 0.437 
+13 ln_elec_price_real     1300  0.0188 0.013    1.45 0.148 
+14 ln_elec_price_real     1300  0.0344 0.0201   1.71 0.0936
+15 ln_gdp_real_pc         1300  0.0261 0.0338   0.77 0.444 
+16 ln_gdp_real_pc         1300 -0.006  0.0088  -0.68 0.501 
+17 ln_gdp_real_pc         1300  0.0087 0.011    0.79 0.435 
+18 ln_gdp_real_pc         1300 -0.0078 0.0149  -0.53 0.598 
+19 ln_gdp_real_pc         1300 -0.0146 0.0257  -0.57 0.573 
+20 ln_jobs_pc             1300  0.0044 0.0154   0.29 0.776 
+21 ln_jobs_pc             1300 -0.0043 0.004   -1.06 0.293 
+22 ln_jobs_pc             1300  0.0006 0.0046   0.13 0.899 
+23 ln_jobs_pc             1300 -0.0051 0.0043  -1.18 0.236 
+24 ln_jobs_pc             1300 -0.0094 0.0072  -1.31 0.197 
+25 ln_wages_real_pw       1300  0.0088 0.0166   0.53 0.597 
+26 ln_wages_real_pw       1300 -0.0014 0.0056  -0.25 0.802 
+27 ln_wages_real_pw       1300  0.0012 0.0066   0.18 0.859 
+28 ln_wages_real_pw       1300 -0.0056 0.0091  -0.61 0.541 
+29 ln_wages_real_pw       1300 -0.0102 0.0156  -0.65 0.516 
+30 nonhydro_renewgen_pct  1300  2.18   1.68     1.3  0.199 
+31 nonhydro_renewgen_pct  1300  1.25   1.45     0.87 0.391 
+32 nonhydro_renewgen_pct  1300  0.359  1.04     0.34 0.732 
+33 nonhydro_renewgen_pct  1300  0.0485 1.03     0.05 0.963 
+34 nonhydro_renewgen_pct  1300  0.0256 1.70     0.02 0.988 
+35 solargen_pct           1300  2.26   1.89     1.2  0.237 
+36 solargen_pct           1300  1.35   0.444    3.03 0.0039
+37 solargen_pct           1300  1.03   0.560    1.84 0.0721
+38 solargen_pct           1300  0.814  0.448    1.82 0.0692
+39 solargen_pct           1300  1.46   0.742    1.96 0.0551
+40 windgen_pct            1300 -0.572  1.44    -0.4  0.694 
+41 windgen_pct            1300 -0.764  1.18    -0.64 0.522 
+42 windgen_pct            1300 -0.776  0.986   -0.79 0.435 
+43 windgen_pct            1300 -0.991  0.911   -1.09 0.276 
+44 windgen_pct            1300 -1.83   1.50    -1.23 0.226 
+45 coalgen_pct            1300  5.76   4.62     1.25 0.224 
+46 coalgen_pct            1300  2.46   1.31     1.89 0.071 
+47 coalgen_pct            1300  3.49   1.42     2.45 0.0215
+48 coalgen_pct            1300  3.12   1.65     1.89 0.0591
+49 coalgen_pct            1300  5.18   2.54     2.04 0.052 
+50 gasgen_pct             1300  1.02   5.78     0.18 0.861 
+51 gasgen_pct             1300 -1.11   1.23    -0.9  0.377 
+52 gasgen_pct             1300 -1.54   1.45    -1.06 0.298 
+53 gasgen_pct             1300 -3.20   2.66    -1.2  0.240 
+54 ln_elec_price_real     1300 -0.0048 0.0336  -0.14 0.886 
+55 ln_elec_price_real     1300  0.0069 0.0109   0.64 0.529 
+56 ln_elec_price_real     1300  0.0073 0.0135   0.54 0.596 
+57 ln_elec_price_real     1300  0.0158 0.0147   1.07 0.283 
+58 ln_elec_price_real     1300  0.0263 0.0221   1.19 0.245 
+59 ln_gdp_real_pc         1300  0.0043 0.0242   0.18 0.861 
+60 ln_gdp_real_pc         1300 -0.0037 0.0076  -0.49 0.627 
+61 ln_gdp_real_pc         1300  0.0068 0.0102   0.66 0.513 
+62 ln_gdp_real_pc         1300 -0.0064 0.0149  -0.43 0.670 
+63 ln_gdp_real_pc         1300 -0.0108 0.0238  -0.46 0.652 
+64 ln_jobs_pc             1300  0.0172 0.0097   1.78 0.0877
+65 ln_jobs_pc             1300 -0.0018 0.004   -0.46 0.651 
+66 ln_jobs_pc             1300  0.0038 0.0044   0.86 0.397 
+67 ln_jobs_pc             1300 -0.0006 0.0046  -0.14 0.892 
+68 ln_jobs_pc             1300 -0.0012 0.0072  -0.16 0.875 
+69 ln_wages_real_pw       1300 -0.0113 0.0149  -0.76 0.456 
+70 ln_wages_real_pw       1300  0      0.0057   0    0.999 
+71 ln_wages_real_pw       1300  0.0009 0.0074   0.13 0.900 
+72 ln_wages_real_pw       1300 -0.0048 0.0096  -0.5  0.619 
+73 ln_wages_real_pw       1300 -0.008  0.0153  -0.52 0.606 
+74 nonhydro_renewgen_pct  1300 -2.39   2.73    -0.88 0.389 
+75 nonhydro_renewgen_pct  1300  0.806  1.48     0.55 0.590 
+76 nonhydro_renewgen_pct  1300 -0.104  1.30    -0.08 0.937 
+77 nonhydro_renewgen_pct  1300 -0.492  1.38    -0.36 0.721 
+78 nonhydro_renewgen_pct  1300 -0.870  2.17    -0.4  0.693 
+79 solargen_pct           1300  1.31   1.21     1.08 0.292 
+80 solargen_pct           1300  1.20   0.376    3.18 0.0039
+81 solargen_pct           1300  0.993  0.475    2.09 0.047 
+82 solargen_pct           1300  0.924  0.437    2.12 0.0343
+83 solargen_pct           1300  1.52   0.661    2.3  0.0303
+84 windgen_pct            1300 -4.42   2.09    -2.12 0.0441
+85 windgen_pct            1300 -0.98   1.27    -0.77 0.448 
+86 windgen_pct            1300 -1.31   1.15    -1.15 0.262 
+87 windgen_pct            1300 -1.75   1.25    -1.4  0.162 
+88 windgen_pct            1300 -2.93   1.95    -1.5  0.146 
+
+Step 7 completed successfully.

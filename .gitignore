@@ -1,5 +1,6 @@
 awh/data_cache/
 awh/logs/*.log
+bw_audit/data_raw/
 .DS_Store
 *.RData
 *.Rhistory

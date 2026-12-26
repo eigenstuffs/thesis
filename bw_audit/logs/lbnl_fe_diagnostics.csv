@@ -1,0 +1,39 @@
+fe,dv,rhs,nobs,est,se,t_stat,p_val
+abb + region_year,ln_co2_elec_pc,lbnl_nom_10pp,1250,-0.0612,0.0331,-1.85,0.0703
+abb + region_year,ln_co2_elec_pc,lbnl_eff_10pp,1250,-0.0538,0.0362,-1.49,0.1428
+abb + region_year,ln_co2_elec_pc,lbnl_ces_eff_10pp,1250,-0.0582,0.0331,-1.76,0.0844
+abb + region_year,ln_co2_total_pc,lbnl_nom_10pp,1200,-0.0124,0.0125,-0.99,0.3269
+abb + region_year,ln_co2_total_pc,lbnl_eff_10pp,1200,-0.0104,0.0141,-0.74,0.4647
+abb + region_year,ln_co2_total_pc,lbnl_ces_eff_10pp,1200,-0.0118,0.013,-0.9,0.37
+abb + region_year,solargen_pct,lbnl_nom_10pp,1250,1.4499,0.4753,3.05,0.0037
+abb + region_year,solargen_pct,lbnl_eff_10pp,1250,1.5138,0.5276,2.87,0.0061
+abb + region_year,solargen_pct,lbnl_ces_eff_10pp,1250,1.5534,0.469,3.31,0.0017
+abb + region_year,windgen_pct,lbnl_nom_10pp,1250,-1.0904,1.2788,-0.85,0.398
+abb + region_year,windgen_pct,lbnl_eff_10pp,1250,-0.9919,1.3437,-0.74,0.4639
+abb + region_year,windgen_pct,lbnl_ces_eff_10pp,1250,-0.9923,1.1816,-0.84,0.4051
+abb + region_year,coalgen_pct,lbnl_nom_10pp,1250,-0.295,1.4634,-0.2,0.8411
+abb + region_year,coalgen_pct,lbnl_eff_10pp,1250,0.165,1.5238,0.11,0.9142
+abb + region_year,coalgen_pct,lbnl_ces_eff_10pp,1250,-0.1001,1.4118,-0.07,0.9438
+abb + region_year,ln_elec_price_real,lbnl_nom_10pp,1250,-0.0021,0.0106,-0.2,0.843
+abb + region_year,ln_elec_price_real,lbnl_eff_10pp,1250,0.0029,0.0101,0.29,0.7757
+abb + region_year,ln_elec_price_real,lbnl_ces_eff_10pp,1250,0.0052,0.009,0.58,0.5674
+abb + region_year,ln_elec_price_real,lbnl_rps_cost_pct_bill (1pp),371,-0.0011,0.0062,-0.18,0.8566
+abb + year,ln_co2_elec_pc,lbnl_nom_10pp,1250,-0.048,0.0297,-1.61,0.1195
+abb + year,ln_co2_elec_pc,lbnl_eff_10pp,1250,-0.0404,0.0307,-1.31,0.2014
+abb + year,ln_co2_elec_pc,lbnl_ces_eff_10pp,1250,-0.0428,0.0287,-1.49,0.1486
+abb + year,ln_co2_total_pc,lbnl_nom_10pp,1200,-0.0078,0.0124,-0.63,0.5356
+abb + year,ln_co2_total_pc,lbnl_eff_10pp,1200,-0.0058,0.0132,-0.44,0.6666
+abb + year,ln_co2_total_pc,lbnl_ces_eff_10pp,1200,-0.0068,0.0124,-0.55,0.5884
+abb + year,solargen_pct,lbnl_nom_10pp,1250,1.2031,0.3921,3.07,0.0053
+abb + year,solargen_pct,lbnl_eff_10pp,1250,1.2071,0.4144,2.91,0.0076
+abb + year,solargen_pct,lbnl_ces_eff_10pp,1250,1.2022,0.3577,3.36,0.0026
+abb + year,windgen_pct,lbnl_nom_10pp,1250,-1.2334,1.2781,-0.97,0.3442
+abb + year,windgen_pct,lbnl_eff_10pp,1250,-1.2445,1.3291,-0.94,0.3584
+abb + year,windgen_pct,lbnl_ces_eff_10pp,1250,-1.3732,1.2381,-1.11,0.2784
+abb + year,coalgen_pct,lbnl_nom_10pp,1250,2.4487,1.1985,2.04,0.0522
+abb + year,coalgen_pct,lbnl_eff_10pp,1250,3.1185,1.1975,2.6,0.0156
+abb + year,coalgen_pct,lbnl_ces_eff_10pp,1250,2.7698,1.1046,2.51,0.0193
+abb + year,ln_elec_price_real,lbnl_nom_10pp,1250,0.0029,0.0117,0.25,0.8064
+abb + year,ln_elec_price_real,lbnl_eff_10pp,1250,0.0068,0.0115,0.59,0.5586
+abb + year,ln_elec_price_real,lbnl_ces_eff_10pp,1250,0.0084,0.0109,0.77,0.4466
+abb + year,ln_elec_price_real,lbnl_rps_cost_pct_bill (1pp),373,0.0051,0.0062,0.84,0.4146

@@ -1,0 +1,232 @@
+Wrote source_validation_log.csv: 39 rows ( 26 policy + 13 outcome).
+Wrote extension_2021_2026_provenance.csv: 428 rows.
+Provenance counts by change_type:
+# A tibble: 108 × 2
+   change_type                                       n
+   <chr>                                         <int>
+ 1 historical_correction                            42
+ 2 na_fill_and_extension                            41
+ 3 new_adoption                                     38
+ 4 rate_series_extended_and_2020_aligned            30
+ 5 cprg_pcap_shock                                  16
+ 6 historical_correction_1998_2020                  16
+ 7 enactment                                        12
+ 8 nem_to_netbilling_transition                     12
+ 9 extension_2021_2026_upgrade                       9
+10 historical_timing_mou_vs_compliance               9
+11 extension_2021_2026_schedule                      8
+12 historical_addition                               8
+13 scorecard_update                                  8
+14 status_audit_note                                 8
+15 historical_correction_and_update                  7
+16 historical_omission_correction                    6
+17 expansion                                         5
+18 historical_correction_1998_2020_and_extension     5
+19 historical_correction_and_repeal                  5
+20 modernization_no_binary_change                    5
+21 baseline_2020_verified                            4
+22 dsire_false_negative_fixed                        4
+23 extension_2021_2026_repeal                        4
+24 historical_false_zero_fixed                       4
+25 historical_timing_correction                      4
+26 repeal                                            4
+27 update                                            4
+28 extension_2021_2026_strengthened                  3
+29 failed_or_vetoed_bill                             3
+30 historical_1999_na_filled                         3
+# ℹ 78 more rows
+
+--- CPI-U Comparison (Group D vs Outcomes) ---
+# A tibble: 24 × 5
+    year cpi_gD cpi_out cpi_months_obs      diff
+   <dbl>  <dbl>   <dbl>          <dbl>     <dbl>
+ 1  1998   163.    163.             12 -3.33e- 4
+ 2  1999   167.    167.             12 -3.33e- 4
+ 3  2000   172.    172.             12  3.33e- 4
+ 4  2001   177.    177.             12  3.33e- 4
+ 5  2002   180.    180.             12  3.33e- 4
+ 6  2004   189.    189.             12 -3.33e- 4
+ 7  2005   195.    195.             12  3.33e- 4
+ 8  2006   202.    202.             12 -3.33e- 4
+ 9  2007   207.    207.             12 -1.67e- 4
+10  2008   215.    215.             12 -2.50e- 4
+11  2009   215.    215.             12  3.33e- 4
+12  2010   218.    218.             12 -1.67e- 4
+13  2013   233.    233.             12  2.50e- 4
+14  2015   237.    237.             12  2.50e- 4
+15  2016   240.    240.             12 -4.17e- 4
+16  2018   251.    251.             12  5.00e- 4
+17  2019   256.    256.             12  4.17e- 4
+18  2020   259.    259.             12  2.50e- 4
+19  2021   271.    271.             12 -4.17e- 4
+20  2022   293.    293.             12 -4.17e- 4
+21  2023   305.    305.             12 -5.68e-14
+22  2024   314.    314.             12 -1.67e- 4
+23  2025   322.    322.             11  9.09e- 5
+24  2026   333.     NA              11 NA       
+
+Group D z_gasoline_tax_real_cpi 2024-2026 sample (CA, TX, MI):
+# A tibble: 9 × 5
+  abb    year z_gasoline_tax_nominal z_gasoline_tax_real_cpi cpi_u_annual
+  <chr> <dbl>                  <dbl>                   <dbl>        <dbl>
+1 CA     2024                  0.659                   0.544         314.
+2 CA     2025                  0.676                   0.544         322.
+3 CA     2026                  0.687                   0.534         333.
+4 MI     2024                  0.3                     0.248         314.
+5 MI     2025                  0.31                    0.249         322.
+6 MI     2026                  0.524                   0.408         333.
+7 TX     2024                  0.2                     0.165         314.
+8 TX     2025                  0.2                     0.161         322.
+9 TX     2026                  0.2                     0.156         333.
+New names:
+• `` -> `...1`
+
+--- Exact B&W (1998-2020) vs Audited (1998-2020) & 2021-2026 Extension Summary ---
+# A tibble: 25 × 10
+   group bw_var                                    cells_98_20_val_changed
+   <chr> <chr>                                                       <int>
+ 1 E     climate_action_plan_21                                         19
+ 2 C     community_solar                                                10
+ 3 D     environment_CA_car_emissions_standards_21                       1
+ 4 A     environment_ghg_cap_21                                         41
+ 5 D     environment_preemption_naturalgasbans                           0
+ 6 E     environment_publicbenefit_funds_21                             14
+ 7 E     fgd_21                                                          5
+ 8 A     ghg_standards_21                                               12
+ 9 C     netmeter_yearadopted_21                                         6
+10 C     pace_21                                                        40
+11 D     public_building_standards                                      63
+12 D     w_complete_streets_21                                         132
+13 B     w_ee_21                                                        54
+14 C     w_Environment_Solar_TaxCredit_21                               42
+15 E     w_environment_state_nepas_21                                   46
+16 E     w_gg_rr_21                                                     42
+17 A     w_ghg_targets_21                                               98
+18 B     w_low_income_ee_21                                              1
+19 C     w_mgpo_21                                                      10
+20 B     w4_electric_decoupling_21                                     126
+21 A     w4_environment_state_rps_21                                    15
+22 B     w4_gas_decoupling_21                                          164
+23 B     x_eers                                                         46
+24 A     x_RPS_targets_bindingonly                                      43
+25 D     z_gasoline_tax                                                 18
+   states_98_20_val_changed cells_98_20_bw_na_filled states_changed_2021_2026
+                      <int>                    <int>                    <int>
+ 1                        1                       23                        1
+ 2                        3                      510                        2
+ 3                        1                        0                        4
+ 4                       14                      408                        2
+ 5                        0                     1122                       23
+ 6                        1                        0                        0
+ 7                        1                        0                        0
+ 8                        3                       23                        1
+ 9                        1                        0                        0
+10                        4                        0                        5
+11                        6                        1                        0
+12                       10                        0                        3
+13                        4                       23                        3
+14                        6                       23                        2
+15                        2                        0                        0
+16                        6                      123                        1
+17                       11                       23                        3
+18                        1                        0                        8
+19                        2                       23                        3
+20                       15                       23                        6
+21                        5                        0                       12
+22                       15                       23                        4
+23                       13                      102                       20
+24                        9                        1                       25
+25                       17                        3                       29
+   last_verified_yr na_cells_2021_2026 n_nonzero_2020_aud n_nonzero_last_aud
+              <dbl>              <int>              <int>              <int>
+ 1             2026                  0                 32                 33
+ 2             2026                  0                 22                 24
+ 3             2026                  0                 15                 17
+ 4             2026                  0                 11                 13
+ 5             2026                  0                  4                 27
+ 6             2026                  0                 25                 25
+ 7             2026                  0                 25                 25
+ 8             2026                  0                  7                  8
+ 9             2026                  0                 46                 46
+10             2026                  0                 36                 40
+11             2024                102                 46                 46
+12             2026                  0                 36                 38
+13             2026                  0                 36                 34
+14             2026                  0                 40                 38
+15             2026                  0                 17                 17
+16             2026                  0                 42                 42
+17             2026                  0                 23                 22
+18             2025                204                 44                 42
+19             2026                  0                 26                 29
+20             2026                  0                 38                 37
+21             2026                  0                 39                 36
+22             2026                  0                 35                 36
+23             2026                  3                 27                 24
+24             2026                  0                 30                 29
+25             2026                  0                 51                 51
+
+TOTAL historical value cells corrected (1998-2020, excluding gas-tax CPI deflation): 1048 
+TOTAL historical NA cells repaired (1998-2020, incl. DC, w_gg_rr_21 2019-20, pre-onset 0s): 2454 
+TOTAL state-year policy transitions in 2021-2026 (non-gas-tax): 216 
+TOTAL state-year transitions in 2021-2026 (incl. gas-tax): 335 
+
+--- Cross-Policy Internal Coherence Checks (1998-2026) ---
+RPS categorical >=2 vs binding % >0 mismatches (expected: early ramp years before 1st compliance yr, or CES-only NC/OR/VA): 67 rows across states: AZ, CA, CO, CT, DC, DE, MA, ME, NC, NH, NJ, NM, NV, OH, OR, PA, RI, TX, VA, VT, WA, WI, WV 
+# A tibble: 23 × 4
+   abb   yrs             w4    x    
+   <chr> <chr>           <chr> <chr>
+ 1 AZ    1998-1998 (n=1) 2     0    
+ 2 CA    2002-2002 (n=1) 2     0    
+ 3 CO    2004-2006 (n=3) 2     0    
+ 4 CT    1998-2000 (n=3) 2     0    
+ 5 DC    2005-2006 (n=2) 2     0    
+ 6 DE    2005-2006 (n=2) 2     0    
+ 7 MA    1998-2002 (n=5) 2     0    
+ 8 ME    1998-1999 (n=2) 2     0    
+ 9 NC    2007-2009 (n=3) 2     0    
+10 NH    2007-2007 (n=1) 2     0    
+11 NJ    1999-2000 (n=2) 2     0    
+12 NM    2002-2005 (n=4) 2     0    
+13 NV    1998-2000 (n=3) 2     0    
+14 OH    2008-2008 (n=1) 2     0    
+15 OR    2007-2010 (n=4) 2     0    
+16 PA    2004-2006 (n=3) 2     0    
+17 RI    2004-2006 (n=3) 2     0    
+18 TX    1999-2006 (n=8) 2     0    
+19 VA    2020-2020 (n=1) 3     0    
+20 VT    2015-2016 (n=2) 2     0    
+21 WA    2006-2011 (n=6) 2     0    
+22 WI    1998-1998 (n=1) 2     0    
+23 WV    2009-2014 (n=6) 2     0    
+
+w_ee_21 == 2 vs x_eers > 0 mismatches: 75 rows across states: CO, CT, DC, IA, IL, IN, MA, MD, ME, MI, MN, NC, NJ, NM, NV, NY, OH, OR, PA, RI, TX, WI 
+# A tibble: 22 × 4
+   abb   yrs              w_ee  x_eers
+   <chr> <chr>            <chr> <chr> 
+ 1 CO    2007-2008 (n=2)  2     0     
+ 2 CT    2005-2006 (n=2)  2     0     
+ 3 DC    2008-2021 (n=14) 2     0     
+ 4 IA    2008-2009 (n=2)  2     0     
+ 5 IL    2007-2007 (n=1)  2     0     
+ 6 IN    2009-2009 (n=1)  2     0     
+ 7 MA    2008-2008 (n=1)  2     0     
+ 8 MD    2007-2008 (n=2)  2     0     
+ 9 ME    2009-2009 (n=1)  2     0     
+10 MI    2008-2009 (n=2)  2     0     
+11 MN    2007-2009 (n=3)  2     0     
+12 NC    2007-2026 (n=20) 2     0     
+13 NJ    2018-2019 (n=2)  2     0     
+14 NM    2008-2008 (n=1)  2     0     
+15 NV    2005-2009 (n=5)  2     0     
+16 NY    2008-2010 (n=3)  2     0     
+17 OH    2008-2008 (n=1)  2     0     
+18 OR    2009-2009 (n=1)  2     0     
+19 PA    2008-2010 (n=3)  2     0     
+20 RI    2006-2008 (n=3)  2     0     
+21 TX    1999-1999 (n=1)  2     0     
+22 WI    2006-2009 (n=4)  2     0     
+
+GHG cap == 1 but GHG reporting < 2: 0 rows
+ACC II == 1 but CA clean cars != 1: 0 rows
+
+Saved policies_audited_extended_1998_2026.csv: 1479 rows x 53 cols.

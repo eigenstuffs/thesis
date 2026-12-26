@@ -1,0 +1,400 @@
+=================================================================
+STEP 8: LBNL JUNE 2026 RPS & CES INTEGRATION & AUDIT
+=================================================================
+
+Parsed Statewide Sales: 1479 rows | RPS-Applicable Sales: 1479 rows
+
+Unique tier labels in LBNL RPS & CES Targets (%):
+# A tibble: 70 × 2
+   tier                                   n
+   <chr>                              <int>
+ 1 Total RPS                             24
+ 2 Total CES                             11
+ 3 Solar Carve-Out                        7
+ 4 Total RPS (Wtd. Avg.)                  7
+ 5 IOUs                                   6
+ 6 Cooperatives                           4
+ 7 IOUs & competitive retailers           4
+ 8 Municipal utilities                    4
+ 9 Existing                               3
+10 Tier II                                3
+11 Total CES (Wtd. Avg.)                  3
+12 Class II                               2
+13 Coops                                  2
+14 DG Carve-Out (Wtd. Avg.)               2
+15 Other utilities                        2
+16 Solar Carve-Out (IOUs only)            2
+17 Tier I Non-Solar                       2
+18 Appalachian Power                      1
+19 Appalachian RPS (% of non-nuclear)     1
+20 Class I                                1
+21 Class I (Non-Solar)                    1
+22 Class I (Non-Thermal)                  1
+23 Class I (Solar Carve-Out)              1
+24 Class I (Thermal)                      1
+25 Class I Non-Solar                      1
+26 Class I/New                            1
+27 Class IA                               1
+28 Class II (Solar Carve-Out)             1
+29 Class II Existing RE                   1
+30 Class II MSW                           1
+# ℹ 40 more rows
+LBNL Total RPS states (n= 32 ): AZ, CA, CO, CT, DC, DE, HI, IA, IL, KS, MA, MD, ME, MI, MN, MO, MT, NC, NH, NJ, NM, NV, NY, OH, OR, PA, RI, TX, VA, VT, WA, WI 
+LBNL Total CES states (n= 16 ): CA, CO, CT, IL, MA, ME, MI, MN, NC, NE, NM, NV, NY, OR, VA, WA 
+
+LBNL National RPS/CES Demand Totals (GWh, 2010, 2015, 2020, 2024, 2025, 2026):
+# A tibble: 6 × 7
+  tier                                 `2010` `2015` `2020` `2024` `2025` `2026`
+  <chr>                                 <dbl>  <dbl>  <dbl>  <dbl>  <dbl>  <dbl>
+1 Total RPS                            1.34e5 2.41e5 3.52e5 4.47e5 4.73e5 4.91e5
+2 Non-Hydro RE (excl. hydro, MSW, non… 8.43e4 1.77e5 2.85e5 3.76e5 4.02e5 4.20e5
+3 Solar Carve-Outs                     2.95e2 4.08e3 1.21e4 2.26e4 2.52e4 2.79e4
+4 DG Carve-Outs                        2.68e2 1.17e3 2.49e3 8.31e3 9.59e3 8.41e3
+5 CES (incremental to RPS)             0      0      1.76e3 3.91e4 3.92e4 3.90e4
+6 Contribution from existing nuclear … 0      0      0      3.74e4 3.79e4 3.80e4
+
+Target Achievement Summary (non-NA state-years = 549 ):
+# A tibble: 1 × 10
+  n_obs n_states min_yr max_yr mean_ach median_ach pct_ge_95 pct_lt_80 min_ach
+  <int>    <int>  <int>  <int>    <dbl>      <dbl>     <dbl>     <dbl>   <dbl>
+1   549       32   1999   2025     94.3        100      82.1       8.9    18.1
+# ℹ 1 more variable: max_ach <dbl>
+Target Achievement non-NA count by year (2018-2025):
+# A tibble: 8 × 4
+   year n_reported mean_ach median_ach
+  <int>      <int>    <dbl>      <dbl>
+1  2018         30     97.6      100  
+2  2019         29     96.5      100  
+3  2020         25     94.7       99.7
+4  2021         28     94.7       99.7
+5  2022         30     94.3       99.9
+6  2023         30     90.8       99.9
+7  2024         26     89.7      100.0
+8  2025         10     87.1      100.0
+
+Compliance Costs structural header rows:
+  Row   1: RPS & CES Compliance Costs
+  Row  23: RPS & CES Compliance Costs (% of Average Retail Electricity Bill)
+  Row  24: States | Total RPS or Tier | 2007 | 2008 | 2009 | 2010
+CES rows in Compliance Costs: MA:CES, MA:CES-E 
+
+Compliance Costs (% of Average Retail Bill) Summary:
+# A tibble: 1 × 10
+  n_obs n_states min_yr max_yr mean_pct_bill median_pct_bill   p25   p75
+  <int>    <int>  <int>  <int>         <dbl>           <dbl> <dbl> <dbl>
+1   393       28   2007   2025          2.47            1.46  0.53  3.42
+# ℹ 2 more variables: min_pct_bill <dbl>, max_pct_bill <dbl>
+Compliance Costs by year (2015-2025):
+# A tibble: 11 × 6
+    year n_states mean_pct median_pct max_pct max_st
+   <int>    <int>    <dbl>      <dbl>   <dbl> <chr> 
+ 1  2015       23     2.18       1.95    8.3  MA    
+ 2  2016       24     2.37       2.01    7.69 MA    
+ 3  2017       24     2.53       2.54    8.2  MA    
+ 4  2018       25     2.46       2.44   10.5  MA    
+ 5  2019       24     2.79       2.48   12.4  MA    
+ 6  2020       24     3.21       2.09   13.4  MA    
+ 7  2021       23     3.55       2.17   14.1  MA    
+ 8  2022       23     3.52       2.21   13.1  MA    
+ 9  2023       23     3.84       2.14   11.6  NJ    
+10  2024       23     4.46       2.57   15.3  VA    
+11  2025       15     6.39       5.36   20.0  VA    
+
+Compliance Costs by State (mean & latest year):
+# A tibble: 28 × 6
+   abb   n_yrs yr_range  mean_pct latest_pct max_pct
+   <chr> <int> <chr>        <dbl>      <dbl>   <dbl>
+ 1 VA        5 2021-2025     9.43      20.0    20.0 
+ 2 DC       19 2007-2025     4.42      15.1    15.1 
+ 3 NJ       19 2007-2025     5.49      11.1    12   
+ 4 MA       19 2007-2025     7.39      10.1    14.1 
+ 5 RI       19 2007-2025     3.5        7.74    7.74
+ 6 MD       19 2007-2025     2.51       6.9     7.66
+ 7 CT       19 2007-2025     3.37       5.53    5.77
+ 8 ME       19 2007-2025     1.64       5.36    5.36
+ 9 CA        8 2011-2018     0.05       4.91    4.91
+10 MN        6 2010-2016     3.55       4.36    5.08
+11 DE       15 2008-2022     2.65       4.15    5.08
+12 NH       18 2008-2025     2.26       3.98    4.2 
+13 NM       13 2012-2024     3.4        3.89    5.58
+14 PA       19 2007-2025     1.12       3.58    4.13
+15 AZ       16 2010-2025     3.61       3.22    4.73
+16 WI       13 2008-2020     1.74       3.18    3.18
+17 NY        8 2017-2024     2.16       2.36    3.02
+18 VT        7 2018-2024     1.16       1.74    1.74
+19 WA       14 2012-2025     1.81       1.39    2.17
+20 IL       16 2010-2025     0.79       1.13    1.35
+21 NC       15 2010-2024     0.54       0.68    0.85
+22 CO       15 2010-2024     2.05       0.59    3.65
+23 OR       14 2011-2024     1.15       0.53    2.42
+24 OH       16 2010-2025     0.5        0.39    0.79
+25 MO       10 2016-2025     0.67       0.21    1.49
+26 TX       18 2007-2024     0.09       0.07    0.24
+27 MI       13 2010-2024     0.46      -0.82    0.92
+28 HI        1 2012-2012    -2.04      -2.04   -2.04
+
+=== LBNL CAPACITY ADDITIONS (MW-AC): RPS vs NON-RPS SHARE ===
+By Period (All Technologies):
+# A tibble: 3 × 5
+  period    `Non-RPS`   RPS total_gw rps_share_pct
+  <chr>         <dbl> <dbl>    <dbl>         <dbl>
+1 2000-2010      16.6  26.9     43.5          61.9
+2 2011-2020      85.7  74.6    160.           46.5
+3 2021-2025     114.   65.8    180.           36.5
+
+By Technology (2000-2025 total & 2021-2025 recent):
+# A tibble: 6 × 7
+  technology         `gw_all_Non-RPS` gw_all_RPS `gw_21_25_Non-RPS` gw_21_25_RPS
+  <chr>                         <dbl>      <dbl>              <dbl>        <dbl>
+1 DG Solar                     44.8        30.4             25.0         15.1   
+2 Geothermal                    0.171       1.38             0.0195       0.306 
+3 Landfill Gas                  0.821       1.37             0.0128       0.0109
+4 Other Biomass                 2.29        1.58             0.0583       0.0664
+5 Utility Scale Sol…           78.4        62.0             62.9         37.3   
+6 Wind                         90.3        70.6             26.5         13.0   
+# ℹ 2 more variables: rps_share_all_pct <dbl>, rps_share_21_25_pct <dbl>
+
+By Region (2000-2025 total & 2021-2025 recent):
+# A tibble: 7 × 7
+  region       `gw_all_Non-RPS` gw_all_RPS `gw_21_25_Non-RPS` gw_21_25_RPS
+  <chr>                   <dbl>      <dbl>              <dbl>        <dbl>
+1 California              23.1       28.7               11.3          9.66
+2 Mid-Atlantic             8.63      34.0                5.16        18.7 
+3 Midwest                 51.9       30.2               20.4          9.04
+4 Non-CA West             19.8       42.9               10.8         16.5 
+5 Northeast                3.07      20.5                2.01        10.3 
+6 Southeast               36.1        5.16              24.1          1.54
+7 Texas                   74.1        5.90              40.6          0   
+# ℹ 2 more variables: rps_share_all_pct <dbl>, rps_share_21_25_pct <dbl>
+
+=== RECONCILIATION: LBNL JUNE 2026 vs B&W & GROUP A AUDITED RPS TARGETS ===
+2000-2020 overlap correlations (n=1071):
+  cor(LBNL Total RPS, B&W raw x_RPS)       = 0.9520
+  cor(LBNL Total RPS, Group A audited RPS) = 0.9656
+  cor(LBNL Total RPS, Group A full tiers)  = 0.9852
+2000-2026 full overlap correlations (n=1377):
+  cor(LBNL Total RPS, Group A audited RPS) = 0.9766
+  cor(LBNL Total RPS, Group A full tiers)  = 0.9827
+  cor(LBNL Effective RPS, Group A audited) = 0.9711
+
+State-by-state 2026 comparison (Audited Nominal vs Audited Full-Tiers vs LBNL Total RPS vs LBNL Effective RPS vs Applicable %):
+# A tibble: 29 × 11
+   abb    year bw_rps aud_rps aud_full lbnl_rps lbnl_eff lbnl_app_sh lbnl_ces
+   <chr> <dbl>  <dbl>   <dbl>    <dbl>    <dbl>    <dbl>       <dbl>    <dbl>
+ 1 VT     2026   63      63       63      67       67          100        0  
+ 2 ME     2026   63      63       65.4    65.4     61.4         95.6      0  
+ 3 DC     2026   59      59       59      59       59          100        0  
+ 4 NY     2026   32.2    32.2     32.2    53.1     53.1         98.3      0  
+ 5 CA     2026   49.3    49.3     49.3    49.2     47.5         98.5      0  
+ 6 RI     2026   41      41       41      41       40.6         99.1      0  
+ 7 NM     2026   40      40       40      40       35.9         89.9      0  
+ 8 NJ     2026   37.5    37.5     37.5    37.5     36.6         99        0  
+ 9 MA     2026   30      30       37.1    37.1     32.9         88.7     58  
+10 MD     2026   38      38       40.5    36.0     38.4         98.1      0  
+11 NV     2026   34      34       34      34       30.3         92.9      0  
+12 HI     2026   30      30       30      30       36.6        100        0  
+13 CT     2026   29      29       34      29       29          100        0  
+14 NH     2026   25.2    25.2     25.2    25.2     23          100        0  
+15 DE     2026   25.5    25.5     25.5    25       18.8         91.9      0  
+16 IL     2026   25      25       25      25       21.8         91.7      0  
+17 MN     2026   30      30       30      25       25.0         99.9      0  
+18 CO     2026   30      30       30      23.9     19.7         99        0  
+19 VA     2026   29      29       29      20.2     14.5         72.5     45.2
+20 PA     2026   18      18       18      18       17.3         97.6      0  
+21 OR     2026   27      27       27      17.1     17.1        100        0  
+22 MI     2026   15      15       15      15       12.2        100        0  
+23 MO     2026   15      15       15      15        9.84        72.6      0  
+24 WA     2026   15      15       15      15       12.7         87.5      0  
+25 NC     2026   12.5    12.5     12.5    11.9      5.58        99.8      0  
+26 WI     2026   10      10       10      10        9.62       100        0  
+27 OH     2026    8.5     8.5      8.5     8.5      6.09        79.5      0  
+28 IA     2026   10.8     1.3      1.3     0.58     0.49        85.6      0  
+29 AZ     2026   15      15       15       0        0           58.9      0  
+   diff_aud_lbnl diff_full_lbnl
+           <dbl>          <dbl>
+ 1         -4             -4   
+ 2         -2.4            0   
+ 3          0              0   
+ 4        -21.0          -21.0 
+ 5          0.13           0.13
+ 6          0              0   
+ 7          0              0   
+ 8          0              0   
+ 9         -7.07           0   
+10          2.02           4.52
+11          0              0   
+12          0              0   
+13          0              5   
+14          0              0   
+15          0.5            0.5 
+16          0              0   
+17          5              5   
+18          6.12           6.12
+19          8.75           8.75
+20          0              0   
+21          9.9            9.9 
+22          0              0   
+23          0              0   
+24          0              0   
+25          0.6            0.6 
+26          0              0   
+27          0              0   
+28          0.72           0.72
+29         15             15   
+
+Key 2020 differences (B&W vs Audited vs LBNL June 2026):
+# A tibble: 11 × 11
+   abb    year bw_rps aud_rps aud_full lbnl_rps lbnl_eff lbnl_app_sh lbnl_ces
+   <chr> <dbl>  <dbl>   <dbl>    <dbl>    <dbl>    <dbl>       <dbl>    <dbl>
+ 1 IA     2020   10.8     1.3      1.3     0.68     0.58        86.1        0
+ 2 MD     2020   28      28       30.5    18.2     29.6         97.9        0
+ 3 MA     2020   15      16       NA      22.7     20.2         88.7       20
+ 4 OR     2020   20      20       20      13.5     13.5         79.5        0
+ 5 NH     2020   20.7    20.7     20.7    14.7     13.1        100          0
+ 6 CO     2020   30      30       30      24.2     19.4         97.8        0
+ 7 MN     2020   30      30       30      24.4     24.4         99.9        0
+ 8 NM     2020   15      20       20      18.1     16.4         90.7        0
+ 9 NY     2020   27.7    28.6     28.6    30.2     34.2         98.4        0
+10 NJ     2020   18.7    23.5     23.5    20.6     20.8         99.1        0
+11 DC     2020   21.7    20       20      20       20          100          0
+   diff_aud_lbnl diff_full_lbnl
+           <dbl>          <dbl>
+ 1          0.62           0.62
+ 2          9.85          12.4 
+ 3         -6.71          NA   
+ 4          6.48           6.48
+ 5          6              6   
+ 6          5.85           5.85
+ 7          5.6            5.6 
+ 8          1.89           1.89
+ 9         -1.65          -1.65
+10          2.9            2.9 
+11          0              0   
+
+Updated master panel with LBNL June 2026 data: 1479 rows x 247 cols.
+
+=== LBNL EMPIRICAL DIAGNOSTICS (50 States, 2000-2025) ===
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 100 observations removed because of NA values (LHS: 50, RHS: 50).
+NOTE: 100 observations removed because of NA values (LHS: 50, RHS: 50).
+NOTE: 100 observations removed because of NA values (LHS: 50, RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTES: 926 observations removed because of NA values (RHS: 926).
+       1/2 fixed-effect singletons were removed (3 observations).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 100 observations removed because of NA values (LHS: 50, RHS: 50).
+NOTE: 100 observations removed because of NA values (LHS: 50, RHS: 50).
+NOTE: 100 observations removed because of NA values (LHS: 50, RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTE: 50 observations removed because of NA values (RHS: 50).
+NOTES: 926 observations removed because of NA values (RHS: 926).
+       1/0 fixed-effect singleton was removed (1 observation).
+# A tibble: 38 × 8
+   fe                dv                 rhs                           nobs
+   <chr>             <chr>              <chr>                        <int>
+ 1 abb + region_year ln_co2_elec_pc     lbnl_nom_10pp                 1250
+ 2 abb + region_year ln_co2_elec_pc     lbnl_eff_10pp                 1250
+ 3 abb + region_year ln_co2_elec_pc     lbnl_ces_eff_10pp             1250
+ 4 abb + region_year ln_co2_total_pc    lbnl_nom_10pp                 1200
+ 5 abb + region_year ln_co2_total_pc    lbnl_eff_10pp                 1200
+ 6 abb + region_year ln_co2_total_pc    lbnl_ces_eff_10pp             1200
+ 7 abb + region_year solargen_pct       lbnl_nom_10pp                 1250
+ 8 abb + region_year solargen_pct       lbnl_eff_10pp                 1250
+ 9 abb + region_year solargen_pct       lbnl_ces_eff_10pp             1250
+10 abb + region_year windgen_pct        lbnl_nom_10pp                 1250
+11 abb + region_year windgen_pct        lbnl_eff_10pp                 1250
+12 abb + region_year windgen_pct        lbnl_ces_eff_10pp             1250
+13 abb + region_year coalgen_pct        lbnl_nom_10pp                 1250
+14 abb + region_year coalgen_pct        lbnl_eff_10pp                 1250
+15 abb + region_year coalgen_pct        lbnl_ces_eff_10pp             1250
+16 abb + region_year ln_elec_price_real lbnl_nom_10pp                 1250
+17 abb + region_year ln_elec_price_real lbnl_eff_10pp                 1250
+18 abb + region_year ln_elec_price_real lbnl_ces_eff_10pp             1250
+19 abb + region_year ln_elec_price_real lbnl_rps_cost_pct_bill (1pp)   371
+20 abb + year        ln_co2_elec_pc     lbnl_nom_10pp                 1250
+21 abb + year        ln_co2_elec_pc     lbnl_eff_10pp                 1250
+22 abb + year        ln_co2_elec_pc     lbnl_ces_eff_10pp             1250
+23 abb + year        ln_co2_total_pc    lbnl_nom_10pp                 1200
+24 abb + year        ln_co2_total_pc    lbnl_eff_10pp                 1200
+25 abb + year        ln_co2_total_pc    lbnl_ces_eff_10pp             1200
+26 abb + year        solargen_pct       lbnl_nom_10pp                 1250
+27 abb + year        solargen_pct       lbnl_eff_10pp                 1250
+28 abb + year        solargen_pct       lbnl_ces_eff_10pp             1250
+29 abb + year        windgen_pct        lbnl_nom_10pp                 1250
+30 abb + year        windgen_pct        lbnl_eff_10pp                 1250
+31 abb + year        windgen_pct        lbnl_ces_eff_10pp             1250
+32 abb + year        coalgen_pct        lbnl_nom_10pp                 1250
+33 abb + year        coalgen_pct        lbnl_eff_10pp                 1250
+34 abb + year        coalgen_pct        lbnl_ces_eff_10pp             1250
+35 abb + year        ln_elec_price_real lbnl_nom_10pp                 1250
+36 abb + year        ln_elec_price_real lbnl_eff_10pp                 1250
+37 abb + year        ln_elec_price_real lbnl_ces_eff_10pp             1250
+38 abb + year        ln_elec_price_real lbnl_rps_cost_pct_bill (1pp)   373
+       est     se t_stat  p_val
+     <dbl>  <dbl>  <dbl>  <dbl>
+ 1 -0.0612 0.0331  -1.85 0.0703
+ 2 -0.0538 0.0362  -1.49 0.143 
+ 3 -0.0582 0.0331  -1.76 0.0844
+ 4 -0.0124 0.0125  -0.99 0.327 
+ 5 -0.0104 0.0141  -0.74 0.465 
+ 6 -0.0118 0.013   -0.9  0.37  
+ 7  1.45   0.475    3.05 0.0037
+ 8  1.51   0.528    2.87 0.0061
+ 9  1.55   0.469    3.31 0.0017
+10 -1.09   1.28    -0.85 0.398 
+11 -0.992  1.34    -0.74 0.464 
+12 -0.992  1.18    -0.84 0.405 
+13 -0.295  1.46    -0.2  0.841 
+14  0.165  1.52     0.11 0.914 
+15 -0.100  1.41    -0.07 0.944 
+16 -0.0021 0.0106  -0.2  0.843 
+17  0.0029 0.0101   0.29 0.776 
+18  0.0052 0.009    0.58 0.567 
+19 -0.0011 0.0062  -0.18 0.857 
+20 -0.048  0.0297  -1.61 0.120 
+21 -0.0404 0.0307  -1.31 0.201 
+22 -0.0428 0.0287  -1.49 0.149 
+23 -0.0078 0.0124  -0.63 0.536 
+24 -0.0058 0.0132  -0.44 0.667 
+25 -0.0068 0.0124  -0.55 0.588 
+26  1.20   0.392    3.07 0.0053
+27  1.21   0.414    2.91 0.0076
+28  1.20   0.358    3.36 0.0026
+29 -1.23   1.28    -0.97 0.344 
+30 -1.24   1.33    -0.94 0.358 
+31 -1.37   1.24    -1.11 0.278 
+32  2.45   1.20     2.04 0.0522
+33  3.12   1.20     2.6  0.0156
+34  2.77   1.10     2.51 0.0193
+35  0.0029 0.0117   0.25 0.806 
+36  0.0068 0.0115   0.59 0.559 
+37  0.0084 0.0109   0.77 0.447 
+38  0.0051 0.0062   0.84 0.415 
+
+Updated validation_outcomes.csv and source_validation_log.csv with LBNL June 2026!
+Step 8 completed successfully.

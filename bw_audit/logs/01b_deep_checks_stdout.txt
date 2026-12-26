@@ -1,0 +1,316 @@
+=== 1. WHY ARE totalcons_current (TETCB) AND totalcons.enduse_current (TETXB) IDENTICAL? ===
+Max abs diff between totalcons_current and totalcons.enduse_current: 13 
+New names:
+• `` -> `...1`
+• `` -> `...5`
+• `` -> `...6`
+• `` -> `...7`
+• `` -> `...8`
+• `` -> `...9`
+MSN descriptions for TETCB, TETXB, FFTCB, ESTXB, CLTXB, NGTXB, RETCB, SOTXB, WYTXB:
+# A tibble: 9 × 9
+  ...1  MSN   Description                    Unit  ...5  ...6  ...7  ...8  ...9 
+  <lgl> <chr> <chr>                          <chr> <lgl> <lgl> <lgl> <lgl> <lgl>
+1 NA    CLTXB Coal total end-use consumption Bill… NA    NA    NA    NA    NA   
+2 NA    ESTXB Electricity total end-use con… Bill… NA    NA    NA    NA    NA   
+3 NA    FFTCB Fossil fuels total consumption Bill… NA    NA    NA    NA    NA   
+4 NA    NGTXB Natural gas total end-use con… Bill… NA    NA    NA    NA    NA   
+5 NA    RETCB Renewable energy total consum… Bill… NA    NA    NA    NA    NA   
+6 NA    SOTXB Solar energy total end-use co… Bill… NA    NA    NA    NA    NA   
+7 NA    TETCB Total energy consumption       Bill… NA    NA    NA    NA    NA   
+8 NA    TETXB Total end-use energy consumpt… Bill… NA    NA    NA    NA    NA   
+9 NA    WYTXB Wind energy total end-use con… Bill… NA    NA    NA    NA    NA   
+# A tibble: 15 × 5
+   State MSN     `2000`   `2010`   `2020`
+   <chr> <chr>    <dbl>    <dbl>    <dbl>
+ 1 CA    FFTCB  6097915  5631431  4844892
+ 2 CA    TETCB  7893262  7651772  6922764
+ 3 CA    TETXB  7893261  7651769  6922758
+ 4 DC    FFTCB    68996    57935    43519
+ 5 DC    TETCB   198048   190379   143773
+ 6 DC    TETXB   198048   190379   143773
+ 7 TX    FFTCB 11865411 10653305 11767097
+ 8 TX    TETCB 12141592 11605812 13480760
+ 9 TX    TETXB 12141588 11605804 13480752
+10 WV    FFTCB  1342231  1174120   985401
+11 WV    TETCB   736985   751538   803921
+12 WV    TETXB   736985   751538   803921
+13 WY    FFTCB   757849   805817   697108
+14 WY    TETCB   427791   541026   504390
+15 WY    TETXB   427792   541025   504391
+
+=== 2. WHY IS ffcons_current > 100% (UP TO 186%)? ===
+Rows with ffcons_current > 100%: 132 across states: IN, KY, MT, ND, NM, NV, OK, UT, WV, WY 
+# A tibble: 15 × 5
+   abb    year ffcons_current totalcons_current renewcons_current
+   <chr> <dbl>          <dbl>             <dbl>             <dbl>
+ 1 WV     2003           186.            711812              2.98
+ 2 WV     2002           182.            755537              2.15
+ 3 WV     2000           182.            736985              2.36
+ 4 WV     2005           179.            737053              3.90
+ 5 WY     2000           177.            427791              3.51
+ 6 WV     2004           176.            734849              2.83
+ 7 WV     2006           174.            760310              3.80
+ 8 WY     2001           174.            438258              3.34
+ 9 WY     2002           171.            438549              2.80
+10 WV     2007           170.            789826              3.40
+11 WY     2004           170.            450647              3.12
+12 WV     2001           169.            730823              2.08
+13 WY     2003           168.            461215              2.52
+14 WV     2008           167.            776230              4.33
+15 WY     2005           166.            456839              4.22
+# A tibble: 28 × 5
+   State MSN    `2000`  `2010`  `2020`
+   <chr> <chr>   <dbl>   <dbl>   <dbl>
+ 1 DC    ELISB  127697  131317   97230
+ 2 DC    ELNIB       0       0       0
+ 3 DC    FFTCB   68996   57935   43519
+ 4 DC    NUETB       0       0       0
+ 5 DC    RETCB    1355    1128    3024
+ 6 DC    TETCB  198048  190379  143773
+ 7 DC    TETXB  198048  190379  143773
+ 8 ND    ELISB -244110 -236086 -255058
+ 9 ND    ELNIB    2206    3820   27213
+10 ND    FFTCB  597317  621939  676876
+11 ND    NUETB       0       0       0
+12 ND    RETCB   26151   84009  176854
+13 ND    TETCB  381565  473681  625886
+14 ND    TETXB  381565  473682  625886
+15 WV    ELISB -622651 -474800 -229531
+16 WV    ELNIB       0       0       0
+17 WV    FFTCB 1342231 1174120  985401
+18 WV    NUETB       0       0       0
+19 WV    RETCB   17406   52218   48051
+20 WV    TETCB  736985  751538  803921
+21 WV    TETXB  736985  751538  803921
+22 WY    ELISB -345069 -310659 -261171
+23 WY    ELNIB       0     -88       0
+24 WY    FFTCB  757849  805817  697108
+25 WY    NUETB       0       0       0
+26 WY    RETCB   15011   45955   68452
+27 WY    TETCB  427791  541026  504390
+28 WY    TETXB  427792  541025  504391
+
+=== 3. HOW WAS z_gasoline_tax value_real COMPUTED? ===
+New names:
+• `` -> `...1`
+# A tibble: 10 × 10
+   abb   value_2000 value_2010 value_2020 value_real_2000 value_real_2010
+   <chr>      <dbl>      <dbl>      <dbl>           <dbl>           <dbl>
+ 1 HI         0.16       0.17       0.16           0.171            0.120
+ 2 MA         0.21       0.21       0.24           0.217            0.157
+ 3 CT         0.25       0.25       0.25           0.261            0.191
+ 4 NJ         0.105      0.145      0.507          0.110            0.111
+ 5 CA         0.18       0.18       0.555          0.212            0.144
+ 6 NY         0.08       0.244      0.246          0.0873           0.195
+ 7 NH         0.18       0.196      0.238          0.194            0.158
+ 8 RI         0.28       0.31       0.35           0.304            0.249
+ 9 VT         0.19       0.245      0.305          0.210            0.204
+10 CO         0.22       0.22       0.22           0.266            0.187
+# ℹ 4 more variables: value_real_2020 <dbl>, ratio_2000 <dbl>,
+#   ratio_2010 <dbl>, ratio_2020 <dbl>
+# A tibble: 10 × 10
+   abb   value_2000 value_2010 value_2020 value_real_2000 value_real_2010
+   <chr>      <dbl>      <dbl>      <dbl>           <dbl>           <dbl>
+ 1 MS         0.18       0.184      0.184           0.252           0.199
+ 2 AR         0.195      0.215      0.248           0.272           0.231
+ 3 OK         0.16       0.17       0.2             0.223           0.183
+ 4 WV         0.205      0.322      0.357           0.284           0.345
+ 5 TX         0.2        0.2        0.2             0.278           0.214
+ 6 AL         0.16       0.18       0.26            0.219           0.190
+ 7 KY         0.15       0.241      0.26            0.205           0.253
+ 8 LA         0.2        0.2        0.201           0.275           0.210
+ 9 TN         0.2        0.214      0.274           0.271           0.223
+10 SC         0.16       0.16       0.248           0.216           0.166
+# ℹ 4 more variables: value_real_2020 <dbl>, ratio_2000 <dbl>,
+#   ratio_2010 <dbl>, ratio_2020 <dbl>
+Ratio of 2020 ratio to 2000 ratio across states (is time inflation constant across states, multiplied by a state cost-of-living deflator?):
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.5515  0.6099  0.6364  0.6285  0.6455  0.6629 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.8352  0.8352  0.8352  0.8352  0.8352  0.8352 
+Correlation between state ratio_2020 and ratio_2000: 0.9206219 
+
+=== 4. CHECK EXACT REPRODUCIBILITY OF 1climatepolicy_dataprep.R ===
+New names:
+• `` -> `...1`
+Max diff climate: 0 
+Max diff co2_current: 0 
+Max diff pop: 0 
+Pop diffs > 0 count: 0 
+
+=== 5. INSPECT EIA_energy.csv & population/state_population_2010_2022.csv YEARS ===
+New names:
+• `Percent` -> `Percent...53`
+• `Absolute` -> `Absolute...54`
+• `Percent` -> `Percent...55`
+• `Absolute` -> `Absolute...56`
+EIA_energy.csv cols: State, 1970, 1971, 1972, 1973 ... 2020, Percent...53, Absolute...54, Percent...55, Absolute...56 
+EIA_emission_annual years: 1990-2020 
+New names:
+• `` -> `...6`
+• `` -> `...7`
+• `` -> `...8`
+• `` -> `...9`
+• `` -> `...10`
+• `` -> `...11`
+EIA_annual_generation_state years: 1990-2021 
+pop2 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022 
+
+=== 6. CHECK ALL 25 POLICIES 2020 STATE CODINGS (AND KEY ANOMALIES) ===
+New names:
+• `` -> `...1`
+
+Policy: climate_action_plan_21 (non-NA=50, NA=1)
+  val=1 (n=32): AR, AZ, CA, CO, CT, DE, FL, HI, IA, IL, KY, MA, MD, ME, MI, MN, MO, MT, NC, NH, NJ, NM, NV, NY, OR, PA, RI, SC, VA, VT, WA, WI
+
+Policy: community_solar (non-NA=51, NA=0)
+  val=1 (n=21): CA, CO, CT, DC, DE, HI, IL, MA, MD, ME, MN, NC, NH, NJ, NY, OR, RI, SC, VA, VT, WA
+
+Policy: environment_ca_car_emissions_standards_21 (non-NA=51, NA=0)
+  val=1 (n=15): CA, CO, CT, DC, DE, MA, MD, ME, NJ, NY, OR, PA, RI, VT, WA
+
+Policy: environment_ghg_cap_21 (non-NA=51, NA=0)
+  val=1 (n=14): CA, CT, DE, MA, MD, ME, NH, NJ, NY, PA, RI, VA, VT, WA
+
+Policy: environment_preemption_naturalgasbans (non-NA=51, NA=0)
+  val=1 (n=4): AZ, LA, OK, TN
+
+Policy: environment_publicbenefit_funds_21 (non-NA=51, NA=0)
+  val=1 (n=25): CA, CO, CT, DC, DE, HI, IL, MA, MD, ME, MI, MN, MT, NH, NJ, NM, NV, NY, OH, OR, PA, RI, VA, VT, WI
+
+Policy: fgd_21 (non-NA=51, NA=0)
+  val=1 (n=25): CA, CO, CT, DC, DE, FL, HI, IA, IL, MA, MD, ME, MI, MN, NH, NJ, NV, NY, OH, OR, PA, RI, TX, VA, WA
+
+Policy: ghg_standards_21 (non-NA=50, NA=1)
+  val=1 (n=6): CA, IL, MT, NY, OR, WA
+
+Policy: netmeter_yearadopted_21 (non-NA=51, NA=0)
+  val=1 (n=45): AK, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, RI, SC, UT, VA, VT, WA, WI, WV, WY
+
+Policy: pace_21 (non-NA=51, NA=0)
+  val=1 (n=37): AK, AL, AR, CA, CO, CT, DC, DE, FL, GA, HI, ID, KY, MA, MD, ME, MI, MN, MO, NC, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, RI, TX, UT, VA, VT, WA, WI
+
+Policy: public_building_standards (non-NA=50, NA=1)
+  val=1 (n=43): AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, NH, NJ, NV, NY, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, WA, WI, WV
+
+Policy: w_complete_streets_21 (non-NA=51, NA=0)
+  val=1 (n=7): IA, IN, MS, NJ, NM, PA, TX
+  val=2 (n=25): CA, CO, CT, FL, IL, LA, MA, MD, ME, MI, MN, MO, NC, NV, NY, OR, RI, SC, TN, UT, VA, VT, WA, WI, WV
+
+Policy: w_ee_21 (non-NA=50, NA=1)
+  val=1 (n=10): AK, DE, FL, MO, NV, OK, OR, SD, UT, VT
+  val=2 (n=25): AR, AZ, CA, CO, CT, HI, IA, IL, MA, MD, ME, MI, MN, NC, NH, NJ, NM, NY, OH, PA, RI, TX, VA, WA, WI
+
+Policy: w_environment_solar_taxcredit_21 (non-NA=50, NA=1)
+  val=1 (n=3): AK, NH, VA
+  val=2 (n=37): AZ, CA, CO, CT, DE, FL, GA, HI, IA, IN, KS, KY, LA, MA, MD, MI, MN, MO, MT, NC, ND, NE, NJ, NM, NV, NY, OH, OR, RI, SC, SD, TN, TX, UT, VT, WA, WI
+
+Policy: w_environment_state_nepas_21 (non-NA=51, NA=0)
+  val=1 (n=12): CT, DC, HI, IN, MA, MD, MT, NC, NJ, SD, VA, WI
+  val=2 (n=5): CA, GA, MN, NY, WA
+
+Policy: w_gg_rr_21 (non-NA=0, NA=51)
+
+Policy: w_ghg_targets_21 (non-NA=50, NA=1)
+  val=1 (n=10): AZ, DE, IL, LA, MI, MT, NC, NH, NM, PA
+  val=2 (n=16): CA, CO, CT, HI, MA, MD, ME, MN, NJ, NV, NY, OR, RI, VA, VT, WA
+
+Policy: w_low_income_ee_21 (non-NA=51, NA=0)
+  val=1 (n=17): AR, AZ, CO, FL, GA, ID, IN, KS, KY, MO, MS, NC, OH, SC, TN, UT, WA
+  val=2 (n=27): AK, CA, CT, DC, DE, HI, IA, IL, MA, MD, ME, MI, MN, MT, NH, NJ, NM, NV, NY, OK, OR, PA, RI, TX, VA, VT, WI
+
+Policy: w_mgpo_21 (non-NA=50, NA=1)
+  val=1 (n=13): FL, GA, KS, KY, MI, MO, NC, NE, NJ, NV, UT, WI, WY
+  val=2 (n=12): CO, CT, DE, IA, ME, MN, MT, NM, OR, VA, VT, WA
+
+Policy: w4_electric_decoupling_21 (non-NA=50, NA=1)
+  val=1 (n=7): FL, GA, IN, MS, MT, TX, UT
+  val=2 (n=13): AL, AR, AZ, IL, KS, KY, LA, MO, NC, NH, OK, SC, SD
+  val=3 (n=21): CA, CO, CT, HI, ID, MA, MD, ME, MI, MN, NJ, NM, NV, NY, OH, OR, PA, RI, VT, WA, WI
+
+Policy: w4_environment_state_rps_21 (non-NA=51, NA=0)
+  val=1 (n=8): IN, KS, ND, OK, SC, SD, UT, VA
+  val=2 (n=23): AZ, CT, DE, IA, IL, MA, MD, ME, MI, MN, MO, MT, NC, NH, NJ, NV, OH, OR, PA, RI, TX, VT, WI
+  val=3 (n=7): CA, CO, DC, HI, NM, NY, WA
+
+Policy: w4_gas_decoupling_21 (non-NA=50, NA=1)
+  val=1 (n=5): KS, MS, MT, NM, SC
+  val=2 (n=9): AL, CO, IA, KY, OH, OK, SD, TN, UT
+  val=3 (n=24): AR, AZ, CA, CT, GA, ID, IL, MA, MD, MI, MN, NC, NH, NJ, NV, NY, OR, PA, RI, VA, VT, WA, WI, WY
+
+Policy: x_eers (non-NA=51, NA=0)
+  nonzero n=24, range=[0.10, 2.90], top5: MA=2.9, RI=2.6, AZ=2.5, ME=2.4, VT=2.1
+
+Policy: x_rps_targets_bindingonly (non-NA=51, NA=0)
+  nonzero n=30, range=[5.40, 58.37], top5: VT=58.37, ME=44, CA=33, CO=30, HI=30
+
+=== 7. CHECK WHICH STATES HAVE NA IN policies_updated.csv (1998-2020) ===
+Rows with is.na(abb) in policies_updated.csv (1998-2020): 15 
+# A tibble: 15 × 5
+   abb    year community_solar environment_ghg_cap_21 environment_preemption_n…¹
+   <chr> <dbl>           <dbl>                  <dbl>                      <dbl>
+ 1 <NA>   2006              NA                     NA                         NA
+ 2 <NA>   2007              NA                     NA                         NA
+ 3 <NA>   2008              NA                     NA                         NA
+ 4 <NA>   2009              NA                     NA                         NA
+ 5 <NA>   2010              NA                     NA                         NA
+ 6 <NA>   2011              NA                     NA                         NA
+ 7 <NA>   2012              NA                     NA                         NA
+ 8 <NA>   2013              NA                     NA                         NA
+ 9 <NA>   2014              NA                     NA                         NA
+10 <NA>   2015              NA                     NA                         NA
+11 <NA>   2016              NA                     NA                         NA
+12 <NA>   2017              NA                     NA                         NA
+13 <NA>   2018              NA                     NA                         NA
+14 <NA>   2019              NA                     NA                         NA
+15 <NA>   2020              NA                     NA                         NA
+# ℹ abbreviated name: ¹​environment_preemption_naturalgasbans
+
+=== 8. CHECK DC IN ALL POLICIES (2020) ===
+# A tibble: 25 × 4
+   abb    year policy                                    val_2020
+   <chr> <dbl> <chr>                                        <dbl>
+ 1 DC     2020 climate_action_plan_21                      NA    
+ 2 DC     2020 community_solar                              1    
+ 3 DC     2020 environment_ca_car_emissions_standards_21    1    
+ 4 DC     2020 environment_ghg_cap_21                       0    
+ 5 DC     2020 environment_preemption_naturalgasbans        0    
+ 6 DC     2020 environment_publicbenefit_funds_21           1    
+ 7 DC     2020 fgd_21                                       1    
+ 8 DC     2020 ghg_standards_21                            NA    
+ 9 DC     2020 netmeter_yearadopted_21                      1    
+10 DC     2020 pace_21                                      1    
+11 DC     2020 public_building_standards                    1    
+12 DC     2020 w_complete_streets_21                        0    
+13 DC     2020 w_ee_21                                     NA    
+14 DC     2020 w_environment_solar_taxcredit_21            NA    
+15 DC     2020 w_environment_state_nepas_21                 1    
+16 DC     2020 w_gg_rr_21                                  NA    
+17 DC     2020 w_ghg_targets_21                            NA    
+18 DC     2020 w_low_income_ee_21                           2    
+19 DC     2020 w_mgpo_21                                   NA    
+20 DC     2020 w4_electric_decoupling_21                   NA    
+21 DC     2020 w4_environment_state_rps_21                  3    
+22 DC     2020 w4_gas_decoupling_21                        NA    
+23 DC     2020 x_eers                                       0    
+24 DC     2020 x_rps_targets_bindingonly                   21.7  
+25 DC     2020 z_gasoline_tax                               0.225
+
+=== 9. CHECK IF DROPPING DC CHANGES B&W MAIN ESTIMATES ===
+Warning message:
+There were 3 warnings in `mutate()`.
+The first warning was:
+ℹ In argument: `across(all_of(dvs1), ~log(.))`.
+Caused by warning in `log()`:
+! NaNs produced
+ℹ Run `dplyr::last_dplyr_warnings()` to see the 2 remaining warnings. 
+co2percapita_current           | SRY 51: -0.1127 (t=-3.01) | SRY 50: -0.1139 (t=-2.97) | SY 51: -0.1275 (t=-2.46) | SY 50: -0.1335 (t=-2.61)
+co2totaleiapercapita_current   | SRY 51: -0.0417 (t=-2.57) | SRY 50: -0.0385 (t=-2.37) | SY 51: -0.0343 (t=-1.67) | SY 50: -0.0343 (t=-1.66)
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 50 observations removed because of NA values (LHS: 50).
+electricityprice_current       | SRY 51:  0.0179 (t= 0.71) | SRY 50:  0.0174 (t= 0.69) | SY 51:  0.0012 (t= 0.05) | SY 50:  0.0016 (t= 0.06)
+gdppercapita_current           | SRY 51: -0.0410 (t=-1.54) | SRY 50: -0.0428 (t=-1.58) | SY 51: -0.0259 (t=-1.02) | SY 50: -0.0263 (t=-1.02)
+jobspercapita_current          | SRY 51: -0.0118 (t=-1.66) | SRY 50: -0.0116 (t=-1.62) | SY 51: -0.0004 (t=-0.05) | SY 50: -0.0003 (t=-0.03)

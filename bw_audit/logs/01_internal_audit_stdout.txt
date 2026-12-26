@@ -1,0 +1,1186 @@
+=================================================================
+PHASE 1: INTERNAL AUDIT OF BERGQUIST & WARSHAW (2023)
+=================================================================
+
+--- 1. RAW POLICY FILES INVENTORY & INTEGRITY ---
+New names:
+• `` -> `...1`
+New names:
+• `` -> `...1`
+policies_long.csv rows: 40025 | unique variables: 26 
+policies_long.csv variables:
+ [1] "climate_action_plan_21"                   
+ [2] "community_solar"                          
+ [3] "environment_CA_car_emissions_standards_21"
+ [4] "environment_ghg_cap_21"                   
+ [5] "environment_preemption_naturalgasbans"    
+ [6] "environment_publicbenefit_funds_21"       
+ [7] "environment_utility_deregulation_21"      
+ [8] "fgd_21"                                   
+ [9] "ghg_standards_21"                         
+[10] "netmeter_yearadopted_21"                  
+[11] "pace_21"                                  
+[12] "public_building_standards"                
+[13] "w_complete_streets_21"                    
+[14] "w_ee_21"                                  
+[15] "w_Environment_Solar_TaxCredit_21"         
+[16] "w_environment_state_nepas_21"             
+[17] "w_gg_rr_21"                               
+[18] "w_ghg_targets_21"                         
+[19] "w_low_income_ee_21"                       
+[20] "w_mgpo_21"                                
+[21] "w4_electric_decoupling_21"                
+[22] "w4_environment_state_rps_21"              
+[23] "w4_gas_decoupling_21"                     
+[24] "x_eers"                                   
+[25] "x_RPS_targets_bindingonly"                
+[26] "z_gasoline_tax"                           
+policies_long.csv drop column values:
+
+ <NA> 
+40025 
+policies_long.csv abbs (n= 52 ):
+ [1] "AK" "AL" "AR" "AZ" "CA" "CO" "CT" "DC" "DE" "FL" "GA" "HI" "IA" "ID" "IL"
+[16] "IN" "KS" "KY" "LA" "MA" "MD" "ME" "MI" "MN" "MO" "MS" "MT" "NC" "ND" "NE"
+[31] "NH" "NJ" "NM" "NV" "NY" "OH" "OK" "OR" "PA" "RI" "SC" "SD" "TN" "TX" "UT"
+[46] "VA" "VT" "WA" "WI" "WV" "WY" NA  
+
+policies_updated.csv rows: 3636 | cols: 28 
+policies_updated.csv years: 1950 to 2020 
+policies_updated.csv abbs (n= 52 ):
+ [1] "AK" "AL" "AR" "AZ" "CA" "CO" "CT" "DC" "DE" "FL" "GA" "HI" "IA" "ID" "IL"
+[16] "IN" "KS" "KY" "LA" "MA" "MD" "ME" "MI" "MN" "MO" "MS" "MT" "NC" "ND" "NE"
+[31] "NH" "NJ" "NM" "NV" "NY" "OH" "OK" "OR" "PA" "RI" "SC" "SD" "TN" "TX" "UT"
+[46] "VA" "VT" "WA" "WI" "WV" "WY" NA  
+
+Variables where value != value_real in policies_long.csv:
+# A tibble: 1 × 2
+  variable           n
+  <chr>          <int>
+1 z_gasoline_tax  3596
+Rows where is.na(value) != is.na(value_real): 0 
+
+z_gasoline_tax value_real/value ratio (1998-2020):
+# A tibble: 23 × 7
+    year     n min_ratio max_ratio spread mean_nom mean_real
+   <dbl> <int>     <dbl>     <dbl>  <dbl>    <dbl>     <dbl>
+ 1  1998    51     1.07      1.48   0.412    0.189     0.249
+ 2  1999    48     1.06      1.45   0.392    0.188     0.241
+ 3  2000    51     1.03      1.40   0.367    0.190     0.235
+ 4  2001    51     1.01      1.36   0.358    0.190     0.229
+ 5  2002    51     0.973     1.34   0.367    0.191     0.225
+ 6  2003    51     0.938     1.31   0.370    0.204     0.233
+ 7  2004    51     0.880     1.27   0.388    0.207     0.228
+ 8  2005    51     0.820     1.22   0.401    0.210     0.222
+ 9  2006    51     0.777     1.18   0.398    0.216     0.219
+10  2007    51     0.740     1.14   0.395    0.218     0.213
+11  2008    51     0.713     1.09   0.380    0.219     0.206
+12  2009    51     0.716     1.10   0.382    0.219     0.207
+13  2010    51     0.705     1.08   0.376    0.223     0.208
+14  2011    51     0.683     1.05   0.364    0.230     0.208
+15  2012    51     0.669     1.03   0.357    0.230     0.204
+16  2013    51     0.656     1.01   0.350    0.236     0.204
+17  2014    51     0.643     0.986  0.343    0.242     0.205
+18  2015    51     0.642     0.985  0.343    0.247     0.209
+19  2016    51     0.634     0.972  0.338    0.253     0.212
+20  2017    51     0.621     0.952  0.331    0.261     0.213
+21  2018    51     0.606     0.930  0.324    0.269     0.215
+22  2019    51     0.596     0.913  0.318    0.273     0.214
+23  2020    51     0.589     0.903  0.314    0.289     0.224
+Any year with non-constant deflation ratio across states (spread > 1e-4)?
+# A tibble: 71 × 7
+    year     n min_ratio max_ratio spread mean_nom mean_real
+   <dbl> <int>     <dbl>     <dbl>  <dbl>    <dbl>     <dbl>
+ 1  1950    48      8.35     16.9   8.57    0.0518     0.620
+ 2  1951    35      7.73     15.7   7.94    0.0539     0.607
+ 3  1952    48      7.57     15.3   7.78    0.0528     0.569
+ 4  1953    51      7.51     15.2   7.71    0.0522     0.554
+ 5  1954    51      7.47     15.1   7.68    0.0533     0.562
+ 6  1955    51      7.50     15.2   7.71    0.0536     0.568
+ 7  1956    51      7.39     15.0   7.60    0.0574     0.595
+ 8  1957    51      7.14     14.5   7.33    0.0574     0.574
+ 9  1958    51      6.95     14.1   7.14    0.0586     0.570
+10  1959    51      6.89     14.0   7.08    0.0590     0.568
+11  1960    51      6.78     13.7   6.97    0.0602     0.569
+12  1961    51      6.67     13.1   6.46    0.0610     0.565
+13  1962    51      6.56     12.7   6.18    0.0626     0.559
+14  1963    51      6.50     11.8   5.34    0.0626     0.547
+15  1964    51      6.37     11.4   5.04    0.0632     0.533
+16  1965    51      6.15     10.6   4.50    0.0633     0.508
+17  1966    51      5.85      9.87  4.02    0.0646     0.489
+18  1967    51      5.57      9.26  3.69    0.0648     0.466
+19  1968    51      5.27      8.46  3.20    0.0668     0.449
+20  1969    51      4.87      7.61  2.74    0.0677     0.417
+21  1970    51      4.60      6.96  2.36    0.0712     0.410
+22  1971    51      4.36      6.53  2.16    0.0717     0.389
+23  1972    51      4.13      6.14  2.01    0.0736     0.376
+24  1973    51      3.83      5.61  1.78    0.0763     0.360
+25  1974    51      3.47      4.96  1.49    0.0773     0.328
+26  1975    51      3.21      4.49  1.28    0.0777     0.303
+27  1976    51      3.03      4.18  1.15    0.0801     0.293
+28  1977    51      2.83      3.87  1.03    0.0808     0.273
+29  1978    51      2.63      3.55  0.920   0.0835     0.260
+30  1979    51      2.38      3.19  0.810   0.0835     0.234
+# ℹ 41 more rows
+New names:
+• `` -> `...18`
+• `` -> `...19`
+• `` -> `...20`
+# A tibble: 26 × 13
+   variable                                  n_states has_DC min_yr max_yr
+   <chr>                                        <int> <lgl>   <int>  <int>
+ 1 climate_action_plan_21                          50 FALSE    1990   2020
+ 2 community_solar                                 52 TRUE     2008   2022
+ 3 environment_CA_car_emissions_standards_21       51 TRUE     2002   2021
+ 4 environment_ghg_cap_21                          52 TRUE     2006   2020
+ 5 environment_preemption_naturalgasbans           52 TRUE     2020   2021
+ 6 environment_publicbenefit_funds_21              51 TRUE     1996   2020
+ 7 environment_utility_deregulation_21             51 TRUE     1996   2020
+ 8 fgd_21                                          51 TRUE     1990   2020
+ 9 ghg_standards_21                                50 FALSE    1990   2020
+10 netmeter_yearadopted_21                         51 TRUE     1990   2020
+11 pace_21                                         51 TRUE     1975   2020
+12 public_building_standards                       51 TRUE     2000   2020
+13 w_complete_streets_21                           51 TRUE     1970   2020
+14 w_ee_21                                         50 FALSE    1990   2020
+15 w_Environment_Solar_TaxCredit_21                50 FALSE    1975   2020
+16 w_environment_state_nepas_21                    51 TRUE     1969   2020
+17 w_gg_rr_21                                      50 FALSE    1990   2020
+18 w_ghg_targets_21                                50 FALSE    1990   2020
+19 w_low_income_ee_21                              51 TRUE     2017   2020
+20 w_mgpo_21                                       50 FALSE    1990   2020
+21 w4_electric_decoupling_21                       50 FALSE    1990   2020
+22 w4_environment_state_rps_21                     51 TRUE     1982   2020
+23 w4_gas_decoupling_21                            50 FALSE    1990   2020
+24 x_eers                                          51 TRUE     2000   2020
+25 x_RPS_targets_bindingonly                       51 TRUE     1990   2020
+26 z_gasoline_tax                                  51 TRUE     1950   2020
+   first_nonzero_yr last_change_yr n_98_20_na min_val_98_20 max_val_98_20
+              <int>          <int>      <int>         <dbl>         <dbl>
+ 1             1994           2019          0          0            1    
+ 2             2008           2021         13          0            1    
+ 3             2002           2021          0          0            1    
+ 4             2006           2020         15          0            1    
+ 5             2020           2021          1          0            1    
+ 6             1996           2019          0          0            1    
+ 7             1996           2007          0          0            1    
+ 8             1997           2010          0          0            1    
+ 9             1997           2009          0          0            1    
+10             1990           2014          0          0            1    
+11             1976           2020          0          0            1    
+12             2000           2013          1          0            1    
+13             1971           2020          0          0            2    
+14             1990           2020          0          0            2    
+15             1975           2015          0          0            2    
+16             1970           1991          0          0            2    
+17             2006           2010        100          0            2    
+18             2001           2020          0          0            2    
+19             2017           2020          0          0            2    
+20             2001           2020          0          0            2    
+21             1990           2019          0          0            3    
+22             1982           2019          0          0            3    
+23             1990           2019          0          0            3    
+24             2000           2020          0          0            2.9  
+25             1990           2020          1          0           58.4  
+26             1950           2020          3          0.04         0.582
+   n_reversals_98_20 n_diff_raw_vs_long n_diff_long_vs_wide_98_20
+               <int>              <int>                     <int>
+ 1                 1                  0                         0
+ 2                 0                103                         0
+ 3                 3                 51                         0
+ 4                 1                  0                         0
+ 5                 0                 51                         0
+ 6                 0                  0                         0
+ 7                 1                  0                        NA
+ 8                 0                  0                         0
+ 9                 0                  0                         0
+10                 0                  0                         0
+11                 0                  0                         0
+12                 0                  0                         0
+13                 0                  0                         0
+14                 1                  0                         0
+15                 1                  0                         0
+16                 0                  0                         0
+17                 0                  0                         0
+18                 1                  0                         0
+19                 0                  0                         0
+20                 0                  0                         0
+21                 0                  0                         0
+22                 2                  0                         0
+23                 2                  0                         0
+24                 2                  0                         0
+25                 6                  0                         0
+26                56                  0                         0
+
+--- Detailed raw vs policies_long discrepancies ---
+# A tibble: 3 × 5
+  variable                                  year_98_plus raw_na long_na     n
+  <chr>                                     <lgl>        <lgl>  <lgl>   <int>
+1 community_solar                           TRUE         FALSE  TRUE      103
+2 environment_CA_car_emissions_standards_21 TRUE         FALSE  TRUE       51
+3 environment_preemption_naturalgasbans     TRUE         FALSE  TRUE       51
+Sample 1998+ raw vs long diffs:
+# A tibble: 40 × 6
+   abb    year raw_num long_val long_real variable       
+   <chr> <dbl>   <dbl>    <dbl>     <dbl> <chr>          
+ 1 AK     2021       0       NA        NA community_solar
+ 2 AK     2022       0       NA        NA community_solar
+ 3 AL     2021       0       NA        NA community_solar
+ 4 AL     2022       0       NA        NA community_solar
+ 5 AR     2021       0       NA        NA community_solar
+ 6 AR     2022       0       NA        NA community_solar
+ 7 AZ     2021       0       NA        NA community_solar
+ 8 AZ     2022       0       NA        NA community_solar
+ 9 CA     2021       1       NA        NA community_solar
+10 CA     2022       1       NA        NA community_solar
+11 CO     2021       1       NA        NA community_solar
+12 CO     2022       1       NA        NA community_solar
+13 CT     2021       1       NA        NA community_solar
+14 CT     2022       1       NA        NA community_solar
+15 DC     2021       1       NA        NA community_solar
+16 DC     2022       1       NA        NA community_solar
+17 DE     2021       1       NA        NA community_solar
+18 DE     2022       1       NA        NA community_solar
+19 FL     2021       0       NA        NA community_solar
+20 FL     2022       0       NA        NA community_solar
+21 GA     2021       0       NA        NA community_solar
+22 GA     2022       0       NA        NA community_solar
+23 HI     2021       1       NA        NA community_solar
+24 HI     2022       1       NA        NA community_solar
+25 IA     2021       0       NA        NA community_solar
+26 IA     2022       0       NA        NA community_solar
+27 ID     2021       0       NA        NA community_solar
+28 ID     2022       0       NA        NA community_solar
+29 IL     2021       1       NA        NA community_solar
+30 IL     2022       1       NA        NA community_solar
+31 IN     2021       0       NA        NA community_solar
+32 IN     2022       0       NA        NA community_solar
+33 KS     2021       0       NA        NA community_solar
+34 KS     2022       0       NA        NA community_solar
+35 KY     2021       0       NA        NA community_solar
+36 KY     2022       0       NA        NA community_solar
+37 LA     2021       0       NA        NA community_solar
+38 LA     2022       0       NA        NA community_solar
+39 MA     2021       1       NA        NA community_solar
+40 MA     2022       1       NA        NA community_solar
+
+--- Detailed policy reversals (non-gas-tax) ---
+# A tibble: 25 × 7
+   abb    year prev_yr prev_val new_val variable                           type 
+   <chr> <int>   <int>    <dbl>   <dbl> <chr>                              <chr>
+ 1 AK     2019    2018     1       0    climate_action_plan_21             reve…
+ 2 AZ     2012    2011     1       0    environment_CA_car_emissions_stan… reve…
+ 3 FL     2013    2012     1       0    environment_CA_car_emissions_stan… reve…
+ 4 NM     2013    2012     1       0    environment_CA_car_emissions_stan… reve…
+ 5 NJ     2012    2011     1       0    environment_ghg_cap_21             reve…
+ 6 MT     2007    2006     1       0    environment_utility_deregulation_… reve…
+ 7 IN     2015    2014     2       0    w_ee_21                            reve…
+ 8 LA     2008    2007     2       0    w_Environment_Solar_TaxCredit_21   reve…
+ 9 NY     1991    1990     2       1    w_Environment_Solar_TaxCredit_21   reve…
+10 FL     2011    2010     1       0    w_ghg_targets_21                   reve…
+11 CA     1996    1995     3       0    w4_electric_decoupling_21          reve…
+12 ME     1994    1993     3       0    w4_electric_decoupling_21          reve…
+13 KS     2015    2014     2       1    w4_environment_state_rps_21        reve…
+14 WV     2015    2014     2       0    w4_environment_state_rps_21        reve…
+15 AR     2011    2010     2       1    w4_gas_decoupling_21               reve…
+16 CA     1996    1995     3       0    w4_gas_decoupling_21               reve…
+17 NV     2001    2000     1       0    w4_gas_decoupling_21               reve…
+18 IA     2019    2018     1.2     0.9  x_eers                             reve…
+19 IN     2015    2014     1.1     0    x_eers                             reve…
+20 CT     2006    2005     6       5    x_RPS_targets_bindingonly          reve…
+21 KS     2015    2014    10       0    x_RPS_targets_bindingonly          reve…
+22 NH     2012    2011     9.58    5.55 x_RPS_targets_bindingonly          reve…
+23 NV     2005    2004     6.2     6    x_RPS_targets_bindingonly          reve…
+24 NY     2017    2016    29      26.3  x_RPS_targets_bindingonly          reve…
+25 TX     2009    2008     4       3.2  x_RPS_targets_bindingonly          reve…
+
+--- Earliest adoption years per policy (check for impossible years!) ---
+# A tibble: 148 × 4
+    variable                                  abb   first_yr first_val
+    <chr>                                     <chr>    <dbl>     <dbl>
+  1 climate_action_plan_21                    IL        1994       1  
+  2 climate_action_plan_21                    HI        1998       1  
+  3 climate_action_plan_21                    DE        2000       1  
+  4 climate_action_plan_21                    MO        2002       1  
+  5 climate_action_plan_21                    RI        2002       1  
+  6 climate_action_plan_21                    MA        2004       1  
+  7 community_solar                           MA        2008       1  
+  8 community_solar                           ME        2009       1  
+  9 community_solar                           WA        2009       1  
+ 10 community_solar                           CO        2010       1  
+ 11 community_solar                           DE        2010       1  
+ 12 community_solar                           VT        2012       1  
+ 13 environment_CA_car_emissions_standards_21 CA        2002       1  
+ 14 environment_CA_car_emissions_standards_21 CT        2004       1  
+ 15 environment_CA_car_emissions_standards_21 NJ        2004       1  
+ 16 environment_CA_car_emissions_standards_21 MA        2005       1  
+ 17 environment_CA_car_emissions_standards_21 ME        2005       1  
+ 18 environment_CA_car_emissions_standards_21 NY        2005       1  
+ 19 environment_ghg_cap_21                    CT        2006       1  
+ 20 environment_ghg_cap_21                    DE        2006       1  
+ 21 environment_ghg_cap_21                    ME        2006       1  
+ 22 environment_ghg_cap_21                    NH        2006       1  
+ 23 environment_ghg_cap_21                    NJ        2006       1  
+ 24 environment_ghg_cap_21                    NY        2006       1  
+ 25 environment_preemption_naturalgasbans     AZ        2020       1  
+ 26 environment_preemption_naturalgasbans     LA        2020       1  
+ 27 environment_preemption_naturalgasbans     OK        2020       1  
+ 28 environment_preemption_naturalgasbans     TN        2020       1  
+ 29 environment_publicbenefit_funds_21        CA        1996       1  
+ 30 environment_publicbenefit_funds_21        NY        1996       1  
+ 31 environment_publicbenefit_funds_21        RI        1996       1  
+ 32 environment_publicbenefit_funds_21        IL        1997       1  
+ 33 environment_publicbenefit_funds_21        MA        1997       1  
+ 34 environment_publicbenefit_funds_21        ME        1997       1  
+ 35 environment_utility_deregulation_21       OH        1996       1  
+ 36 environment_utility_deregulation_21       PA        1996       1  
+ 37 environment_utility_deregulation_21       RI        1996       1  
+ 38 environment_utility_deregulation_21       IL        1997       1  
+ 39 environment_utility_deregulation_21       MT        1997       1  
+ 40 environment_utility_deregulation_21       NY        1997       1  
+ 41 fgd_21                                    CA        1997       1  
+ 42 fgd_21                                    IL        1997       1  
+ 43 fgd_21                                    MA        1997       1  
+ 44 fgd_21                                    ME        1997       1  
+ 45 fgd_21                                    CT        1998       1  
+ 46 fgd_21                                    NY        1998       1  
+ 47 ghg_standards_21                          OR        1997       1  
+ 48 ghg_standards_21                          WA        2004       1  
+ 49 ghg_standards_21                          CA        2006       1  
+ 50 ghg_standards_21                          MT        2007       1  
+ 51 ghg_standards_21                          IL        2009       1  
+ 52 ghg_standards_21                          NY        2009       1  
+ 53 netmeter_yearadopted_21                   IA        1990       1  
+ 54 netmeter_yearadopted_21                   MN        1990       1  
+ 55 netmeter_yearadopted_21                   OK        1990       1  
+ 56 netmeter_yearadopted_21                   ND        1991       1  
+ 57 netmeter_yearadopted_21                   WI        1992       1  
+ 58 netmeter_yearadopted_21                   CA        1995       1  
+ 59 pace_21                                   HI        1976       1  
+ 60 pace_21                                   CA        2007       1  
+ 61 pace_21                                   MD        2009       1  
+ 62 pace_21                                   NC        2009       1  
+ 63 pace_21                                   NM        2009       1  
+ 64 pace_21                                   NV        2009       1  
+ 65 public_building_standards                 MD        2000       1  
+ 66 public_building_standards                 OR        2000       1  
+ 67 public_building_standards                 MN        2001       1  
+ 68 public_building_standards                 NY        2001       1  
+ 69 public_building_standards                 TX        2001       1  
+ 70 public_building_standards                 NJ        2002       1  
+ 71 w4_electric_decoupling_21                 AL        1990       2  
+ 72 w4_electric_decoupling_21                 CA        1990       3  
+ 73 w4_electric_decoupling_21                 ME        1991       3  
+ 74 w4_electric_decoupling_21                 CT        1998       1  
+ 75 w4_electric_decoupling_21                 MN        1999       1  
+ 76 w4_electric_decoupling_21                 NH        2000       1  
+ 77 w4_environment_state_rps_21               IA        1982       2  
+ 78 w4_environment_state_rps_21               NJ        1991       2  
+ 79 w4_environment_state_rps_21               AZ        1996       2  
+ 80 w4_environment_state_rps_21               MA        1997       2  
+ 81 w4_environment_state_rps_21               NV        1997       2  
+ 82 w4_environment_state_rps_21               CT        1998       2  
+ 83 w4_gas_decoupling_21                      AL        1990       2  
+ 84 w4_gas_decoupling_21                      CA        1990       3  
+ 85 w4_gas_decoupling_21                      NV        1990       1  
+ 86 w4_gas_decoupling_21                      CT        1998       1  
+ 87 w4_gas_decoupling_21                      MN        1999       1  
+ 88 w4_gas_decoupling_21                      NH        2000       1  
+ 89 w_Environment_Solar_TaxCredit_21          IN        1975       2  
+ 90 w_Environment_Solar_TaxCredit_21          MA        1975       2  
+ 91 w_Environment_Solar_TaxCredit_21          VT        1975       1  
+ 92 w_Environment_Solar_TaxCredit_21          HI        1976       2  
+ 93 w_Environment_Solar_TaxCredit_21          NH        1976       1  
+ 94 w_Environment_Solar_TaxCredit_21          SD        1976       2  
+ 95 w_complete_streets_21                     OR        1971       2  
+ 96 w_complete_streets_21                     FL        1984       2  
+ 97 w_complete_streets_21                     RI        1997       2  
+ 98 w_complete_streets_21                     CA        2001       2  
+ 99 w_complete_streets_21                     VA        2004       2  
+100 w_complete_streets_21                     IL        2007       2  
+101 w_ee_21                                   FL        1990       1  
+102 w_ee_21                                   TX        1999       2  
+103 w_ee_21                                   VT        2000       1  
+104 w_ee_21                                   CA        2004       2  
+105 w_ee_21                                   CT        2005       2  
+106 w_ee_21                                   NV        2005       1  
+107 w_environment_state_nepas_21              CA        1970       2  
+108 w_environment_state_nepas_21              MT        1971       1  
+109 w_environment_state_nepas_21              NC        1971       1  
+110 w_environment_state_nepas_21              WA        1971       2  
+111 w_environment_state_nepas_21              IN        1972       1  
+112 w_environment_state_nepas_21              WI        1972       1  
+113 w_gg_rr_21                                CA        2006       2  
+114 w_gg_rr_21                                AL        2007       1  
+115 w_gg_rr_21                                AZ        2007       1  
+116 w_gg_rr_21                                CO        2007       1  
+117 w_gg_rr_21                                GA        2007       1  
+118 w_gg_rr_21                                HI        2007       1  
+119 w_ghg_targets_21                          NH        2001       1  
+120 w_ghg_targets_21                          RI        2001       1  
+121 w_ghg_targets_21                          VA        2001       1  
+122 w_ghg_targets_21                          VT        2001       1  
+123 w_ghg_targets_21                          NY        2002       1  
+124 w_ghg_targets_21                          ME        2003       2  
+125 w_low_income_ee_21                        AK        2017       2  
+126 w_low_income_ee_21                        AR        2017       1  
+127 w_low_income_ee_21                        AZ        2017       1  
+128 w_low_income_ee_21                        CA        2017       2  
+129 w_low_income_ee_21                        CO        2017       1  
+130 w_low_income_ee_21                        CT        2017       2  
+131 w_mgpo_21                                 IA        2001       2  
+132 w_mgpo_21                                 MN        2001       2  
+133 w_mgpo_21                                 WA        2001       2  
+134 w_mgpo_21                                 CT        2003       2  
+135 w_mgpo_21                                 MT        2003       2  
+136 w_mgpo_21                                 NM        2004       2  
+137 x_RPS_targets_bindingonly                 IA        1990       1.3
+138 x_RPS_targets_bindingonly                 AZ        1999       0.2
+139 x_RPS_targets_bindingonly                 WI        1999       2.2
+140 x_RPS_targets_bindingonly                 ME        2000      30  
+141 x_RPS_targets_bindingonly                 CT        2001       6  
+142 x_RPS_targets_bindingonly                 NJ        2001       3  
+143 x_eers                                    TX        2000       0.1
+144 x_eers                                    VT        2000       1  
+145 x_eers                                    CA        2004       1  
+146 x_eers                                    HI        2004       1  
+147 x_eers                                    WA        2006       1  
+148 x_eers                                    CT        2007       1  
+
+--- Missingness & non-zero count in policies_long (1998-2020) ---
+# A tibble: 25 × 10
+   variable                                  n_rows n_states min_yr max_yr
+   <chr>                                      <int>    <int>  <dbl>  <dbl>
+ 1 climate_action_plan_21                      1150       50   1998   2020
+ 2 community_solar                              676       52   2008   2020
+ 3 environment_CA_car_emissions_standards_21    969       51   2002   2020
+ 4 environment_ghg_cap_21                       780       52   2006   2020
+ 5 environment_preemption_naturalgasbans         52       52   2020   2020
+ 6 environment_publicbenefit_funds_21          1173       51   1998   2020
+ 7 fgd_21                                      1173       51   1998   2020
+ 8 ghg_standards_21                            1150       50   1998   2020
+ 9 netmeter_yearadopted_21                     1173       51   1998   2020
+10 pace_21                                     1173       51   1998   2020
+11 public_building_standards                   1071       51   2000   2020
+12 w4_electric_decoupling_21                   1150       50   1998   2020
+13 w4_environment_state_rps_21                 1173       51   1998   2020
+14 w4_gas_decoupling_21                        1150       50   1998   2020
+15 w_Environment_Solar_TaxCredit_21            1150       50   1998   2020
+16 w_complete_streets_21                       1173       51   1998   2020
+17 w_ee_21                                     1150       50   1998   2020
+18 w_environment_state_nepas_21                1173       51   1998   2020
+19 w_gg_rr_21                                  1150       50   1998   2020
+20 w_ghg_targets_21                            1150       50   1998   2020
+21 w_low_income_ee_21                           204       51   2017   2020
+22 w_mgpo_21                                   1150       50   1998   2020
+23 x_RPS_targets_bindingonly                   1173       51   1998   2020
+24 x_eers                                      1071       51   2000   2020
+25 z_gasoline_tax                              1173       51   1998   2020
+   n_na_val_real yr_first_non_na yr_last_non_na n_states_2020_non_na
+           <int>           <dbl>          <dbl>                <int>
+ 1             0            1998           2020                   50
+ 2            13            2008           2020                   51
+ 3             0            2002           2020                   51
+ 4            15            2006           2020                   51
+ 5             1            2020           2020                   51
+ 6             0            1998           2020                   51
+ 7             0            1998           2020                   51
+ 8             0            1998           2020                   50
+ 9             0            1998           2020                   51
+10             0            1998           2020                   51
+11             1            2000           2020                   50
+12             0            1998           2020                   50
+13             0            1998           2020                   51
+14             0            1998           2020                   50
+15             0            1998           2020                   50
+16             0            1998           2020                   51
+17             0            1998           2020                   50
+18             0            1998           2020                   51
+19           100            1998           2018                    0
+20             0            1998           2020                   50
+21             0            2017           2020                   51
+22             0            1998           2020                   50
+23             1            1998           2020                   51
+24             0            2000           2020                   51
+25             3            1998           2020                   51
+   n_states_2020_nonzero
+                   <int>
+ 1                    32
+ 2                    21
+ 3                    15
+ 4                    14
+ 5                     4
+ 6                    25
+ 7                    25
+ 8                     6
+ 9                    45
+10                    37
+11                    43
+12                    41
+13                    38
+14                    38
+15                    40
+16                    32
+17                    35
+18                    17
+19                     0
+20                    26
+21                    44
+22                    25
+23                    30
+24                    24
+25                    51
+
+--- Specific NA cells in policies_long (1998-2020, non-deregulation) ---
+# A tibble: 58 × 3
+   variable                              abb   na_years        
+   <chr>                                 <chr> <chr>           
+ 1 community_solar                       <NA>  2008-2020 (n=13)
+ 2 environment_ghg_cap_21                <NA>  2006-2020 (n=15)
+ 3 environment_preemption_naturalgasbans <NA>  2020-2020 (n=1) 
+ 4 public_building_standards             ID    2020-2020 (n=1) 
+ 5 w_gg_rr_21                            AK    2019-2020 (n=2) 
+ 6 w_gg_rr_21                            AL    2019-2020 (n=2) 
+ 7 w_gg_rr_21                            AR    2019-2020 (n=2) 
+ 8 w_gg_rr_21                            AZ    2019-2020 (n=2) 
+ 9 w_gg_rr_21                            CA    2019-2020 (n=2) 
+10 w_gg_rr_21                            CO    2019-2020 (n=2) 
+11 w_gg_rr_21                            CT    2019-2020 (n=2) 
+12 w_gg_rr_21                            DE    2019-2020 (n=2) 
+13 w_gg_rr_21                            FL    2019-2020 (n=2) 
+14 w_gg_rr_21                            GA    2019-2020 (n=2) 
+15 w_gg_rr_21                            HI    2019-2020 (n=2) 
+16 w_gg_rr_21                            IA    2019-2020 (n=2) 
+17 w_gg_rr_21                            ID    2019-2020 (n=2) 
+18 w_gg_rr_21                            IL    2019-2020 (n=2) 
+19 w_gg_rr_21                            IN    2019-2020 (n=2) 
+20 w_gg_rr_21                            KS    2019-2020 (n=2) 
+21 w_gg_rr_21                            KY    2019-2020 (n=2) 
+22 w_gg_rr_21                            LA    2019-2020 (n=2) 
+23 w_gg_rr_21                            MA    2019-2020 (n=2) 
+24 w_gg_rr_21                            MD    2019-2020 (n=2) 
+25 w_gg_rr_21                            ME    2019-2020 (n=2) 
+26 w_gg_rr_21                            MI    2019-2020 (n=2) 
+27 w_gg_rr_21                            MN    2019-2020 (n=2) 
+28 w_gg_rr_21                            MO    2019-2020 (n=2) 
+29 w_gg_rr_21                            MS    2019-2020 (n=2) 
+30 w_gg_rr_21                            MT    2019-2020 (n=2) 
+31 w_gg_rr_21                            NC    2019-2020 (n=2) 
+32 w_gg_rr_21                            ND    2019-2020 (n=2) 
+33 w_gg_rr_21                            NE    2019-2020 (n=2) 
+34 w_gg_rr_21                            NH    2019-2020 (n=2) 
+35 w_gg_rr_21                            NJ    2019-2020 (n=2) 
+36 w_gg_rr_21                            NM    2019-2020 (n=2) 
+37 w_gg_rr_21                            NV    2019-2020 (n=2) 
+38 w_gg_rr_21                            NY    2019-2020 (n=2) 
+39 w_gg_rr_21                            OH    2019-2020 (n=2) 
+40 w_gg_rr_21                            OK    2019-2020 (n=2) 
+41 w_gg_rr_21                            OR    2019-2020 (n=2) 
+42 w_gg_rr_21                            PA    2019-2020 (n=2) 
+43 w_gg_rr_21                            RI    2019-2020 (n=2) 
+44 w_gg_rr_21                            SC    2019-2020 (n=2) 
+45 w_gg_rr_21                            SD    2019-2020 (n=2) 
+46 w_gg_rr_21                            TN    2019-2020 (n=2) 
+47 w_gg_rr_21                            TX    2019-2020 (n=2) 
+48 w_gg_rr_21                            UT    2019-2020 (n=2) 
+49 w_gg_rr_21                            VA    2019-2020 (n=2) 
+50 w_gg_rr_21                            VT    2019-2020 (n=2) 
+51 w_gg_rr_21                            WA    2019-2020 (n=2) 
+52 w_gg_rr_21                            WI    2019-2020 (n=2) 
+53 w_gg_rr_21                            WV    2019-2020 (n=2) 
+54 w_gg_rr_21                            WY    2019-2020 (n=2) 
+55 x_RPS_targets_bindingonly             TX    1998-1998 (n=1) 
+56 z_gasoline_tax                        NC    1999-1999 (n=1) 
+57 z_gasoline_tax                        NE    1999-1999 (n=1) 
+58 z_gasoline_tax                        WI    1999-1999 (n=1) 
+
+--- Deep checks on key raw policy files ---
+pace_21 HI row (1975-2020):
+# A tibble: 10 × 4
+   abb   state  name  value
+   <chr> <chr>  <chr> <dbl>
+ 1 HI    Hawaii 1976      1
+ 2 HI    Hawaii 1977      1
+ 3 HI    Hawaii 1978      1
+ 4 HI    Hawaii 1979      1
+ 5 HI    Hawaii 1980      1
+ 6 HI    Hawaii 1981      1
+ 7 HI    Hawaii 1982      1
+ 8 HI    Hawaii 1983      1
+ 9 HI    Hawaii 1984      1
+10 HI    Hawaii 1985      1
+pace_21 earliest non-zero states:
+# A tibble: 10 × 2
+   abb   min_yr
+   <chr>  <int>
+ 1 HI      1976
+ 2 CA      2007
+ 3 MD      2009
+ 4 NC      2009
+ 5 NM      2009
+ 6 NV      2009
+ 7 NY      2009
+ 8 OK      2009
+ 9 VA      2009
+10 VT      2009
+
+environment_preemption_naturalgasbans (nonzero rows):
+# A tibble: 25 × 4
+   abb   state    yr        v
+   <chr> <chr>    <chr> <dbl>
+ 1 AL    Alabama  2021      1
+ 2 AZ    Arizona  2020      1
+ 3 AZ    Arizona  2021      1
+ 4 AR    Arkansas 2021      1
+ 5 FL    Florida  2021      1
+ 6 GA    Georgia  2021      1
+ 7 IN    Indiana  2021      1
+ 8 IA    Iowa     2021      1
+ 9 KS    Kansas   2021      1
+10 KY    Kentucky 2021      1
+# ℹ 15 more rows
+environment_preemption_naturalgasbans year range: 2020-2021 
+
+w_low_income_ee_21 columns: abb, state, 2017, 2018, 2019, 2020 
+
+x_RPS_targets_bindingonly 2020 nonzero values:
+# A tibble: 30 × 6
+   abb   `2000` `2010` `2015` `2019` `2020`
+   <chr>  <dbl>  <dbl>  <dbl>  <dbl>  <dbl>
+ 1 AZ       0.2   2.5     5      9     10  
+ 2 CA       0    20      23.4   31     33  
+ 3 CO       0     5      20     20     30  
+ 4 CT       0    10      15.5   23.5   25  
+ 5 DC       0     5.53   12.7   19.5   21.7
+ 6 DE       0     4      11.5   19     20  
+ 7 HI       0    10      15     27     30  
+ 8 IA       1.3  10.8    10.8   10.8   10.8
+ 9 IL       0     4       9     14.5   16  
+10 MA       0     5      10     14     15  
+11 MD       0     5.5    13.8   20.4   28  
+12 ME      30    33      38     40     44  
+13 MI       0     3.5    10     12.5   12.5
+14 MN       0    15      23     29     30  
+15 MO       0     0.3     5     10     10  
+16 MT       0    10      15     15     15  
+17 NC       0     0.02    6     10     10  
+18 NH       0     7.54    8.3   19.4   20.7
+19 NJ       0     7.19   11.3   16.7   18.7
+20 NM       0     5      15     15     15  
+21 NV       0    12      20     20     22  
+22 NY       0    22.8    29     27.7   27.7
+23 OH       0     0.5     2.5    5.5    5.5
+24 OR       0     0      15     19     20  
+25 PA       0     6.7    11.2   15.2   15.7
+26 RI       0     4.5     8.5   14.5   16  
+27 TX       0     3.2     5.4    5.4    5.4
+28 VT       0     0      17     57.7   58.4
+29 WA       0     0       3      9     15  
+30 WI       2.2  10      10     10     10  
+
+x_eers 2010-2020 nonzero values:
+# A tibble: 25 × 6
+   abb   `2010` `2015` `2018` `2019` `2020`
+   <chr>  <dbl>  <dbl>  <dbl>  <dbl>  <dbl>
+ 1 AZ      1.25   1.25    2.5    2.5    2.5
+ 2 CA      1      1       1.2    1.2    1.6
+ 3 CO      0.8    1.2     1.6    1.7    1.7
+ 4 CT      1.4    1.4     1.5    1.5    1.5
+ 5 HI      1.4    1.4     1.4    1.4    1.4
+ 6 IA      1.2    1.2     1.2    0.9    0.9
+ 7 IL      0.6    1.6     1.8    1.8    1.8
+ 8 IN      0.3    0       0      0      0  
+ 9 MA      1.4    2.6     2.9    2.9    2.9
+10 MD      1      2       2      2      2  
+11 ME      1.25   1.6     2.4    2.4    2.4
+12 MI      0.5    1       1      1      1  
+13 MN      1.5    1.5     1.5    1.5    1.5
+14 NH      0      0       1      1      1.3
+15 NJ      0      0       0      0      1.6
+16 NM      0.6    0.6     0.6    0.6    0.6
+17 NV      0.4    0.4     0.4    0.4    0.4
+18 NY      0      0.8     2      2      2  
+19 OR      0.9    1.3     1.3    1.3    1.3
+20 PA      0      0.8     0.8    0.8    0.8
+21 RI      1.25   2.5     2.6    2.6    2.6
+22 TX      0.1    0.1     0.1    0.1    0.1
+23 VT      2      2.1     2.1    2.1    2.1
+24 WA      1.5    1.5     1.5    1.5    1.5
+25 WI      0.7    0.8     0.8    0.8    0.8
+
+--- 2. AUDIT IRT OUTPUTS & POSTERIOR SAMPLE ---
+Discrimination parameters (all items, sorted):
+# A tibble: 26 × 4
+# Groups:   ITEM [26]
+   ITEM                                        dim     est     se
+   <fct>                                     <int>   <dbl>  <dbl>
+ 1 environment_preemption_naturalgasbans         1 -1.01   0.422 
+ 2 z_gasoline_tax                                1 -0.0661 0.0296
+ 3 w_environment_state_nepas_21                  1  0.621  0.0661
+ 4 x_RPS_targets_bindingonly                     1  0.635  0.0244
+ 5 w_Environment_Solar_TaxCredit_21              1  0.888  0.0809
+ 6 x_eers                                        1  0.906  0.0767
+ 7 w_mgpo_21                                     1  1.08   0.0881
+ 8 ghg_standards_21                              1  1.22   0.129 
+ 9 w_complete_streets_21                         1  1.27   0.0894
+10 fgd_21                                        1  1.38   0.0970
+11 w_low_income_ee_21                            1  1.46   0.179 
+12 environment_publicbenefit_funds_21            1  1.47   0.101 
+13 netmeter_yearadopted_21                       1  1.57   0.128 
+14 public_building_standards                     1  1.57   0.111 
+15 environment_ghg_cap_21                        1  1.60   0.135 
+16 community_solar                               1  1.73   0.148 
+17 pace_21                                       1  1.74   0.122 
+18 w4_gas_decoupling_21                          1  1.85   0.111 
+19 w4_electric_decoupling_21                     1  2.10   0.119 
+20 w_gg_rr_21                                    1  2.13   0.121 
+21 environment_CA_car_emissions_standards_21     1  2.22   0.164 
+22 w_ee_21                                       1  2.29   0.127 
+23 w4_environment_state_rps_21                   1  2.29   0.136 
+24 climate_action_plan_21                        1  2.55   0.175 
+25 w_ghg_targets_21                              1  2.63   0.149 
+26 x_eers_zi                                     1  2.77   0.195 
+New names:
+• `` -> `...1`
+
+Index summary: rows= 1122 | states= 51 | years= 1999 - 2020 
+Does index include DC? TRUE 
+
+Posterior sample columns: .draw, par, year, abb, dim, value, .chain, .iteration 
+Total rows: 224400 | unique .draw: 200 | unique .iteration: 173 | unique .chain: 4 
+Distribution of how many chains share the same .iteration in the 200-draw sample:
+
+  1   2   3 
+147  25   1 
+Proportion of unique .iteration values that duplicate rows when joined by .iteration: 0.150289 
+Leave-one-out posterior .iteration collision summary (first 5):
+# A tibble: 5 × 5
+  file           n_draws n_unique_iter pct_iters_multi_chain max_chains_per_iter
+  <chr>            <int>         <int>                 <dbl>               <int>
+1 state_climate…     200           170                 0.153                   3
+2 state_climate…     200           174                 0.126                   3
+3 state_climate…     200           169                 0.172                   3
+4 state_climate…     200           177                 0.119                   3
+5 state_climate…     200           175                 0.131                   3
+Range of pct_iters_multi_chain across all 25 LOO files: 0.106 to 0.212 
+
+--- 3. AUDIT cleaned_data_for_analysis.Rda & OUTCOMES ---
+analysis2 dims: 1122 x 52 
+analysis2 years: 1999 - 2020 | states: 51 | has DC: TRUE 
+analysis2 columns:
+ [1] "abb"                                   
+ [2] "year"                                  
+ [3] "climate"                               
+ [4] "std_err"                               
+ [5] "co2_current"                           
+ [6] "NAME"                                  
+ [7] "pop"                                   
+ [8] "climate_lag1"                          
+ [9] "State"                                 
+[10] "co2totaleia_current"                   
+[11] "gasprod_current"                       
+[12] "renewableprod_current"                 
+[13] "energyprod_current"                    
+[14] "coalprod_current"                      
+[15] "coalcons.enduse_current"               
+[16] "electricity.retailsales.enduse_current"
+[17] "ffcons_current"                        
+[18] "gascons.enduse_current"                
+[19] "renewcons_current"                     
+[20] "solarcons.enduse_current"              
+[21] "totalcons_current"                     
+[22] "totalcons.enduse_current"              
+[23] "windcons.enduse_current"               
+[24] "totalgen_current"                      
+[25] "coalgen_current"                       
+[26] "gasgen_current"                        
+[27] "windgen_current"                       
+[28] "solargen_current"                      
+[29] "hydrogen_current"                      
+[30] "renewgen_current"                      
+[31] "rps_target"                            
+[32] "fips"                                  
+[33] "state"                                 
+[34] "bea_region_code"                       
+[35] "bea_region"                            
+[36] "census_region"                         
+[37] "bearegion_year"                        
+[38] "region_year"                           
+[39] "electricityprice_current"              
+[40] "jobs_current"                          
+[41] "wages_current"                         
+[42] "gdp_current"                           
+[43] "jobspercapita_current"                 
+[44] "wagesperworker_current"                
+[45] "gdppercapita_current"                  
+[46] "co2percapita_current"                  
+[47] "co2totaleiapercapita_current"          
+[48] "jobspercapita_lag1"                    
+[49] "wagesperworker_lag1"                   
+[50] "gdppercapita_lag1"                     
+[51] "unionizationrate"                      
+[52] "unionizationrate_lag1"                 
+Duplicate (abb, year) rows in analysis2: 0 
+# A tibble: 44 × 9
+   variable                                n_na n_neg n_zero pct_zero_or_neg
+   <chr>                                  <int> <int>  <int>           <dbl>
+ 1 year                                       0     0      0             0  
+ 2 climate                                    0   507      0            47.3
+ 3 std_err                                    0     0      0             0  
+ 4 co2_current                                0     0      0             0  
+ 5 pop                                        0     0      0             0  
+ 6 climate_lag1                               0   544      0            50.8
+ 7 co2totaleia_current                        0     0      0             0  
+ 8 gasprod_current                            0     0    385            35.9
+ 9 renewableprod_current                      0     0      0             0  
+10 energyprod_current                         0     0      0             0  
+11 coalprod_current                           0     0    547            51.1
+12 coalcons.enduse_current                    0     0     88             8.2
+13 electricity.retailsales.enduse_current     0     0      0             0  
+14 ffcons_current                             0     0      0             0  
+15 gascons.enduse_current                     0     0      0             0  
+16 renewcons_current                          0     0      0             0  
+17 solarcons.enduse_current                   0     0     10             0.9
+18 totalcons_current                          0     0      0             0  
+19 totalcons.enduse_current                   0     0      0             0  
+20 windcons.enduse_current                    0     0    937            87.5
+21 totalgen_current                           0     0      0             0  
+22 coalgen_current                           56     1     10             1  
+23 gasgen_current                            29     1      3             0.4
+24 windgen_current                          383     0      7             0.7
+25 solargen_current                         645     1     10             1  
+26 hydrogen_current                          63     0      0             0  
+27 renewgen_current                           0     0     20             1.9
+28 rps_target                                 0     0    602            56.2
+29 fips                                       0     0      0             0  
+30 bea_region_code                            0     0      0             0  
+31 electricityprice_current                  51     0      0             0  
+32 jobs_current                               0     0      0             0  
+33 wages_current                              0     0      0             0  
+34 gdp_current                                0     0      0             0  
+35 jobspercapita_current                      0     0      0             0  
+36 wagesperworker_current                     0     0      0             0  
+37 gdppercapita_current                       0     0      0             0  
+38 co2percapita_current                       0     0      0             0  
+39 co2totaleiapercapita_current               0     0      0             0  
+40 jobspercapita_lag1                         0     0      0             0  
+41 wagesperworker_lag1                        0     0      0             0  
+42 gdppercapita_lag1                          0     0      0             0  
+43 unionizationrate                           0     0      0             0  
+44 unionizationrate_lag1                      0     0      0             0  
+        min     max bw_transform                      pct_lost_in_bw_feols
+      <dbl>   <dbl> <chr>                                            <dbl>
+ 1  2   e+3 2.02e+3 log(x)                                             0  
+ 2 -1.53e+0 2.65e+0 log(x) -> NaN on neg & -Inf on 0!                 47.3
+ 3  2.14e-1 5.32e-1 log(x)                                             0  
+ 4  6.58e+3 2.67e+8 log(x)                                             0  
+ 5  4.94e+5 3.95e+7 log(x)                                             0  
+ 6 -1.53e+0 2.63e+0 log(x) -> NaN on neg & -Inf on 0!                 50.8
+ 7  2.4 e+0 6.85e+2 log(x)                                             0  
+ 8  0       8.63e+1 log(x + 1e-9)                                      0  
+ 9  1.41e-1 1   e+2 log(x)                                             0  
+10  4.8 e+1 2.36e+7 log(x)                                             0  
+11  0       9.58e+1 log(x + 1e-9)                                      0  
+12  0       2.56e+1 log(x + 1e-9)                                      0  
+13  1.81e+4 1.46e+6 log(x)                                             0  
+14  2.80e+1 1.86e+2 log(x)                                             0  
+15  8.75e-1 5.48e+1 log(x)                                             0  
+16  1.31e-1 5.26e+1 log(x)                                             0  
+17  0       5.44e+0 log(x + 1e-9)                                      0  
+18  1.26e+5 1.42e+7 log(x)                                             0  
+19  1.26e+5 1.42e+7 log(x)                                             0  
+20  0       8.93e-1 log(x + 1e-9)                                      0  
+21  3.55e+4 4.83e+8 log(x)                                             0  
+22 -4.63e-2 9.82e+1 log(x) -> NaN on neg & -Inf on 0!                  6.3
+23 -1.56e-4 1   e+2 log(x) -> NaN on neg & -Inf on 0!                  3.1
+24  0       5.73e+1 log(x + 1e-9)                                     35.8
+25 -1.34e-6 1.57e+1 log(x) -> NaN on neg & -Inf on 0!                 61.3
+26  1.22e-2 9.21e+1 log(x)                                             5.9
+27  0       9.99e+1 log(x + 1e-9)                                      0  
+28  0       5.84e+1 log(x + 1e-9)                                      0  
+29  1   e+0 5.6 e+1 log(x)                                             0  
+30  1   e+0 8   e+0 log(x)                                             0  
+31  4.24e+0 3.40e+1 log(x)                                             4.8
+32  3.25e+5 2.42e+7 log(x)                                             0  
+33  6.84e+6 1.37e+9 log(x)                                             0  
+34  1.72e+4 3.05e+6 log(x)                                             0  
+35  4.66e-1 1.37e+0 log(x)                                             0  
+36  1.79e+1 9.30e+1 log(x)                                             0  
+37  2.31e-2 2.15e-1 log(x)                                             0  
+38  1.05e-2 9.37e+1 log(x)                                             0  
+39  3.58e-6 1.29e-4 log(x)                                             0  
+40  4.79e-1 1.37e+0 log(x)                                             0  
+41  1.71e+1 8.59e+1 log(x)                                             0  
+42  2.26e-2 2.04e-1 log(x)                                             0  
+43  1.6 e+0 2.69e+1 log(x)                                             0  
+44  1.6 e+0 2.69e+1 log(x)                                             0  
+
+--- ALL negative values in non-climate outcome variables (1999-2020) ---
+Negative values in coalgen_current :
+# A tibble: 1 × 3
+  abb    year coalgen_current
+  <chr> <dbl>           <dbl>
+1 CT     2020         -0.0463
+Negative values in gasgen_current :
+# A tibble: 1 × 3
+  abb    year gasgen_current
+  <chr> <dbl>          <dbl>
+1 ND     2008      -0.000156
+Negative values in solargen_current :
+# A tibble: 1 × 3
+  abb    year solargen_current
+  <chr> <dbl>            <dbl>
+1 TX     2001      -0.00000134
+
+--- Outcome variables with ANY NAs in 2000-2020 ---
+  coalgen_current                       :   56 NAs | years: 2000-2020 | states (n=3): DC,RI,VT
+  gasgen_current                        :   29 NAs | years: 2000-2020 | states (n=2): DC,HI
+  windgen_current                       :  383 NAs | years: 2000-2020 | states (n=37): AK,AL,AR,AZ,CT,DC,DE,FL,GA,ID
+  solargen_current                      :  645 NAs | years: 2000-2020 | states (n=49): AK,AL,AR,CO,CT,DC,DE,FL,GA,HI
+  hydrogen_current                      :   63 NAs | years: 2000-2020 | states (n=3): DC,DE,MS
+  electricityprice_current              :   51 NAs | years: 2000-2000 | states (n=51): AK,AL,AR,AZ,CA,CO,CT,DC,DE,FL
+
+--- Checking raw EIA_annual_generation_state.csv ---
+New names:
+• `` -> `...6`
+• `` -> `...7`
+• `` -> `...8`
+• `` -> `...9`
+• `` -> `...10`
+• `` -> `...11`
+Negative generation rows in EIA_annual_generation_state.csv (1999-2020):
+# A tibble: 8 × 2
+  `ENERGY SOURCE`                    n
+  <chr>                          <int>
+1 Pumped Storage                   296
+2 Other                             34
+3 Wood and Wood Derived Fuels        3
+4 Petroleum                          2
+5 Coal                               1
+6 Natural Gas                        1
+7 Other Biomass                      1
+8 Solar Thermal and Photovoltaic     1
+Negative Solar rows:
+# A tibble: 1 × 11
+   YEAR STATE `TYPE OF PRODUCER`    `ENERGY SOURCE` GENERATION (Megawatt…¹ ...6 
+  <dbl> <chr> <chr>                 <chr>                            <dbl> <lgl>
+1  2001 TX    Total Electric Power… Solar Thermal …                     -5 NA   
+# ℹ abbreviated name: ¹​`GENERATION (Megawatthours)`
+# ℹ 5 more variables: ...7 <lgl>, ...8 <lgl>, ...9 <lgl>, ...10 <lgl>,
+#   ...11 <lgl>
+Negative Wind rows:
+# A tibble: 0 × 11
+# ℹ 11 variables: YEAR <dbl>, STATE <chr>, TYPE OF PRODUCER <chr>,
+#   ENERGY SOURCE <chr>, GENERATION (Megawatthours) <dbl>, ...6 <lgl>,
+#   ...7 <lgl>, ...8 <lgl>, ...9 <lgl>, ...10 <lgl>, ...11 <lgl>
+Negative Coal/Gas/Hydro rows (1999-2020):
+# A tibble: 2 × 11
+   YEAR STATE `TYPE OF PRODUCER`    `ENERGY SOURCE` GENERATION (Megawatt…¹ ...6 
+  <dbl> <chr> <chr>                 <chr>                            <dbl> <lgl>
+1  2008 ND    Total Electric Power… Natural Gas                        -51 NA   
+2  2020 CT    Total Electric Power… Coal                            -19082 NA   
+# ℹ abbreviated name: ¹​`GENERATION (Megawatthours)`
+# ℹ 5 more variables: ...7 <lgl>, ...8 <lgl>, ...9 <lgl>, ...10 <lgl>,
+#   ...11 <lgl>
+
+--- Checking EIA_StateEnergyProduction.xlsx ---
+MSNs in EIA_StateEnergyProduction.xlsx:
+ [1] "BDFDB" "BDPRP" "BFFDB" "BFPRP" "CLPRB" "CLPRK" "CLPRP" "COPRK" "EMFDB"
+[10] "ENPRP" "GETCB" "HYTCB" "NCPRB" "NGMPB" "NGMPK" "NGMPP" "NUETB" "PAPRB"
+[19] "PAPRP" "REPRB" "SOTCB" "TEPRB" "TETCB" "WDEXB" "WDPRB" "WDTCB" "WSTCB"
+[28] "WWPRB" "WYTCB"
+Max abs diff between CLPRP*CLPRK and CLPRB: 555.166 
+States/years where energyprod_current == 0 or coal/gas/renew prod share > 100%:
+# A tibble: 0 × 6
+# ℹ 6 variables: abb <chr>, year <dbl>, energyprod_current <dbl>,
+#   renewableprod_current <dbl>, coalprod_current <dbl>, gasprod_current <dbl>
+
+--- Checking BEA GDP/Wages/Jobs raw file headers ---
+SAGDP2N_CA header:
+GeoFIPS,GeoName,Region,TableName,LineCode,IndustryClassification,Description,Unit,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021
+ "06000","California",8,SAGDP2N,1,"...","All industry total","Millions of current dollars",1071117.0,1147520.4,1241899.7,1356975.4,1375761.3,1418429.6,1497918.7,1588177.4,1698560.4,1812210.0,1898902.0,1944695.3,1890165.9,1954092.7,2023500.0,2113096.4,2220389.9,2335286.5,2473555.9,2569634.0,2730973.9,2895101.0,3052645.2,3007187.7,3356631.4
+ "06000","California",8,SAGDP2N,2,"..."," Private industries","Millions of current dollars",936197.6,1004724.8,1090694.2,1192452.6,1198531.5,1230883.4,1300907.0,1382620.4,1483785.7,1585980.0,1656453.1,1690132.2,1635862.4,1696461.6,1760303.6,1848525.7,1945187.1,2045816.2,2167473.4,2252139.9,2408573.0,2559674.3,2705816.5,2656837.6,2992819.0
+ "06000","California",8,SAGDP2N,3,"11","  Agriculture, forestry, fishing and hunting","Millions of current dollars",18233.0,16787.4,17467.9,18040.7,17749.8,18595.2,21050.9,25241.3,25303.9,24292.9,28378.5,25620.6,24876.1,28087.6,32158.2,33913.8,37483.2,40346.8,37318.1,36657.0,38866.6,38494.3,37532.2,40765.9,45621.1
+ "06000","California",8,SAGDP2N,4,"111-112","   Farms","Millions of current dollars",14234.3,12756.3,13121.0,13670.5,13389.2,14068.7,15934.3,19693.5,19607.8,17163.3,20789.1,18035.7,17551.9,20396.4,24024.2,25034.5,28163.5,30506.5,26649.0,25264.0,27143.5,26049.1,24373.2,27154.1,(NA)
+ "06000","California",8,SAGDP2N,5,"113-115","   Forestry, fishing, and related activities","Millions of current dollars",3998.8,4031.1,4346.9,4370.2,4360.6,4526.5,5116.6,5547.8,5696.1,7129.6,7589.4,7584.8,7324.2,7691.2,8134.0,8879.3,9319.8,9840.3,10669.1,11393.1,11723.1,12445.2,13158.9,13611.9,(NA) 
+
+SAINC6N_CA header:
+GeoFIPS,GeoName,Region,TableName,LineCode,IndustryClassification,Description,Unit,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021
+ "06000","California",8,SAINC6N,1,"...","Compensation of employees (thousands of dollars) 1/","Thousands of dollars",624361698,680773217,766686369,786814500,793772381,827186197,881872473,927201899,980608045,1030056025,1042035077,989323272,1009063857,1057687430,1114716207,1161843112,1229729969,1318183539,1377077793,1460235486,1539571577,1622879138,1667849597,1864032165
+ "06000","California",8,SAINC6N,5,"..."," Wages and salaries","Thousands of dollars",517592617,565624705,638455163,648050300,645995464,666057746,705728192,742516053,791450278,834657416,843120597,798912393,813694377,847508892,903208798,933895158,992020059,1067705801,1117110908,1190375316,1259437569,1333661287,1372402492,1544522074
+ "06000","California",8,SAINC6N,6,"..."," Supplements to wages and salaries","Thousands of dollars",106769081,115148512,128231206,138764200,147776917,161128451,176144281,184685846,189157767,195398609,198914480,190410879,195369480,210178538,211507409,227947954,237709910,250477738,259966885,269860170,280134008,289217851,295447105,319510091
+ "06000","California",8,SAINC6N,7,"...","  Employer contributions for employee pension and insurance funds 2/","Thousands of dollars",70787088,76265541,85314993,93184964,100331886,110246988,119799349,126376786,130381074,136753639,140490343,134844795,139837904,151640003,149983274,164261895,170574162,179203505,185647565,192078441,198915048,203731736,207263480,220292749
+ "06000","California",8,SAINC6N,8,"...","  Employer contributions for government social insurance","Thousands of dollars",35981993,38882971,42916213,45579236,47445031,50881463,56344932,58309060,58776693,58644970,58424137,55566084,55531576,58538535,61524135,63686059,67135748,71274233,74319320,77781729,81218960,85486115,88183625,99217342 
+
+EIA_electricity_price.csv header:
+description,units,source key,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021
+Average retail price of electricity,cents per kilowatthour,,,,,,,,,,,,,,,,,,,,,,
+All sectors,cents per kilowatthour,ELEC.PRICE.US-ALL.A,,,,,,,,,,,,,,,,,,,,,
+All sectors : United States,cents per kilowatthour,ELEC.PRICE.US-ALL.A,7.29,7.2,7.44,7.61,8.14,8.9,9.13,9.74,9.82,9.83,9.9,9.84,10.07,10.44,10.41,10.27,10.48,10.53,10.54,10.59,11.18
+All sectors : New England,,ELEC.PRICE.NEW-ALL.A,,,,,,,,,,,,,,,,,,,,,
+All sectors : Connecticut,cents per kilowatthour,ELEC.PRICE.CT-ALL.A,9.62,9.71,10.16,10.26,12.06,14.83,16.45,17.8,18.07,17.38,16.35,15.54,15.66,17.05,17.77,17.24,17.55,18.41,18.66,19.13,18.78 
+
+--- Checking Population continuity (1999-2020) ---
+Population year-over-year jumps > 5%:
+# A tibble: 2 × 4
+  abb    year     pop pct_chg
+  <chr> <dbl>   <dbl>   <dbl>
+1 DC     2020  670868   -5.28
+2 LA     2006 4302665   -5.99
+Check population file name in population/ folder:
+[1] "state_population_2010_2022.csv"          
+[2] "state_population_estimates_2000_2010.csv"
+[3] "state_population_estimates_9099.csv"     
+
+--- Checking union_membership.csv & bea_regions.csv ---
+bea_regions states (n= 51 ), has DC: TRUE 
+union_membership states (n= 52 ), has DC: TRUE 
+In analysis2, unionizationrate NAs: 0 | unionizationrate_lag1 NAs: 0 
+Check state name mismatch between bea_regions and unions:
+# A tibble: 0 × 2
+# ℹ 2 variables: abb <chr>, state <chr>
+
+--- Checking CO2 variables units & ratios ---
+Top 10 states by elec_mmt / co2totaleia_current in 2020:
+# A tibble: 10 × 5
+   abb   co2_current elec_mmt co2totaleia_current ratio_elec_to_total
+   <chr>       <dbl>    <dbl>               <dbl>               <dbl>
+ 1 WY       37556344     37.6                55.6               0.675
+ 2 WV       49518024     49.5                76.9               0.644
+ 3 ND       27415237     27.4                54.3               0.505
+ 4 MO       54133230     54.1               109.                0.498
+ 5 KY       49750276     49.8               102.                0.488
+ 6 FL       96717303     96.7               208.                0.466
+ 7 UT       26297397     26.3                57.4               0.458
+ 8 AL       44803182     44.8                98.3               0.456
+ 9 NE       20949905     20.9                46.5               0.451
+10 AZ       35714285     35.7                80.1               0.446
+Bottom 5 states by elec_mmt / co2totaleia_current in 2020:
+# A tibble: 5 × 5
+  abb   co2_current elec_mmt co2totaleia_current ratio_elec_to_total
+  <chr>       <dbl>    <dbl>               <dbl>               <dbl>
+1 ME        1824365  1.82                   13.5             0.135  
+2 ID        2221034  2.22                   19.4             0.114  
+3 AK        3458893  3.46                   36               0.0961 
+4 DC         107602  0.108                   2.4             0.0448 
+5 VT           8209  0.00821                 5.4             0.00152
+
+--- 4. QUANTIFYING IMPACT OF SCRIPT BUGS IN 3climatepolicy_analysis.R ---
+Fig 4b correlation (B&W code using lag1_2020 = 2019!): -0.1923 
+Fig 4b correlation (actual 2000-2020 change):          -0.1608 
+
+dvs1 (log(x)): co2_current, co2totaleia_current, renewableprod_current, energyprod_current, electricity.retailsales.enduse_current, ffcons_current, gascons.enduse_current, renewcons_current, totalcons_current, totalcons.enduse_current, totalgen_current, coalgen_current, gasgen_current, solargen_current, hydrogen_current, electricityprice_current, jobs_current, wages_current, gdp_current, jobspercapita_current, wagesperworker_current, gdppercapita_current, co2percapita_current, co2totaleiapercapita_current, jobspercapita_lag1, wagesperworker_lag1, gdppercapita_lag1, unionizationrate, unionizationrate_lag1 
+dvs2 (log(x + 1e-9)): gasprod_current, coalprod_current, coalcons.enduse_current, solarcons.enduse_current, windcons.enduse_current, windgen_current, renewgen_current 
+Notice controls that got logged in dvs1: jobspercapita_lag1, wagesperworker_lag1, gdppercapita_lag1, unionizationrate, unionizationrate_lag1 
+Warning message:
+There were 3 warnings in `mutate()`.
+The first warning was:
+ℹ In argument: `across(all_of(dvs1), ~log(.))`.
+Caused by warning in `log()`:
+! NaNs produced
+ℹ Run `dplyr::last_dplyr_warnings()` to see the 2 remaining warnings. 
+NOTE: 67 observations removed because of NA and infinite values (LHS: 67).
+NOTE: 67 observations removed because of NA and infinite values (LHS: 67).
+NOTES: 656 observations removed because of NA and infinite values (LHS: 656).
+       1/4 fixed-effect singletons were removed (5 observations).
+NOTES: 656 observations removed because of NA and infinite values (LHS: 656).
+       1/0 fixed-effect singleton was removed (1 observation).
+NOTE: 33 observations removed because of NA and infinite values (LHS: 33).
+NOTE: 33 observations removed because of NA and infinite values (LHS: 33).
+NOTE: 63 observations removed because of NA values (LHS: 63).
+NOTE: 63 observations removed because of NA values (LHS: 63).
+NOTES: 383 observations removed because of NA values (LHS: 383).
+       0/1 fixed-effect singleton was removed (1 observation).
+NOTE: 383 observations removed because of NA values (LHS: 383).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+NOTE: 51 observations removed because of NA values (LHS: 51).
+
+B&W unadjusted regression sample sizes & estimates (SRY FE vs SY FE):
+# A tibble: 28 × 9
+   dv                                      nobs pct_of_1050 est_sry se_sry t_sry
+   <chr>                                  <int>       <dbl>   <dbl>  <dbl> <dbl>
+ 1 co2percapita_current                    1071       102   -0.113  0.0374 -3.01
+ 2 co2totaleiapercapita_current            1071       102   -0.0417 0.0163 -2.57
+ 3 co2_current                             1071       102   -0.117  0.0384 -3.04
+ 4 co2totaleia_current                     1071       102   -0.0461 0.0213 -2.16
+ 5 coalgen_current                         1004        95.6 -0.055  0.0713 -0.77
+ 6 coalprod_current                        1071       102   -1.20   1.21   -0.99
+ 7 energyprod_current                      1071       102   -0.155  0.0874 -1.77
+ 8 gasprod_current                         1071       102   -0.142  0.444  -0.32
+ 9 renewableprod_current                   1071       102    0.0192 0.092   0.21
+10 solargen_current                         410        39    0.366  0.788   0.47
+11 gasgen_current                          1038        98.9 -0.239  0.221  -1.08
+12 hydrogen_current                        1008        96    0.0157 0.0553  0.28
+13 renewgen_current                        1071       102    0.355  0.416   0.85
+14 totalgen_current                        1071       102   -0.0917 0.0337 -2.72
+15 windgen_current                          687        65.4  0.456  0.649   0.7 
+16 coalcons.enduse_current                 1071       102    0.437  0.569   0.77
+17 electricity.retailsales.enduse_current  1071       102   -0.0777 0.0293 -2.65
+18 ffcons_current                          1071       102    0.0118 0.0188  0.63
+19 gascons.enduse_current                  1071       102   -0.0332 0.0203 -1.64
+20 renewcons_current                       1071       102   -0.0269 0.0939 -0.29
+21 solarcons.enduse_current                1071       102   -0.120  0.448  -0.27
+22 totalcons_current                       1071       102   -0.0662 0.0265 -2.5 
+23 totalcons.enduse_current                1071       102   -0.0662 0.0265 -2.5 
+24 windcons.enduse_current                 1071       102    2.40   1.23    1.95
+25 electricityprice_current                1020        97.1  0.0179 0.0251  0.71
+26 gdppercapita_current                    1071       102   -0.041  0.0266 -1.54
+27 wagesperworker_current                  1071       102   -0.021  0.0175 -1.2 
+28 jobspercapita_current                   1071       102   -0.0118 0.0071 -1.66
+    est_sy  se_sy  t_sy
+     <dbl>  <dbl> <dbl>
+ 1 -0.128  0.0518 -2.46
+ 2 -0.0343 0.0205 -1.67
+ 3 -0.144  0.0534 -2.7 
+ 4 -0.0508 0.0231 -2.2 
+ 5 -0.250  0.132  -1.9 
+ 6 -0.866  1.15   -0.75
+ 7 -0.159  0.0939 -1.7 
+ 8 -0.146  0.322  -0.45
+ 9 -0.018  0.096  -0.19
+10 -0.569  0.807  -0.71
+11 -0.437  0.209  -2.09
+12  0.014  0.0532  0.26
+13 -0.0975 0.249  -0.39
+14 -0.107  0.0405 -2.65
+15  0.455  0.698   0.65
+16 -1.07   0.781  -1.37
+17 -0.0785 0.0301 -2.6 
+18  0.013  0.0187  0.7 
+19  0.0045 0.0239  0.19
+20 -0.0505 0.0996 -0.51
+21 -0.0246 0.352  -0.07
+22 -0.0721 0.0279 -2.58
+23 -0.0721 0.0279 -2.58
+24  2.16   1.16    1.86
+25  0.0012 0.0253  0.05
+26 -0.0259 0.0254 -1.02
+27 -0.0188 0.0162 -1.16
+28 -0.0004 0.0081 -0.05
+
+--- MOC .iteration Bug Verification (100 draws, co2percapita_current, SRY FE) ---
+Row count distribution in B&W buggy join (should be 1050):
+bug_rows
+1071 2142 
+  87   13 
+B&W buggy MOC: mean est = -0.0511, mean SE = 0.0213, total MOC SD = 0.0260, t = -2.16
+B&W buggy MOC (exact Rubin): est = -0.0511, SE = 0.0247, t = -2.07
+Fixed .draw MOC (exact Rubin): est = -0.0508, SE = 0.0247, t = -2.05
+
+Check what lag.new() does inside pp_bug when 2 chains share the same .iteration!
+# A tibble: 6 × 7
+  abb    year policy .iteration .draw .chain policy_lag1
+  <fct> <dbl>  <dbl>      <int> <int>  <int>       <dbl>
+1 CA     2018   2.57         37    37      1        2.13
+2 CA     2019   2.13         37    37      1        2.57
+3 CA     2020   2.40         37    37      1        2.13
+4 CA     2018   2.94         37   537      2        2.13
+5 CA     2019   2.61         37   537      2        2.57
+6 CA     2020   2.43         37   537      2        2.13
+Notice! match(along_with - 1, along_with) ALWAYS matches the FIRST chain's value for BOTH chains!
+
+--- Triangular accumulation bug in sryfe.robust.all (lines 506-508) ---
+In 100 iterations, iteration p=1 of econ-with-controls is appended 100 times, p=2 99 times, ..., p=100 1 time -> 5,050 rows instead of 100 per DV!
+Effective sample size of posterior draws for econ-with-controls (weights w_p = 101-p): ESS = 75.4 out of 100, heavily biased toward early random draws!
+
+Audit script 01 completed successfully.
